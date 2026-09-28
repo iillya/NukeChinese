@@ -29,6 +29,8 @@ copy /Y "%~dp0translations\dictionary_ui_zh.json" "%OUT%\translations\" >nul
 if errorlevel 1 exit /b 1
 copy /Y "%~dp0translations\dictionary_qm_zh.json" "%OUT%\translations\" >nul
 if errorlevel 1 exit /b 1
+copy /Y "%QT%\translations\qtbase_zh_CN.qm" "%OUT%\translations\qt_official_zh_CN.qm" >nul
+if errorlevel 1 exit /b 1
 if /I "%~1"=="--runtime-only" exit /b 0
 if /I "%~1"=="--probe" exit /b 0
 call "%~dp0build_qt5_payload.bat"

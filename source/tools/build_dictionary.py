@@ -87,6 +87,7 @@ def reviewed_translations():
         ROOT / "source/translations/official_toolset_notes_zh.json",
         ROOT / "source/translations/live_tooltip_wrappers_zh.json",
         ROOT / "source/translations/live_gui_review_zh.json",
+        ROOT / "source/translations/furnace_tooltips_zh.json",
     )
     for path in reviewed_paths:
         if not path.is_file():
@@ -242,8 +243,35 @@ def native_node_instance_pattern():
         r"^(?:" + "|".join(
             re.escape(base) for base in sorted(native_bases, key=len, reverse=True)
         )
-        + r")\d+(?:_\d+)?\*?$"
+        + r")\d+\*?$"
     )
+
+
+def cached_note_size_sources(translations):
+    """Reviewed annotations whose native background caches its first size.
+
+    Reserve both language sizes for these complete labels only. Individual
+    line advances still use the active language so centered text stays centered.
+    """
+    inventory = read_reviewed_json(
+        ROOT / "source/review/official_example_notes_inventory.json"
+    )
+    sources = {item["display_text"] for item in inventory["labels"]}
+    sources.update(read_reviewed_json(
+        ROOT / "source/translations/official_toolset_notes_zh.json"
+    )["translations"])
+    return sorted(sources & translations.keys())
+
+
+def viewer_overlay_sources(translations):
+    """Exact Furnace UI messages allowed in the visible Viewer text cache."""
+    sources = read_reviewed_json(
+        ROOT / "source/review/furnace_analysis_resources.json"
+    )["sources"]
+    missing = set(sources) - translations.keys()
+    if missing:
+        raise ValueError(f"Untranslated Viewer overlay sources: {sorted(missing)}")
+    return sorted(set(sources))
 
 
 def main():
@@ -267,9 +295,11 @@ def main():
         norm = text.replace("&", "").strip().rstrip(".…").strip()
         key = text if text in reuse else norm
         # Nuke's generated default node names are owned by its native-name
-        # catalog. A same-spelled DAZ/Houdini instance must not override it.
+        # catalog, except exact entries already present in the frozen Nuke
+        # review. Do not erase previously approved translations when a new
+        # native factory introduces the same spelling.
         if (
-            not native_instance.fullmatch(text)
+            (not native_instance.fullmatch(text) or text in reuse)
             and key in reuse
             and placeholders(text) == placeholders(reuse[key])
         ):
@@ -323,7 +353,10 @@ def main():
     schema = {"schema": "sp-translation-v1", "language": "zh-CN"}
     write(
         ROOT / "source/translations/dictionary_ui_zh.json",
-        {**schema, "id": "nuke-ui", "translations": dict(sorted(accepted.items()))},
+        {**schema, "id": "nuke-ui",
+         "cached_note_size_sources": cached_note_size_sources(accepted),
+         "viewer_overlay_sources": viewer_overlay_sources(accepted),
+         "translations": dict(sorted(accepted.items()))},
     )
     write(
         ROOT / "source/translations/dictionary_qm_zh.json",

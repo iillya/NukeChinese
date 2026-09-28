@@ -1,0 +1,1420 @@
+{
+  "schema": "nuke-panel-tooltip-capture-v1",
+  "id": "furnace-tooltips-baseline2",
+  "capture": {
+    "report": "build/analysis_controls_probe/baseline2/report.json",
+    "sha256": "54d20cf63a0603e3063fea796603bcf6963f425f654a946451ad51a76cba1229",
+    "schema": "analysis-controls-probe-v1",
+    "phase": "baseline2",
+    "pid": 6552,
+    "qt": "6.5.3"
+  },
+  "review": {
+    "translation_file": "source/translations/furnace_tooltips_zh.json",
+    "unique_help_sources": 61,
+    "scope": "Observed toolTip/whatsThis from NodePanel_F_ and NodePanel_ViewMetaData parents only. Pure bold control names are excluded.",
+    "preserved": "Exact source strings, HTML tags/entities, bold parameter IDs, numbers, trailing whitespace and line breaks."
+  },
+  "sources": {
+    "<div>ViewMetaData:<br>Inspect the metadata on the input.</div>": [
+      {
+        "snapshot_index": 0,
+        "snapshot_name": "ViewMetaData1",
+        "node_class": "ViewMetaData",
+        "widget_index": 76,
+        "widget_class": "QToolButton",
+        "widget_object": "NodeHelpButton",
+        "property": "toolTip",
+        "parents": [
+          "NodePanelTitle:",
+          "NodePanel:NodePanel_ViewMetaData1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:",
+          "MultiPanel:Properties.1",
+          "QStackedWidget:"
+        ]
+      }
+    ],
+    "<b>stop</b><br>Frame to stop analysis at when Analysis Range is set to Specified Range.": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 6,
+        "widget_class": "MultiView_Group",
+        "widget_object": "stop",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      },
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 127,
+        "widget_class": "MultiView_Group",
+        "widget_object": "stop",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>renderOn</b><br>If on, this causes the viewer to update and render the result of analysis at each frame.": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 32,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "renderOn",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      },
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 141,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "renderOn",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>translate</b><br>Include translations in the corner pin.": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 36,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "translate",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      },
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 129,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "translate",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>scale</b><br>Include scaling in the corner pin.": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 42,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "scale",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      },
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 22,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "scale",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>start</b><br>Frame to start analysis from when Analysis Range is set to Specified Range.": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 56,
+        "widget_class": "MultiView_Group",
+        "widget_object": "start",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      },
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 45,
+        "widget_class": "MultiView_Group",
+        "widget_object": "start",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>rotate</b><br>Include rotation in the corner pin.": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 63,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "rotate",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      },
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 96,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "rotate",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>analyse</b><br>Analyse the input sequence.": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 84,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "analyse",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      },
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 112,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "analyse",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>range</b><br>The range of frames to analyse.": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 100,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "range",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      },
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 66,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "range",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>perspective</b><br>Include perspective in the corner pin.": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 108,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "perspective",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      },
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 136,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "perspective",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<div>F_Align 4.6v4.539211<p>F_Align uses Global Motion Estimation (GME) to calculate a four corner pin so that each frame in one shot will be aligned with the corresponding frame in a second reference shot.<p>Help-&gt;Documentation contains a more detailed description of this plug-in.<p>Copyright 2026 The Foundry all rights reserved.</div>": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 119,
+        "widget_class": "QToolButton",
+        "widget_object": "NodeHelpButton",
+        "property": "toolTip",
+        "parents": [
+          "NodePanelTitle:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:",
+          "MultiPanel:Properties.1",
+          "QStackedWidget:"
+        ]
+      }
+    ],
+    "<b>clear</b><br>Reset all the analysis params.": [
+      {
+        "snapshot_index": 1,
+        "snapshot_name": "F_Align1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_align_v403",
+        "widget_index": 141,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "clear",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Align1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      },
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 43,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "clear",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>vectorDetail</b><br>Use this to adjust the density of the calculated motion vector field. Higher values stop movement being mistaken for flicker but take longer to calculate. ": [
+      {
+        "snapshot_index": 2,
+        "snapshot_name": "F_DeFlicker2_1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_deflicker2_v403",
+        "widget_index": 8,
+        "widget_class": "MultiView_Group",
+        "widget_object": "vectorDetail",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_DeFlicker2_1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>range</b><br>The range of frames (around the current frame) over which flicker is calculated.": [
+      {
+        "snapshot_index": 2,
+        "snapshot_name": "F_DeFlicker2_1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_deflicker2_v403",
+        "widget_index": 24,
+        "widget_class": "MultiView_Group",
+        "widget_object": "range",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_DeFlicker2_1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>useMotion</b><br>Turn this on to do a second deflicker pass using motion compensated frames.": [
+      {
+        "snapshot_index": 2,
+        "snapshot_name": "F_DeFlicker2_1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_deflicker2_v403",
+        "widget_index": 27,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "useMotion",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_DeFlicker2_1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>blockSize</b><br>The size of the blocks used to calculate the flicker.": [
+      {
+        "snapshot_index": 2,
+        "snapshot_name": "F_DeFlicker2_1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_deflicker2_v403",
+        "widget_index": 28,
+        "widget_class": "MultiView_Group",
+        "widget_object": "blockSize",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_DeFlicker2_1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<div>F_DeFlicker2 4.6v4.539211<p>F_DeFlicker2 is used to get rid of two types of flicker from a shot, in-scene and archive. In-Scene flicker is localised, for example from an unsynchronised fluorescent light, and dependent on the geometry of the scene.<p>Archive flicker is smoothly, spatially varying flicker, such as that from an old black and white film.<p>See also F_DeFlicker1 in the full Furnace suite.<p>Help-&gt;Documentation contains a more detailed description of this plug-in.<p>Copyright 2026 The Foundry all rights reserved.</div>": [
+      {
+        "snapshot_index": 2,
+        "snapshot_name": "F_DeFlicker2_1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_deflicker2_v403",
+        "widget_index": 39,
+        "widget_class": "QToolButton",
+        "widget_object": "NodeHelpButton",
+        "property": "toolTip",
+        "parents": [
+          "NodePanelTitle:",
+          "NodePanel:NodePanel_F_DeFlicker2_1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:",
+          "MultiPanel:Properties.1",
+          "QStackedWidget:"
+        ]
+      }
+    ],
+    "<b>amount</b><br>Use this to reduce flicker without removing it entirely; smaller values mean more will be left behind.": [
+      {
+        "snapshot_index": 2,
+        "snapshot_name": "F_DeFlicker2_1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_deflicker2_v403",
+        "widget_index": 90,
+        "widget_class": "MultiView_Group",
+        "widget_object": "amount",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_DeFlicker2_1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<div>F_ReGrain 4.6v4.539211<p>F_ReGrain is used to add grain to a sequence. It can either replicate the grain from the 'Grain' input, or apply stock grain. The response of grain to luminance can also be sampled from the 'Grain' input. Each press of the 'Analyse Response' button will add samples to the the response curve. This curve can be tweaked with several parameters.<p>Help-&gt;Documentation contains a more detailed description of this plug-in.<p>Copyright 2026 The Foundry all rights reserved.</div>": [
+      {
+        "snapshot_index": 3,
+        "snapshot_name": "F_ReGrain1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_regrain_v403",
+        "widget_index": 34,
+        "widget_class": "QToolButton",
+        "widget_object": "NodeHelpButton",
+        "property": "toolTip",
+        "parents": [
+          "NodePanelTitle:",
+          "NodePanel:NodePanel_F_ReGrain1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:",
+          "MultiPanel:Properties.1",
+          "QStackedWidget:"
+        ]
+      }
+    ],
+    "<b>output</b><br>Render the regrained source or a grain test plate.": [
+      {
+        "snapshot_index": 3,
+        "snapshot_name": "F_ReGrain1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_regrain_v403",
+        "widget_index": 72,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "output",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_ReGrain1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>analyse</b><br>Press this button to analyse the grain.": [
+      {
+        "snapshot_index": 3,
+        "snapshot_name": "F_ReGrain1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_regrain_v403",
+        "widget_index": 77,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "analyse",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_ReGrain1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>amount</b><br>Scales the intensity of the grain.": [
+      {
+        "snapshot_index": 3,
+        "snapshot_name": "F_ReGrain1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_regrain_v403",
+        "widget_index": 82,
+        "widget_class": "MultiView_Group",
+        "widget_object": "amount",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_ReGrain1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>grainType</b><br>Use a preset grain stock or analyse the Grain clip to get a sample.": [
+      {
+        "snapshot_index": 3,
+        "snapshot_name": "F_ReGrain1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_regrain_v403",
+        "widget_index": 107,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "grainType",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_ReGrain1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>presetStock</b><br>The grain type to use.": [
+      {
+        "snapshot_index": 3,
+        "snapshot_name": "F_ReGrain1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_regrain_v403",
+        "widget_index": 126,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "presetStock",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_ReGrain1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>size</b><br>Scales up or down the size of the grain.": [
+      {
+        "snapshot_index": 3,
+        "snapshot_name": "F_ReGrain1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_regrain_v403",
+        "widget_index": 136,
+        "widget_class": "MultiView_Group",
+        "widget_object": "size",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_ReGrain1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>framesUsed</b><br>Choose the amount of frames in the frame range you want to use for the repair.": [
+      {
+        "snapshot_index": 4,
+        "snapshot_name": "F_RigRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_rigremoval_v403",
+        "widget_index": 31,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "framesUsed",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_RigRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<div>F_RigRemoval 4.6v4.539211<p>F_RigRemoval is used to remove foreground items from a scene, using inter-frame motion to guess at a reconstruction for the missing data behind the foreground object.<p>The foreground region has to be masked through the whole sequence, either with a white shape in the Mask sequence, using the box region or using the alpha channel.<p>Red regions indicate areas which haven't (or can't) be reconstructed. It may be necessary to increase Frames Used to include more frames before the repair can be completed.<p>RigRemoval performs best where the background behind the foreground object is 'static'; that is - apart from DVE-style moves it doesn't vary much from frame to frame.<p>Help-&gt;Documentation contains a more detailed description of this plug-in.<p>Copyright 2026 The Foundry all rights reserved.</div>": [
+      {
+        "snapshot_index": 4,
+        "snapshot_name": "F_RigRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_rigremoval_v403",
+        "widget_index": 35,
+        "widget_class": "QToolButton",
+        "widget_object": "NodeHelpButton",
+        "property": "toolTip",
+        "parents": [
+          "NodePanelTitle:",
+          "NodePanel:NodePanel_F_RigRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:",
+          "MultiPanel:Properties.1",
+          "QStackedWidget:"
+        ]
+      }
+    ],
+    "<b>frameRange</b><br>Rig removal searches the clip for good repairs. Increase this to search more frames in the clip.": [
+      {
+        "snapshot_index": 4,
+        "snapshot_name": "F_RigRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_rigremoval_v403",
+        "widget_index": 50,
+        "widget_class": "MultiView_Group",
+        "widget_object": "frameRange",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_RigRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>rigRegion</b><br>What is used to define the rig region. The rig region should contain the object you want removed.": [
+      {
+        "snapshot_index": 4,
+        "snapshot_name": "F_RigRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_rigremoval_v403",
+        "widget_index": 102,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "rigRegion",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_RigRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>framesSearched</b><br>Whether to search forwards, backwards or in both directions for good repairs.": [
+      {
+        "snapshot_index": 4,
+        "snapshot_name": "F_RigRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_rigremoval_v403",
+        "widget_index": 134,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "framesSearched",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_RigRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>maxRigMove</b><br>The maximum area around the rig region searched for missing data.": [
+      {
+        "snapshot_index": 4,
+        "snapshot_name": "F_RigRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_rigremoval_v403",
+        "widget_index": 139,
+        "widget_class": "MultiView_Group",
+        "widget_object": "maxRigMove",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_RigRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<div>F_Steadiness 4.6v4.539211<p>F_Steadiness calculates a four corner pin on a clip so that all frames in a clip are locked to a single frame or the pin is calculated by smoothing out a window of motion about the current frame.<p>F_Steadiness will not work properly if used on a render farm with 'Incremental Lock' turned on and must instead be processed locally.<p>Help-&gt;Documentation contains a more detailed description of this plug-in.<p>Copyright 2026 The Foundry all rights reserved.</div>": [
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 84,
+        "widget_class": "QToolButton",
+        "widget_object": "NodeHelpButton",
+        "property": "toolTip",
+        "parents": [
+          "NodePanelTitle:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:",
+          "MultiPanel:Properties.1",
+          "QStackedWidget:"
+        ]
+      }
+    ],
+    "<b>mode</b><br>How to steady, either by locking to a single frame, or smoothing out a move.": [
+      {
+        "snapshot_index": 5,
+        "snapshot_name": "F_Steadiness1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_steadiness_v403",
+        "widget_index": 119,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "mode",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_Steadiness1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>deleteTrackKeysBwd</b><br>Delete all track keys backwards.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 3,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "deleteTrackKeysBwd",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>lumBlockSize</b><br>The size of the blocks used to correct the luminance.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 4,
+        "widget_class": "MultiView_Group",
+        "widget_object": "lumBlockSize",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>smartTrack</b><br>Smart Track.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 8,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "smartTrack",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>deleteAllTrackKeys</b><br>Delete all track keys.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 20,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "deleteAllTrackKeys",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>deleteAll</b><br>Delete all keys.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 30,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "deleteAll",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>onScreenWire</b><br>Show/Hide the on-screen wire widget": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 34,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "onScreenWire",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>range</b><br>The range of frames to track the wire over.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 35,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "range",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>repairMethod</b><br>The type of repair that will be applied.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 45,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "repairMethod",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>stepFwd</b><br>Step Forwards.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 47,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "stepFwd",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>start</b><br>Frame from which the wire exists.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 48,
+        "widget_class": "MultiView_Group",
+        "widget_object": "start",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<div>F_WireRemoval 4.6v4.539211<p>Many effects movies feature complicated stunts that require an actor to be suspended by wires for their safety. These wires need to be digitally removed.<p>There are many ways of doing this including painting the wires out frame by frame and replacing large parts of the background to cover the wires. The method used depends on the type of image under the wire. Furnace is particularly good at replacing the painting method but it also includes tools to assist in clean plating when new backgrouinds have to be tracked into place.<p>F_WireRemoval is particularly good at removing wires over heavily motion blurred backgrounds or wires over smoke, dust or clouds. It can be used to remove each wire in a sequence or to quickly create a clean plate which can then be tracked into place.<p>Help-&gt;Documentation contains a more detailed description of this plug-in.<p>Copyright 2026 The Foundry all rights reserved.</div>": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 54,
+        "widget_class": "QToolButton",
+        "widget_object": "NodeHelpButton",
+        "property": "toolTip",
+        "parents": [
+          "NodePanelTitle:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:",
+          "MultiPanel:Properties.1",
+          "QStackedWidget:"
+        ]
+      }
+    ],
+    "<b>showUI</b><br>Show/Hide the on-screen wire controls.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 56,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "showUI",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>output</b><br>What to output.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 59,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "output",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>deleteTrackKeysFwd</b><br>Delete all track keys forewards.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 66,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "deleteTrackKeysFwd",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>trackFwd</b><br>Track Forwards.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 77,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "trackFwd",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>deleteTrackKeyStepBwd</b><br>Delete one track key backwards.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 79,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "deleteTrackKeyStepBwd",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>filterSize</b><br>Increase this to smooth the repair and retain more grain (at the expense of small scale image details).": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 80,
+        "widget_class": "MultiView_Group",
+        "widget_object": "filterSize",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>lumCorrect</b><br>Corrects the luminance of the repair": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 87,
+        "widget_class": "AnimatedCheckButton",
+        "widget_object": "lumCorrect",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>deleteTrackKey</b><br>Delete current track key.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 96,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "deleteTrackKey",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>setUserKeyFrame</b><br>Set user keyframe.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 99,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "setUserKeyFrame",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>tempOffset</b><br>The temporal offset of the frames used for the motion repairs.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 133,
+        "widget_class": "MultiView_Group",
+        "widget_object": "tempOffset",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>wireType</b><br>The type of wire.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 134,
+        "widget_class": "Enumeration_Widget",
+        "widget_object": "wireType",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>snapToWire</b><br>Snap To Wire.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 146,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "snapToWire",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>end</b><br>Frame until which the wire exists.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 158,
+        "widget_class": "MultiView_Group",
+        "widget_object": "end",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>trackBwd</b><br>Track Backwards.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 160,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "trackBwd",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>deleteUserKeyFrame</b><br>Delete user keyframe.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 161,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "deleteUserKeyFrame",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>deleteTrackKeyStepFwd</b><br>Delete one track key forewards.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 170,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "deleteTrackKeyStepFwd",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ],
+    "<b>stepBwd</b><br>Step Backwards.": [
+      {
+        "snapshot_index": 6,
+        "snapshot_name": "F_WireRemoval1",
+        "node_class": "OFXuk.co.thefoundry.furnace.f_wireremoval_v403",
+        "widget_index": 173,
+        "widget_class": "KnobScriptButton",
+        "widget_object": "stepBwd",
+        "property": "toolTip",
+        "parents": [
+          "QWidget:KnobPanel",
+          "QStackedWidget:qt_tabwidget_stackedwidget",
+          "QTabWidget:",
+          "NodePanel:NodePanel_F_WireRemoval1",
+          "QWidget:",
+          "QWidget:qt_scrollarea_viewport",
+          "QScrollArea:"
+        ]
+      }
+    ]
+  }
+}

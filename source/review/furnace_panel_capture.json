@@ -1,0 +1,644 @@
+{
+  "schema": "nuke-panel-display-capture-v1",
+  "host": "Nuke17.1v2",
+  "sources": {
+    "ViewMetaData1": [
+      [
+        "ViewMetaData1",
+        "KnobLineEdit",
+        "text"
+      ]
+    ],
+    "About": [
+      [
+        "F_Align1",
+        "KnobScriptButton",
+        "text"
+      ],
+      [
+        "F_DeFlicker2_1",
+        "KnobScriptButton",
+        "text"
+      ],
+      [
+        "F_ReGrain1",
+        "KnobScriptButton",
+        "text"
+      ],
+      [
+        "F_RigRemoval1",
+        "KnobScriptButton",
+        "text"
+      ],
+      [
+        "F_Steadiness1",
+        "KnobScriptButton",
+        "text"
+      ],
+      [
+        "F_WireRemoval1",
+        "KnobScriptButton",
+        "text"
+      ]
+    ],
+    "F_Align1": [
+      [
+        "F_Align1",
+        "KnobLineEdit",
+        "text"
+      ]
+    ],
+    "Specified Range": [
+      [
+        "F_Align1",
+        "Enumeration_Widget",
+        "items"
+      ],
+      [
+        "F_Steadiness1",
+        "Enumeration_Widget",
+        "items"
+      ],
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "F_DeFlicker2_1": [
+      [
+        "F_DeFlicker2_1",
+        "KnobLineEdit",
+        "text"
+      ]
+    ],
+    "Use Motion": [
+      [
+        "F_DeFlicker2_1",
+        "AnimatedCheckButton",
+        "text"
+      ]
+    ],
+    "DeFlicker Amount": [
+      [
+        "F_DeFlicker2_1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Block Size": [
+      [
+        "F_DeFlicker2_1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Grain Type": [
+      [
+        "F_ReGrain1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Grain Plate": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Grain Size": [
+      [
+        "F_ReGrain1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Preset Stock": [
+      [
+        "F_ReGrain1",
+        "QLabel",
+        "text"
+      ],
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "F_ReGrain1": [
+      [
+        "F_ReGrain1",
+        "KnobLineEdit",
+        "text"
+      ]
+    ],
+    "From Grain Clip": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Grain Amount": [
+      [
+        "F_ReGrain1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "FUJIF250Under 2K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "FUJIF500 2K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak200T 2K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak200TOver 2K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak200TUnder 2K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak320T 2K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak320TOver 2K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak320TUnder 2K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak500T 2K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "FUJIF250Under 4K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "FUJIF500 4K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak200T 4K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak200TOver 4K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak200TUnder 4K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak320T 4K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak320TOver 4K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak320TUnder 4K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Kodak500T 4K": [
+      [
+        "F_ReGrain1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "All Frames": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Half of Frames": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Quarter of Frames": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "10% of Frames": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Max 25 Frames": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "F_RigRemoval1": [
+      [
+        "F_RigRemoval1",
+        "KnobLineEdit",
+        "text"
+      ]
+    ],
+    "Frames Searched": [
+      [
+        "F_RigRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Frames Used in Range": [
+      [
+        "F_RigRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Max Rig Movement": [
+      [
+        "F_RigRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Rig Region Box": [
+      [
+        "F_RigRemoval1",
+        "GroupButton",
+        "text"
+      ]
+    ],
+    "Src Alpha": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Src Inverted Alpha": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "RigMask Luminance": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "RigMask Inverted Luminance": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "RigMask Alpha": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "RigMask Inverted Alpha": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Rig Region": [
+      [
+        "F_RigRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Forward and Backward": [
+      [
+        "F_RigRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "F_Steadiness1": [
+      [
+        "F_Steadiness1",
+        "KnobLineEdit",
+        "text"
+      ]
+    ],
+    "Incremental Lock": [
+      [
+        "F_Steadiness1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Absolute Lock": [
+      [
+        "F_Steadiness1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "On-Screen Wire": [
+      [
+        "F_WireRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "F_WireRemoval1": [
+      [
+        "F_WireRemoval1",
+        "KnobLineEdit",
+        "text"
+      ]
+    ],
+    "Track Start": [
+      [
+        "F_WireRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Spatial": [
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Temporal with Static Scene": [
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Temporal with Moving Scene": [
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Clean Plate": [
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Track Range": [
+      [
+        "F_WireRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Show On Screen Controls": [
+      [
+        "F_WireRemoval1",
+        "AnimatedCheckButton",
+        "text"
+      ]
+    ],
+    "Repair": [
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ],
+      [
+        "F_WireRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Wire Matte": [
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Repair Matted": [
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Luminance Correct": [
+      [
+        "F_WireRemoval1",
+        "AnimatedCheckButton",
+        "text"
+      ]
+    ],
+    "Lum Block Size": [
+      [
+        "F_WireRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Temporal Offset": [
+      [
+        "F_WireRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ],
+    "Two Points": [
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Three Points": [
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Five Points": [
+      [
+        "F_WireRemoval1",
+        "Enumeration_Widget",
+        "items"
+      ]
+    ],
+    "Track End": [
+      [
+        "F_WireRemoval1",
+        "QLabel",
+        "text"
+      ]
+    ]
+  },
+  "reviewed_sources": [
+    "10% of Frames",
+    "Absolute Lock",
+    "All Frames",
+    "Block Size",
+    "Clean Plate",
+    "DeFlicker Amount",
+    "Five Points",
+    "Forward and Backward",
+    "Frames Searched",
+    "Frames Used in Range",
+    "From Grain Clip",
+    "Grain Amount",
+    "Grain Plate",
+    "Grain Size",
+    "Grain Type",
+    "Half of Frames",
+    "Incremental Lock",
+    "Lum Block Size",
+    "Luminance Correct",
+    "Max 25 Frames",
+    "Max Rig Movement",
+    "On-Screen Wire",
+    "Preset Stock",
+    "Quarter of Frames",
+    "Repair",
+    "Repair Matted",
+    "Rig Region",
+    "Rig Region Box",
+    "RigMask Alpha",
+    "RigMask Inverted Alpha",
+    "RigMask Inverted Luminance",
+    "RigMask Luminance",
+    "Show On Screen Controls",
+    "Spatial",
+    "Specified Range",
+    "Src Alpha",
+    "Src Inverted Alpha",
+    "Temporal Offset",
+    "Temporal with Moving Scene",
+    "Temporal with Static Scene",
+    "Three Points",
+    "Track End",
+    "Track Range",
+    "Track Start",
+    "Two Points",
+    "Use Motion",
+    "Wire Matte",
+    "Ref",
+    "RigMask",
+    "CleanPlate"
+  ],
+  "retained": {
+    "ViewMetaData1": "Editable node name; graph caption uses native-name display rule",
+    "F_Align1": "Editable node name; graph caption uses native-name display rule",
+    "F_DeFlicker2_1": "Editable node name; graph caption uses native-name display rule",
+    "F_ReGrain1": "Editable node name; graph caption uses native-name display rule",
+    "FUJIF250Under 2K": "Film stock/product preset identifier",
+    "FUJIF500 2K": "Film stock/product preset identifier",
+    "Kodak200T 2K": "Film stock/product preset identifier",
+    "Kodak200TOver 2K": "Film stock/product preset identifier",
+    "Kodak200TUnder 2K": "Film stock/product preset identifier",
+    "Kodak320T 2K": "Film stock/product preset identifier",
+    "Kodak320TOver 2K": "Film stock/product preset identifier",
+    "Kodak320TUnder 2K": "Film stock/product preset identifier",
+    "Kodak500T 2K": "Film stock/product preset identifier",
+    "FUJIF250Under 4K": "Film stock/product preset identifier",
+    "FUJIF500 4K": "Film stock/product preset identifier",
+    "Kodak200T 4K": "Film stock/product preset identifier",
+    "Kodak200TOver 4K": "Film stock/product preset identifier",
+    "Kodak200TUnder 4K": "Film stock/product preset identifier",
+    "Kodak320T 4K": "Film stock/product preset identifier",
+    "Kodak320TOver 4K": "Film stock/product preset identifier",
+    "Kodak320TUnder 4K": "Film stock/product preset identifier",
+    "Kodak500T 4K": "Film stock/product preset identifier",
+    "F_RigRemoval1": "Editable node name; graph caption uses native-name display rule",
+    "F_Steadiness1": "Editable node name; graph caption uses native-name display rule",
+    "F_WireRemoval1": "Editable node name; graph caption uses native-name display rule"
+  },
+  "qt_catalog_sources": [
+    "About"
+  ]
+}

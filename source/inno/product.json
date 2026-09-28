@@ -9,7 +9,9 @@
     "NukeStudioChineseLauncher.exe": "build/out/NukeStudioChineseLauncher.exe",
     "translations/dictionary_ui_zh.json": "source/translations/dictionary_ui_zh.json",
     "translations/dictionary_qm_zh.json": "source/translations/dictionary_qm_zh.json",
+    "translations/qt_official_zh_CN.qm": "build/out/translations/qt_official_zh_CN.qm",
     "qt5/translations/dictionary_ui_zh.json": "source/translations/dictionary_ui_zh.json",
-    "qt5/translations/dictionary_qm_zh.json": "build/compat/qt5.15.2/dictionary_qm_zh.json"
+    "qt5/translations/dictionary_qm_zh.json": "build/compat/qt5.15.2/dictionary_qm_zh.json",
+    "qt5/translations/qt_official_zh_CN.qm": "build/compat/qt5.15.2/translations/qt_official_zh_CN.qm"
   }
 }

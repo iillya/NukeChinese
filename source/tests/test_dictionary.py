@@ -34,11 +34,34 @@ def read(path):
 
 
 def main():
-    ui = read(ROOT / "source/translations/dictionary_ui_zh.json")["translations"]
+    ui_document = read(ROOT / "source/translations/dictionary_ui_zh.json")
+    ui = ui_document["translations"]
     qt = read(ROOT / "source/translations/dictionary_qm_zh.json")["translations"]
     # Reviewed dynamic menu aliases must remain translated across rebuilds.
     for label, translated in read(ROOT / "source/review/node_menu_labels_20260928.json").items():
         assert ui.get(label) == translated, label
+
+    furnace = read(ROOT / "source/review/furnace_panel_capture.json")
+    for source in furnace["reviewed_sources"]:
+        assert source in ui, source
+    assert set(furnace["sources"]) <= (
+        set(furnace["reviewed_sources"]) | furnace["retained"].keys() |
+        set(furnace["qt_catalog_sources"])
+    )
+    for source in furnace["qt_catalog_sources"]:
+        assert source in qt, source
+    reviewed_viewer_messages = read(ROOT / "source/review/furnace_analysis_resources.json")["sources"]
+    assert set(ui_document["viewer_overlay_sources"]) == set(reviewed_viewer_messages)
+    for source in reviewed_viewer_messages:
+        assert source in ui, source
+    for source, target in {
+        "Render During Analysis": "分析时渲染",
+        "Clear Analysis": "清除分析",
+        "No valid key framed analysis found, please press Analyse.":
+            "未找到有效的关键帧分析，请点击“分析”。",
+        "Ref": "参考",
+    }.items():
+        assert ui[source] == target, source
 
     studio_capture = read(ROOT / "source/review/studio_live_capture_20260928.json")
     added = studio_capture["added_fixed_sources"] + studio_capture["added_multiline_sources"]
@@ -117,6 +140,10 @@ def main():
         assert source in ui, source
         if source in reviewed_notes:
             assert ui[source] == reviewed_notes[source], source
+    cached_notes = read(ROOT / "source/translations/dictionary_ui_zh.json")["cached_note_size_sources"]
+    assert len(cached_notes) == len(set(cached_notes))
+    assert set(cached_notes) == (official_sources | reviewed_notes.keys()) & ui.keys()
+    assert all(source in ui for source in cached_notes)
 
     for a, b in {**qt, **ui}.items():
         assert isinstance(b, str) and b.strip() and "\ufffd" not in a + b, a

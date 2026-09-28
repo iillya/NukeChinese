@@ -1,0 +1,22 @@
+{
+  "schema": "nuke-reviewed-plugin-display-resources-v1",
+  "source_plugin": "C:\\Program Files\\Nuke17.1v2\\plugins\\F_Furnace.ofx.bundle\\Contents\\Win64\\F_Furnace.ofx",
+  "sha256": "63b5943ffa9c6cc033871962cd18e13c0e70f831f0fd37ef545f07dc72c758e8",
+  "sources": [
+    "Analysis Cleared",
+    "No valid key framed analysis found, please press Analyse.",
+    "Note : no valid key framed analysis found. Analysing during render.",
+    "Please connect a grain clip to analyse grain from.",
+    "Please position the analysis region over a flat area of a frame.",
+    "Please position the analysis region over a flat area of the grain clip.",
+    "Please set the Plate Size and position the analysis region over a flat area of a frame.",
+    "Smoothing Analysis",
+    "The clip from which the grain was analysed has changed. Press Analyse or move the analysis region to re-analyse grain.",
+    "The clip from which the noise was analysed has changed. Press Analyse or move the analysis region to re-analyse noise.",
+    "The source clip is a static frame, no useful analysis will be possible.",
+    "The specified range does not have any frames to analyse.",
+    "Unable to analyse - not enough valid frames in range.",
+    "You cannot analyse without a license!",
+    "Auto-analyse failed to auto select a noise region, please 'Auto-analyse' on a different frame or use 'Sample Region' and select the noise region manually."
+  ]
+}

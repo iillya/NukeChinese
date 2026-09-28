@@ -5,6 +5,13 @@
 
 int main(int argc, char** argv) {
     QApplication app(argc, argv);
+    if (argc != 2) return 6;
+    g_plugInDir = QString::fromLocal8Bit(argv[1]);
+    if (!loadOfficialQtTranslator(&app)) return 7;
+    syncOfficialQtTranslator(&app);
+    if (!g_officialQtTranslatorInstalled ||
+        QCoreApplication::translate("QDialogButtonBox", "OK") != QStringLiteral("确定") ||
+        QCoreApplication::translate("Nuke", "Cache") != QStringLiteral("Cache")) return 8;
     g_guiThreadId.store(GetCurrentThreadId());
     g_translations.emplace("Node Graph", "节点图");
     g_translations.emplace("Parameters", "参数");
@@ -25,6 +32,8 @@ int main(int argc, char** argv) {
     if (item->property("text").toString() != QStringLiteral("Parameters") ||
         item->property("nuke_text_source").isValid()) return 4;
     g_enabled = false;
+    syncOfficialQtTranslator(&app);
+    if (QCoreApplication::translate("QDialogButtonBox", "OK") != QStringLiteral("OK")) return 9;
     if (item->property("text").toString() != QStringLiteral("Parameters")) return 5;
     delete item;
     g_guiThreadId.store(0);

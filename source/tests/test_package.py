@@ -48,6 +48,12 @@ class PackageSnapshotTests(unittest.TestCase):
         self.assertIn(r"qt5\NukeChineseHook.dll", entries)
         self.assertIn(r"translations\dictionary_qm_zh.json", entries)
         self.assertIn(r"qt5\translations\dictionary_qm_zh.json", entries)
+        self.assertIn(r"translations\qt_official_zh_CN.qm", entries)
+        self.assertIn(r"qt5\translations\qt_official_zh_CN.qm", entries)
+        self.assertNotEqual(
+            hashlib.sha256(entries[r"translations\qt_official_zh_CN.qm"].read_bytes()).digest(),
+            hashlib.sha256(entries[r"qt5\translations\qt_official_zh_CN.qm"].read_bytes()).digest(),
+        )
         self.assertEqual(entries[r"translations\dictionary_ui_zh.json"],
                          entries[r"qt5\translations\dictionary_ui_zh.json"])
         qt6 = json.loads(entries[r"translations\dictionary_qm_zh.json"].read_text(

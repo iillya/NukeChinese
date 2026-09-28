@@ -1,4 +1,9 @@
-"""Inspect native default node names in an isolated Nuke terminal session."""
+"""Inspect native default node names in an isolated Nuke terminal session.
+
+The knobs.json DLL/gizmo candidate set is only the terminal portion. Follow this
+with node_menu_name_inventory.py in an empty disposable GUI, then run
+build_node_names.py --sync-menu to merge observed menu/registered factories.
+"""
 
 import json
 from pathlib import Path

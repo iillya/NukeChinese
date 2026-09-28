@@ -15,14 +15,17 @@
 //                it follows the Qt 6 public style API.
 //  ItemViewLayer Read-only DisplayRole proxy for stock list/tree/table
 //                delegates; their original editor behavior remains active.
-//  PaintLayer    QPainter::drawText IAT hook for QWidget-painted text only.
+//  PaintLayer    QPainter::drawText IAT hook for QWidget text and reviewed
+//                visible Viewer warning overlays only.
 //                All 8 overloads return void, so the hook is ABI-safe; it never
 //                double-translates because lookup requires English source labels.
-//  MeasureLayer  QProxyStyle::itemTextRect measures translated text only inside
-//                the style's display call. General QFontMetrics queries keep
-//                their host-defined results.
-//  Data model    Node/knob values, models, QML bindings and
-//                QCoreApplication::translate results retain their source values.
+//  MeasureLayer  Unified QFontMetrics/F hooks measure translated text in UI
+//                modules, so native layout and painting use the same strings.
+//                Original metrics remain available for graph anchor offsets.
+//  Qt catalog    The official, context-scoped Qt Chinese QTranslator supplements
+//                display hooks for stock Qt dialogs and controls. Nuke's own
+//                action text and internal lookup identifiers stay host-owned.
+//  Data model    Node/knob values, models and QML bindings retain their source values.
 //                Host QAction and property-tab captions retain their source
 //                text; only paint and widget layout are localized.
 //                Reviewed top-level window captions use a native display-only
@@ -54,6 +57,7 @@
 #include <unordered_map>
 #include <algorithm>
 #include <cstring>
+#include <cwchar>
 #include <utility>
 #include <functional>
 #include <atomic>
@@ -79,6 +83,7 @@
 #include <QtCore/QPointer>
 #include <QtCore/QSet>
 #include <QtCore/QScopedValueRollback>
+#include <QtCore/QTranslator>
 #include <QtCore/QModelIndex>
 #include <QtCore/QAbstractItemModel>
 #if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
@@ -128,6 +133,8 @@
 #include <QtQuick/QQuickItem>
 #include <QtQuickWidgets/QQuickWidget>
 
+#include "font_metrics_hooks.h"
+
 // ---------------------------------------------------------------------------
 // Version / identity
 // ---------------------------------------------------------------------------
@@ -139,10 +146,12 @@ extern "C" __declspec(dllexport) const char* __cdecl nuke_localizer_version() {
 #if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
 static const wchar_t* kGuiModule = L"Qt6Gui.dll";
 static const wchar_t* kCoreModule = L"Qt6Core.dll";
+static const wchar_t* kWidgetsModule = L"Qt6Widgets.dll";
 static constexpr const char* kGuiImportModule = "Qt6Gui.dll";
 #else
 static const wchar_t* kGuiModule = L"Qt5Gui.dll";
 static const wchar_t* kCoreModule = L"Qt5Core.dll";
+static const wchar_t* kWidgetsModule = L"Qt5Widgets.dll";
 static constexpr const char* kGuiImportModule = "Qt5Gui.dll";
 #endif
 static const wchar_t* kHookDllPrefix = L"NukeChineseHook";
@@ -151,11 +160,14 @@ static const wchar_t* kHookDllPrefix = L"NukeChineseHook";
 // Global state
 // ---------------------------------------------------------------------------
 static std::atomic<bool> g_enabled{true};
+static QPointer<QTranslator> g_officialQtTranslator;
+static bool g_officialQtTranslatorInstalled = false;
 static int       g_toggleKey        = Qt::Key_F12;    // 中/英 toggle hotkey (default F12)
 static bool      g_hotkeyDlgOpen    = false;         // while the rebind dialog is up
 static QString   g_plugInDir;
 static HMODULE   g_selfModule       = nullptr;
 static bool      g_hooksInstalled   = false;
+static std::unordered_map<void*, void*> g_fontMetricReplacements;
 // Checking QThread::currentThread() can adopt an otherwise native host worker.
 // Reject non-GUI hook calls before touching Qt thread state or widget objects.
 static std::atomic<DWORD> g_guiThreadId{0};
@@ -169,6 +181,8 @@ static NukeTemplates::Catalog g_templates;
 static QHash<QString, QString> g_nodeDisplayNames;
 static QHash<QString, QString> g_nodeCaptionOperations;
 static QHash<QString, QString> g_nodeCaptionStates;
+static QSet<QString> g_cachedNoteSizeSources;
+static QSet<QString> g_viewerOverlaySources;
 // Lower-cased dictionary keys sorted for O(log N) elided-text lookups.
 static std::vector<std::pair<std::string, std::string>> g_sortedKeys;     // lowercased -> original
 // Cache complete results, including misses, in Qt's native string format.
@@ -234,6 +248,7 @@ static std::vector<QPointer<T>> guardedObjects(const QList<T*>& objects) {
     return result;
 }
 static void captureUntranslated();
+static void trackWidthLifetime(QWidget* widget);
 
 // Nuke's node graph paints through a GLWindow QPaintDevice rather than a
 // QWidget. Resolve the host's public export at runtime and admit only the
@@ -307,6 +322,8 @@ static void loadDictionaries() {
     g_nodeDisplayNames.clear();
     g_nodeCaptionOperations.clear();
     g_nodeCaptionStates.clear();
+    g_cachedNoteSizeSources.clear();
+    g_viewerOverlaySources.clear();
     g_sortedKeys.clear();
     // Loading is a startup/idle operation, never concurrent with lookups.
     // Invalidate every thread's cache lazily, including when the folder is gone.
@@ -334,6 +351,18 @@ static void loadDictionaries() {
             if (g_translations.size() >= 100000 &&
                 g_translations.find(key) == g_translations.end()) continue;
             g_translations[key] = value.toUtf8().toStdString();
+        }
+        const QJsonArray cachedNotes = document.object()
+            .value(QLatin1String("cached_note_size_sources")).toArray();
+        for (const QJsonValue& entry : cachedNotes) {
+            if (entry.isString() && map.contains(entry.toString()))
+                g_cachedNoteSizeSources.insert(entry.toString());
+        }
+        const QJsonArray viewerMessages = document.object()
+            .value(QLatin1String("viewer_overlay_sources")).toArray();
+        for (const QJsonValue& entry : viewerMessages) {
+            if (entry.isString() && map.contains(entry.toString()))
+                g_viewerOverlaySources.insert(entry.toString());
         }
     }
     // Equivalent names and typo candidates use Houdini's guarded catalog.
@@ -378,6 +407,33 @@ static void loadDictionaries() {
     }
     std::sort(g_sortedKeys.begin(), g_sortedKeys.end(),
               [](const auto& a, const auto& b) { return a.first < b.first; });
+}
+
+// Qt's own context-scoped catalog covers stock dialogs that never enter our
+// paint hooks. It is deliberately separate from the flat Nuke UI dictionary:
+// using the flat catalog as a QTranslator would also change strings that host
+// code passes to menu()/knob() as lookup identifiers.
+static bool loadOfficialQtTranslator(QApplication* app) {
+    if (!app) return false;
+    if (g_officialQtTranslator) return true;
+    auto* translator = new QTranslator(app);
+    if (!translator->load(g_plugInDir + QStringLiteral("/translations/qt_official_zh_CN.qm"))) {
+        delete translator;
+        return false;
+    }
+    g_officialQtTranslator = translator;
+    return true;
+}
+
+static void syncOfficialQtTranslator(QApplication* app) {
+    if (!app || !g_officialQtTranslator ||
+        g_officialQtTranslatorInstalled == g_enabled.load()) return;
+    if (g_enabled) {
+        g_officialQtTranslatorInstalled = app->installTranslator(g_officialQtTranslator);
+    } else {
+        app->removeTranslator(g_officialQtTranslator);
+        g_officialQtTranslatorInstalled = false;
+    }
 }
 
 // ---------------------------------------------------------------------------
@@ -553,7 +609,14 @@ struct PaintAuditEntry {
 static QHash<QString, PaintAuditEntry> g_paintAudit;
 #ifdef NUKE_LOCALIZER_PROBE_BUILD
 static QHash<QString, int> g_paintTranslationHits;
-static QHash<QString, qreal> g_dagTextOffsets;
+static QHash<QString, QJsonObject> g_dagPointSamples;
+static QHash<QString, int> g_metricProbeCalls;
+static void observeMetricText(const QString& source, const char* operation) {
+    if (qEnvironmentVariable("NUKE_CHINESE_NODE_PROBE") != QLatin1String("1") ||
+        (!source.contains(QLatin1String("This example displaces")) &&
+         !source.contains(QLatin1String("based on a noise image")))) return;
+    ++g_metricProbeCalls[QString::fromLatin1(operation) + QChar(0x1f) + source];
+}
 #endif
 static bool paintAuditEnabled() {
     static const bool enabled = [] {
@@ -731,6 +794,13 @@ static QString translated(const QString& raw) {
     return g_enabled ? cachedTranslation(raw) : QString();
 }
 
+// Nuke caches StickyNote background size across language switches. Reserve
+// both languages for reviewed complete annotations; ordinary control sizes and
+// every line's horizontal advance continue to follow the displayed language.
+static QString cachedNoteSizeTranslation(const QString& source) {
+    return g_cachedNoteSizeSources.contains(source) ? cachedTranslation(source) : QString();
+}
+
 // ---------------------------------------------------------------------------
 // Item-view delegate: translate only the index handed to the original
 // delegate for painting and measurement. The view's source model and every
@@ -844,25 +914,6 @@ class ChineseProxyStyle : public QProxyStyle {
 public:
     using QProxyStyle::QProxyStyle;
 
-    QSize sizeFromContents(ContentsType type, const QStyleOption* option,
-                           const QSize& contentsSize,
-                           const QWidget* widget = nullptr) const override {
-        if (g_enabled && type == CT_MenuBarItem && option) {
-            if (const auto* item = qstyleoption_cast<const QStyleOptionMenuItem*>(option)) {
-                const QString display = translated(item->text);
-                if (!display.isEmpty()) {
-                    QStyleOptionMenuItem copy(*item);
-                    copy.text = display;
-                    QSize measured = contentsSize;
-                    measured.setWidth(QFontMetrics(item->font)
-                        .size(Qt::TextShowMnemonic, display).width());
-                    return QProxyStyle::sizeFromContents(type, &copy, measured, widget);
-                }
-            }
-        }
-        return QProxyStyle::sizeFromContents(type, option, contentsSize, widget);
-    }
-
     void drawControl(ControlElement element, const QStyleOption* option,
                      QPainter* painter, const QWidget* widget = nullptr) const override {
         if (option && element == CE_ItemViewItem) {
@@ -900,28 +951,6 @@ public:
         const QString tr = translated(text);
         recordPaintAudit(text, tr);
         const QString draw = tr.isEmpty() ? text : tr;
-        // QMenuBar caches action widths from the English QAction text. Keep
-        // those host-owned actions intact and fit only this translated paint.
-        auto* menuBar = painter ? dynamic_cast<QMenuBar*>(painter->device()) : nullptr;
-        const bool menuBarText = menuBar && !tr.isEmpty();
-        QFont originalFont;
-        bool adjustedFont = false;
-        if (menuBarText && rect.width() > 0) {
-            if (!adjustedFont) originalFont = painter->font();
-            const QFont paintFont = painter->font();
-            if (QFontMetrics(paintFont).horizontalAdvance(draw) > rect.width()) {
-                QFont fitted = paintFont;
-                const int pixels = QFontInfo(paintFont).pixelSize();
-                for (int size = pixels - 1; size >= qMax(8, pixels * 3 / 4); --size) {
-                    fitted.setPixelSize(size);
-                    if (QFontMetrics(fitted).horizontalAdvance(draw) <= rect.width()) {
-                        painter->setFont(fitted);
-                        adjustedFont = true;
-                        break;
-                    }
-                }
-            }
-        }
         // Plugin menu actions share the attribution blue.
         if (text == QStringLiteral("中/英") ||
             text == QStringLiteral("Bilibili 神说要凑数汉化")) {
@@ -933,12 +962,10 @@ public:
             p.setColor(QPalette::WindowText, blue);
             p.setColor(QPalette::ButtonText, blue);
             QProxyStyle::drawItemText(painter, rect, flags, p, enabled, draw, textRole);
-            if (adjustedFont) painter->setFont(originalFont);
             return;
         }
         QProxyStyle::drawItemText(painter, rect, flags, pal, enabled,
                                   draw, textRole);
-        if (adjustedFont) painter->setFont(originalFont);
     }
 
     QRect itemTextRect(const QFontMetrics& fm, const QRect& r, int flags,
@@ -1110,8 +1137,7 @@ static void syncControlDisplayWidth(QWidget* widget, const QString& source,
         g_controlWidths.insert(widget, {originalMinimum, originalMaximum,
             required, requiredMaximum,
             baseWidth, baseAvailable, source});
-        QObject::connect(widget, &QObject::destroyed, QApplication::instance(),
-            [widget] { g_controlWidths.remove(widget); });
+        trackWidthLifetime(widget);
     } else {
         existing->appliedMinimum = required;
         existing->appliedMaximum = requiredMaximum;
@@ -1153,7 +1179,8 @@ static void syncButtonDisplayWidth(QAbstractButton* button) {
     }
     const QString source = button->text();
     const QFontMetrics metrics(button->font());
-    const int sourceWidth = metrics.horizontalAdvance(source);
+    const QString display = translated(source);
+    const int layoutTextWidth = metrics.horizontalAdvance(display.isEmpty() ? source : display);
     // Nuke custom icon buttons can expose a descriptive text() while painting
     // only their icon. Restrict this heuristic to unknown button classes:
     // stock text buttons may have intentionally narrow host size hints.
@@ -1161,12 +1188,12 @@ static void syncButtonDisplayWidth(QAbstractButton* button) {
         qobject_cast<QCheckBox*>(button) || qobject_cast<QRadioButton*>(button) ||
         qobject_cast<QToolButton*>(button);
     if (!stockTextButton && !button->icon().isNull() &&
-        button->sizeHint().width() < sourceWidth + 4) {
+        button->sizeHint().width() < layoutTextWidth + 4) {
         syncControlDisplayWidth(button, {}, 0);
         return;
     }
     const int textField = button->width() -
-        qMax(0, button->sizeHint().width() - sourceWidth);
+        qMax(0, button->sizeHint().width() - layoutTextWidth);
     syncControlDisplayWidth(button, source, textField);
 }
 
@@ -1261,7 +1288,6 @@ static void syncComboPopupWidth(QWidget* popup) {
     // geometry is expanded to accommodate its longest visible Chinese item.
     QPointer<QComboBox> safeCombo(combo);
     const QFontMetrics metrics(combo->font());
-    int widestSource = 0;
     int widestDisplay = 0;
     for (int i = 0; safeCombo && lifetime; ++i) {
         const int count = safeCombo->count();
@@ -1269,7 +1295,6 @@ static void syncComboPopupWidth(QWidget* popup) {
         const QString source = safeCombo->itemText(i);
         if (!safeCombo || !lifetime) return;
         const QString display = translated(source);
-        widestSource = qMax(widestSource, metrics.horizontalAdvance(source));
         widestDisplay = qMax(widestDisplay, metrics.horizontalAdvance(
             display.isEmpty() ? source : display));
     }
@@ -1289,8 +1314,7 @@ static void syncComboPopupWidth(QWidget* popup) {
         qMax(0, nativeWidth - view->viewport()->width()) : state->originalOuterOverhead;
     const int nativeViewWidth = state == g_comboPopupWidths.end() ?
         view->width() : state->originalViewWidth;
-    int required = widestDisplay ? qMax(safeCombo->width(),
-        nativeWidth + qMax(0, widestDisplay - widestSource)) : 0;
+    int required = widestDisplay ? safeCombo->width() : 0;
     const int displayedItemWidth = view->sizeHintForColumn(0);
     if (!view || !lifetime) return;
     const int targetViewport = qMax(widestDisplay, displayedItemWidth);
@@ -1346,8 +1370,7 @@ static void syncComboPopupWidth(QWidget* popup) {
         original.appliedViewMinimum = qMax(original.originalViewMinimum, requiredView);
         original.appliedViewMaximum = qMax(original.originalViewMaximum, requiredView);
         g_comboPopupWidths.insert(popup, original);
-        QObject::connect(popup, &QObject::destroyed, QApplication::instance(),
-            [popup] { g_comboPopupWidths.remove(popup); });
+        trackWidthLifetime(popup);
     } else {
         state->appliedMinimum = required;
         state->appliedMaximum = qMax(nativeMaximum, required);
@@ -1388,407 +1411,59 @@ static void syncGroupBoxDisplayWidth(QGroupBox* group) {
     syncControlDisplayWidth(group, group->title(), group->width() - 16);
 }
 
+// Native menu layout now measures the displayed text itself. Only an explicit
+// host maximum can still clip a popup; retain and restore that one constraint.
 struct MenuWidthState {
-    int minimum = 0;
     int maximum = QWIDGETSIZE_MAX;
-    int naturalWidth = 0;
-    int decorationWidth = 0;
-    int appliedMinimum = 0;
     int appliedMaximum = QWIDGETSIZE_MAX;
 };
 static QHash<QMenu*, MenuWidthState> g_menuWidths;
-// QMenuBar and QTabBar compute item rectangles through their style. A local
-// style can measure each translated title while the host action/tab text
-// remains unchanged. Forward all other style operations to the exact host
-// style object; never give it to QProxyStyle as a base, because that would
-// transfer ownership away from Nuke.
-class DisplayWidthStyle final : public QProxyStyle {
-public:
-    explicit DisplayWidthStyle(QStyle* host) : host_(host) {}
 
-    unsigned int sizePasses() const { return sizePasses_; }
-
-    QSize sizeFromContents(ContentsType type, const QStyleOption* option,
-                           const QSize& contents, const QWidget* widget) const override {
-        if (type == CT_TabBarTab || type == CT_MenuBarItem) ++sizePasses_;
-        if (g_enabled && type == CT_TabBarTab && option &&
-            qobject_cast<const QTabBar*>(widget)) {
-            if (const auto* item = qstyleoption_cast<const QStyleOptionTab*>(option)) {
-                const QString display = translated(item->text);
-                if (!display.isEmpty()) {
-                    // Nuke's horizontal property tabs can have icons and close
-                    // buttons. Preserve those native contents and change only
-                    // the measured text run. Vertical tabs keep their host
-                    // layout because the sizeHint transpose is style-specific.
-                    const bool vertical = item->shape == QTabBar::RoundedWest ||
-                        item->shape == QTabBar::RoundedEast ||
-                        item->shape == QTabBar::TriangularWest ||
-                        item->shape == QTabBar::TriangularEast;
-                    if (!vertical) {
-                        const QFontMetrics metrics = item->fontMetrics;
-                        const int sourceWidth = metrics.size(Qt::TextShowMnemonic,
-                            item->text).width();
-                        const int displayWidth = metrics.size(Qt::TextShowMnemonic,
-                            display).width();
-                        QStyleOptionTab copy(*item);
-                        copy.text = display;
-                        QSize measured = contents;
-                        measured.rwidth() = qMax(0,
-                            contents.width() + displayWidth - sourceWidth);
-                        return delegate()->sizeFromContents(type, &copy, measured, widget);
-                    }
-                }
-            }
-        }
-        if (g_enabled && type == CT_MenuBarItem && option) {
-            if (const auto* item = qstyleoption_cast<const QStyleOptionMenuItem*>(option)) {
-                const QString display = translated(item->text);
-                if (!display.isEmpty()) {
-                    QStyleOptionMenuItem copy(*item);
-                    copy.text = display;
-                    QSize measured = contents;
-                    measured.setWidth(QFontMetrics(item->font)
-                        .size(Qt::TextShowMnemonic, display).width());
-                    return delegate()->sizeFromContents(type, &copy, measured, widget);
-                }
-            }
-        }
-        return delegate()->sizeFromContents(type, option, contents, widget);
-    }
-    void drawPrimitive(PrimitiveElement e, const QStyleOption* o, QPainter* p,
-                       const QWidget* w = nullptr) const override {
-        delegate()->drawPrimitive(e, o, p, w);
-    }
-    void drawControl(ControlElement e, const QStyleOption* o, QPainter* p,
-                     const QWidget* w = nullptr) const override {
-        delegate()->drawControl(e, o, p, w);
-    }
-    void drawComplexControl(ComplexControl e, const QStyleOptionComplex* o,
-                            QPainter* p, const QWidget* w = nullptr) const override {
-        delegate()->drawComplexControl(e, o, p, w);
-    }
-    void drawItemText(QPainter* p, const QRect& r, int flags, const QPalette& pal,
-                      bool enabled, const QString& text,
-                      QPalette::ColorRole role = QPalette::NoRole) const override {
-        delegate()->drawItemText(p, r, flags, pal, enabled, text, role);
-    }
-    void drawItemPixmap(QPainter* p, const QRect& r, int flags,
-                        const QPixmap& pixmap) const override {
-        delegate()->drawItemPixmap(p, r, flags, pixmap);
-    }
-    QRect subElementRect(SubElement e, const QStyleOption* o,
-                         const QWidget* w) const override {
-        return delegate()->subElementRect(e, o, w);
-    }
-    QRect subControlRect(ComplexControl e, const QStyleOptionComplex* o,
-                         SubControl sub, const QWidget* w) const override {
-        return delegate()->subControlRect(e, o, sub, w);
-    }
-    QRect itemTextRect(const QFontMetrics& fm, const QRect& r, int flags,
-                       bool enabled, const QString& text) const override {
-        return delegate()->itemTextRect(fm, r, flags, enabled, text);
-    }
-    QRect itemPixmapRect(const QRect& r, int flags,
-                         const QPixmap& pixmap) const override {
-        return delegate()->itemPixmapRect(r, flags, pixmap);
-    }
-    SubControl hitTestComplexControl(ComplexControl e, const QStyleOptionComplex* o,
-                                     const QPoint& pos, const QWidget* w) const override {
-        return delegate()->hitTestComplexControl(e, o, pos, w);
-    }
-    int styleHint(StyleHint e, const QStyleOption* o = nullptr,
-                  const QWidget* w = nullptr, QStyleHintReturn* result = nullptr) const override {
-        return delegate()->styleHint(e, o, w, result);
-    }
-    int pixelMetric(PixelMetric e, const QStyleOption* o = nullptr,
-                    const QWidget* w = nullptr) const override {
-        return delegate()->pixelMetric(e, o, w);
-    }
-    int layoutSpacing(QSizePolicy::ControlType a, QSizePolicy::ControlType b,
-                      Qt::Orientation direction, const QStyleOption* o = nullptr,
-                      const QWidget* w = nullptr) const override {
-        return delegate()->layoutSpacing(a, b, direction, o, w);
-    }
-    QIcon standardIcon(StandardPixmap e, const QStyleOption* o = nullptr,
-                       const QWidget* w = nullptr) const override {
-        return delegate()->standardIcon(e, o, w);
-    }
-    QPixmap standardPixmap(StandardPixmap e, const QStyleOption* o,
-                           const QWidget* w = nullptr) const override {
-        return delegate()->standardPixmap(e, o, w);
-    }
-    QPixmap generatedIconPixmap(QIcon::Mode mode, const QPixmap& pixmap,
-                                const QStyleOption* o) const override {
-        return delegate()->generatedIconPixmap(mode, pixmap, o);
-    }
-    QPalette standardPalette() const override { return delegate()->standardPalette(); }
-    void polish(QWidget* w) override { delegate()->polish(w); }
-    void polish(QPalette& pal) override { delegate()->polish(pal); }
-    void polish(QApplication* app) override { delegate()->polish(app); }
-    void unpolish(QWidget* w) override { delegate()->unpolish(w); }
-    void unpolish(QApplication* app) override { delegate()->unpolish(app); }
-
-private:
-    QStyle* delegate() const {
-        return host_ ? host_.data() : QProxyStyle::baseStyle();
-    }
-    QPointer<QStyle> host_;
-    mutable unsigned int sizePasses_ = 0;
-};
-
-struct MenuBarWidthState {
-    QPointer<QStyle> original;
-    QPointer<DisplayWidthStyle> applied;
-    QPointer<QStyle> effective;
-    bool hadOwnStyle = false;
-};
-static QHash<QMenuBar*, MenuBarWidthState> g_menuBarWidths;
-struct TabWidthState {
-    QPointer<QStyle> original;
-    QPointer<DisplayWidthStyle> applied;
-    QPointer<QStyle> effective;
-    bool hadOwnStyle = false;
-};
-static QHash<QTabBar*, TabWidthState> g_tabWidths;
-
-static QStyle* stableBarBaseStyle(QWidget* bar) {
-    QStyle* current = bar ? bar->style() : nullptr;
-    if (current && std::strcmp(current->metaObject()->className(),
-                               "QStyleSheetStyle") == 0) {
-        // A local stylesheet wrapper is destroyed by QWidget::setStyle().
-        // Delegate to the application-owned style; Qt reapplies the bar's
-        // stylesheet as the outer wrapper around our width style.
-        return QApplication::style();
-    }
-    return current;
-}
-
-static bool displayWidthStyleReached(QWidget* bar, DisplayWidthStyle* applied) {
-    if (!bar || !applied || !bar->style()) return false;
-    const unsigned int before = applied->sizePasses();
-    if (auto* tabs = qobject_cast<QTabBar*>(bar)) {
-        QStyleOptionTab option;
-        option.initFrom(tabs);
-        option.shape = tabs->shape();
-        option.fontMetrics = tabs->fontMetrics();
-        option.text = tabs->count() ? tabs->tabText(0) : QStringLiteral("File");
-        bar->style()->sizeFromContents(QStyle::CT_TabBarTab, &option,
-                                        QSize(1, 1), bar);
-    } else if (auto* menu = qobject_cast<QMenuBar*>(bar)) {
-        QStyleOptionMenuItem option;
-        option.initFrom(menu);
-        option.font = menu->font();
-        option.text = menu->actions().isEmpty() ? QStringLiteral("File") :
-            menu->actions().first()->text();
-        bar->style()->sizeFromContents(QStyle::CT_MenuBarItem, &option,
-                                        QSize(1, 1), bar);
-    }
-    return applied->sizePasses() != before;
-}
-
-static void syncTabDisplayWidth(QTabBar* bar) {
-    if (!bar) return;
+static void syncMenuDisplayWidths(QWidget* widget) {
+    auto* menu = qobject_cast<QMenu*>(widget);
+    if (!menu) return;
     static bool sizing = false;
     if (sizing) return;
     QScopedValueRollback<bool> guard(sizing, true);
-    auto state = g_tabWidths.find(bar);
-    if (state != g_tabWidths.end() && bar->style() != state->effective) {
-        if (displayWidthStyleReached(bar, state->applied)) {
-            state->effective = bar->style();
-        } else if (state->applied && bar->style() &&
-                   std::strcmp(bar->style()->metaObject()->className(),
-                               "QStyleSheetStyle") == 0) {
-            // A stylesheet can calculate tab sizes itself instead of
-            // forwarding to its base. Retain one proxy and stop retrying;
-            // repeatedly wrapping cannot override that stylesheet rule.
-            state->effective = bar->style();
-        } else {
-            // A host style replacement took effect. Keep the old proxy alive
-            // until the bar is destroyed in case Qt still references it.
-            g_tabWidths.erase(state);
-            state = g_tabWidths.end();
+    QPointer<QMenu> lifetime(menu);
+    auto state = g_menuWidths.find(menu);
+    if (state != g_menuWidths.end() && menu->maximumWidth() != state->appliedMaximum) {
+        g_menuWidths.erase(state);  // A later host constraint takes precedence.
+        state = g_menuWidths.end();
+    }
+    bool hasTranslation = false;
+    if (g_enabled) {
+        for (QAction* action : menu->actions()) {
+            if (action && action->isVisible() && !action->isSeparator() &&
+                !translated(action->text()).isEmpty()) {
+                hasTranslation = true;
+                break;
+            }
         }
     }
-    if (!g_enabled) {
-        if (state != g_tabWidths.end()) {
-            const TabWidthState original = *state;
-            g_tabWidths.erase(state);
-            QStyle* restore = original.original ? original.original.data() :
-                QApplication::style();
-            if (original.hadOwnStyle) {
-                if (restore) bar->setStyle(restore);
-            } else {
-                bar->setStyle(nullptr);
-            }
-            if (original.applied && bar->style() != original.applied)
-                original.applied->deleteLater();
+    const int nativeMaximum = state == g_menuWidths.end() ?
+        menu->maximumWidth() : state->maximum;
+    int required = hasTranslation ? menu->sizeHint().width() : 0;
+    if (!lifetime) return;
+    if (QScreen* screen = menu->screen())
+        required = qMin(required, screen->availableGeometry().width());
+    if (!lifetime) return;
+    if (required <= nativeMaximum) {
+        if (state != g_menuWidths.end()) {
+            g_menuWidths.erase(state);
+            menu->setMaximumWidth(qMax(nativeMaximum, menu->minimumWidth()));
         }
         return;
     }
-    // Install even for an empty bar: Nuke often creates the bar before adding
-    // its tabs, and setTabText() need not send a LayoutRequest to the bar.
-    if (state == g_tabWidths.end()) {
-        QStyle* original = stableBarBaseStyle(bar);
-        auto* applied = new DisplayWidthStyle(original);
-        applied->setParent(bar);
-        g_tabWidths.insert(bar, {original, applied, nullptr,
-            bar->testAttribute(Qt::WA_SetStyle)});
-        QObject::connect(bar, &QObject::destroyed, QApplication::instance(),
-            [bar] { g_tabWidths.remove(bar); });
-        bar->setStyle(applied);
-        g_tabWidths[bar].effective = bar->style();
+    if (state == g_menuWidths.end()) {
+        g_menuWidths.insert(menu, {nativeMaximum, required});
+        trackWidthLifetime(menu);
+    } else {
+        state->appliedMaximum = required;
     }
-}
-
-static void syncMenuDisplayWidths(QWidget* widget) {
-    QPointer<QWidget> lifetime(widget);
-    if (auto* bar = qobject_cast<QMenuBar*>(widget)) {
-        static bool sizingBar = false;
-        if (!sizingBar) {
-            QScopedValueRollback<bool> guard(sizingBar, true);
-            auto state = g_menuBarWidths.find(bar);
-            if (state != g_menuBarWidths.end() && bar->style() != state->effective) {
-                if (displayWidthStyleReached(bar, state->applied)) {
-                    state->effective = bar->style();
-                } else if (state->applied && bar->style() &&
-                           std::strcmp(bar->style()->metaObject()->className(),
-                                       "QStyleSheetStyle") == 0) {
-                    // Keep a single underlay when a host stylesheet owns
-                    // menu-item sizing; stacking another cannot change it.
-                    state->effective = bar->style();
-                } else {
-                    // The host replaced this style. Qt may still reference
-                    // the former proxy, so let bar ownership clean it up.
-                    g_menuBarWidths.erase(state);
-                    state = g_menuBarWidths.end();
-                }
-            }
-            if (!g_enabled) {
-                if (state != g_menuBarWidths.end()) {
-                    const MenuBarWidthState original = *state;
-                    g_menuBarWidths.erase(state);
-                    QStyle* restore = original.original ? original.original.data() :
-                        QApplication::style();
-                    if (original.hadOwnStyle) {
-                        if (restore) bar->setStyle(restore);
-                    } else {
-                        bar->setStyle(nullptr);
-                    }
-                    if (original.applied && bar->style() != original.applied)
-                        original.applied->deleteLater();
-                }
-            } else if (state == g_menuBarWidths.end()) {
-                bool hasTranslation = false;
-                for (QAction* action : bar->actions()) {
-                    if (action && action->isVisible() && !translated(action->text()).isEmpty()) {
-                        hasTranslation = true;
-                        break;
-                    }
-                }
-                if (hasTranslation) {
-                    QStyle* original = stableBarBaseStyle(bar);
-                    auto* applied = new DisplayWidthStyle(original);
-                    applied->setParent(bar);
-                    g_menuBarWidths.insert(bar, {original, applied, nullptr,
-                        bar->testAttribute(Qt::WA_SetStyle)});
-                    QObject::connect(bar, &QObject::destroyed,
-                        QApplication::instance(), [bar] { g_menuBarWidths.remove(bar); });
-                    bar->setStyle(applied);
-                    g_menuBarWidths[bar].effective = bar->style();
-                }
-            }
-        }
-    }
-    if (!lifetime) return;
-    if (auto* menu = qobject_cast<QMenu*>(widget)) {
-        // Reserve enough room for the longest translated row while keeping
-        // the host-owned QAction text and its shortcut unchanged.
-        // This changes popup geometry only; action data and shortcuts remain intact.
-        static bool sizing = false;
-        if (sizing) return;
-        QScopedValueRollback<bool> guard(sizing, true);
-        auto state = g_menuWidths.find(menu);
-        if (state != g_menuWidths.end() &&
-            (menu->minimumWidth() != state->appliedMinimum ||
-             menu->maximumWidth() != state->appliedMaximum)) {
-            g_menuWidths.erase(state);
-            state = g_menuWidths.end();
-        }
-        if (!g_enabled) {
-            if (state != g_menuWidths.end()) {
-                const MenuWidthState original = *state;
-                g_menuWidths.erase(state);
-                menu->setMinimumWidth(original.minimum);
-                if (!lifetime) return;
-                menu->setMaximumWidth(original.maximum);
-                if (!lifetime) return;
-                menu->updateGeometry();
-            }
-            return;
-        }
-        const QFontMetrics metrics(menu->font());
-        int widestSource = 0;
-        int widestDisplay = 0;
-        for (QAction* action : menu->actions()) {
-            if (!action || !action->isVisible() || action->isSeparator()) continue;
-            QString source = action->text();
-            QString display = translated(source);
-            if (display.isEmpty()) display = source;
-            source.remove(QLatin1Char('&'));
-            display.remove(QLatin1Char('&'));
-            const int sourceTab = source.indexOf(QLatin1Char('\t'));
-            const int displayTab = display.indexOf(QLatin1Char('\t'));
-            if (sourceTab >= 0) source = source.left(sourceTab);
-            if (displayTab >= 0) display = display.left(displayTab);
-            widestSource = qMax(widestSource, metrics.horizontalAdvance(source));
-            widestDisplay = qMax(widestDisplay, metrics.horizontalAdvance(display));
-        }
-        const int nativeMinimum = state == g_menuWidths.end() ?
-            menu->minimumWidth() : state->minimum;
-        const int nativeMaximum = state == g_menuWidths.end() ?
-            menu->maximumWidth() : state->maximum;
-        // The host size hint already includes its check, icon, shortcut,
-        // submenu and frame columns. Keep those real columns; replace only
-        // the widest source glyph run with the widest displayed glyph run.
-        // Cache the initial hint because our later minimum can inflate it.
-        const int naturalHint = state == g_menuWidths.end() ?
-            menu->sizeHint().width() : state->naturalWidth;
-        const int decorationWidth = state == g_menuWidths.end() ?
-            qMax(0, naturalHint - widestSource) : state->decorationWidth;
-        const int nativeCapacity = qBound(nativeMinimum, naturalHint, nativeMaximum);
-        int required = widestDisplay ? qMax(nativeMinimum,
-            widestDisplay + decorationWidth) : 0;
-        if (QScreen* screen = menu->screen())
-            required = qMin(required, qMax(200, screen->availableGeometry().width() - 32));
-        if (state != g_menuWidths.end() && required <= nativeCapacity) {
-            const MenuWidthState original = *state;
-            g_menuWidths.erase(state);
-            menu->setMinimumWidth(original.minimum);
-            if (!lifetime) return;
-            menu->setMaximumWidth(original.maximum);
-            if (!lifetime) return;
-            menu->updateGeometry();
-            return;
-        }
-        if (!widestDisplay || required <= nativeCapacity ||
-            (state == g_menuWidths.end() && required <= menu->width() &&
-             nativeMaximum >= required)) return;
-        if (state == g_menuWidths.end()) {
-            g_menuWidths.insert(menu, {nativeMinimum, nativeMaximum, naturalHint,
-                decorationWidth, required,
-                qMax(nativeMaximum, required)});
-            QObject::connect(menu, &QObject::destroyed, QApplication::instance(),
-                [menu] { g_menuWidths.remove(menu); });
-        } else {
-            state->appliedMinimum = required;
-            state->appliedMaximum = qMax(nativeMaximum, required);
-        }
-        menu->setMaximumWidth(qMax(nativeMaximum, required));
-        if (!lifetime) return;
-        menu->setMinimumWidth(required);
-        if (!lifetime) return;
-        menu->updateGeometry();
-    }
+    menu->setMaximumWidth(required);
+    if (lifetime && menu->isVisible() && menu->width() < required)
+        menu->resize(required, menu->height());
 }
 
 // QMessageBox::text() reads its internal QLabel. Translating that QLabel's
@@ -1911,6 +1586,7 @@ static void toggleTranslation() {
     if (switching) return;
     QScopedValueRollback<bool> toggleGuard(switching, true);
     g_enabled = !g_enabled;
+    syncOfficialQtTranslator(qobject_cast<QApplication*>(QCoreApplication::instance()));
     const auto widgets = guardedObjects(QApplication::allWidgets());
     if (g_enabled) applyTranslations(widgets);
     refreshLayouts(widgets, true);
@@ -2069,15 +1745,7 @@ static void applyWidget(QWidget* w) {
     QPointer<QWidget> guard(w);
     if (auto* label = qobject_cast<QLabel*>(w)) {
         reserveRichMessageBoxHeight(label);
-        syncLabelDisplayWidth(label);
     }
-    if (auto* button = qobject_cast<QAbstractButton*>(w)) syncButtonDisplayWidth(button);
-    if (auto* combo = qobject_cast<QComboBox*>(w)) syncComboDisplayWidth(combo);
-    if (auto* edit = qobject_cast<QLineEdit*>(w)) syncLineEditDisplayWidth(edit);
-    if (auto* group = qobject_cast<QGroupBox*>(w)) syncGroupBoxDisplayWidth(group);
-    if (auto* tab = qobject_cast<QTabBar*>(w)) syncTabDisplayWidth(tab);
-    syncComboPopupWidth(w);
-    syncMenuDisplayWidths(w);
     if (!guard) return;
     if (auto* view = qobject_cast<QAbstractItemView*>(w)) {
         // Install when the popup view is created or shown. Calling combo->view()
@@ -2351,6 +2019,7 @@ static QRect fieldLabelPaintRect(const QLabel* label, QRect rect, int& flags,
         !source.trimmed().endsWith(QLatin1Char(':')) ||
         (label->alignment() & Qt::AlignHorizontal_Mask) != Qt::AlignLeft)
         return rect;
+    NukeFontMetricsHooks::RawMeasurementScope rawMetrics;
     const QFontMetrics metrics(label->font());
     const int sourceWidth = metrics.horizontalAdvance(source);
     const int displayWidth = metrics.horizontalAdvance(display);
@@ -2375,13 +2044,20 @@ static QSet<QWidget*> g_pendingMenuWidthRefreshes;
 static QSet<QWidget*> g_pendingComboPopupWidthRefreshes;
 static QSet<QWidget*> g_widthRefreshLifetimes;
 static QSet<QWidget*> g_activeComboPopupWidthRefreshes;
+// A native FontChange must clear the control's size cache before a fallback
+// records its available text area. refreshLayouts measures once after dispatch.
+static bool g_refreshingTextSizeCaches = false;
 
-static void trackWidthRefreshLifetime(QWidget* widget) {
+static void trackWidthLifetime(QWidget* widget) {
     if (g_widthRefreshLifetimes.contains(widget)) return;
     g_widthRefreshLifetimes.insert(widget);
+    QMenu* menu = qobject_cast<QMenu*>(widget);
     QObject::connect(widget, &QObject::destroyed, QApplication::instance(),
-        [widget] {
+        [widget, menu] {
             g_widthRefreshLifetimes.remove(widget);
+            g_controlWidths.remove(widget);
+            g_comboPopupWidths.remove(widget);
+            if (menu) g_menuWidths.remove(menu);
             g_pendingMenuWidthRefreshes.remove(widget);
             g_pendingComboPopupWidthRefreshes.remove(widget);
             g_activeComboPopupWidthRefreshes.remove(widget);
@@ -2397,7 +2073,7 @@ static void refreshComboPopupWidthNow(QWidget* popup);
 
 static void queueMenuWidthRefresh(QWidget* widget) {
     if (!widget || g_pendingMenuWidthRefreshes.contains(widget)) return;
-    trackWidthRefreshLifetime(widget);
+    trackWidthLifetime(widget);
     g_pendingMenuWidthRefreshes.insert(widget);
     QPointer<QWidget> safe(widget);
     QTimer::singleShot(0, QApplication::instance(), [safe] {
@@ -2409,7 +2085,7 @@ static void queueMenuWidthRefresh(QWidget* widget) {
 static void queueComboPopupWidthRefresh(QWidget* popup) {
     if (!popup || g_activeComboPopupWidthRefreshes.contains(popup) ||
         g_pendingComboPopupWidthRefreshes.contains(popup)) return;
-    trackWidthRefreshLifetime(popup);
+    trackWidthLifetime(popup);
     g_pendingComboPopupWidthRefreshes.insert(popup);
     QPointer<QWidget> safe(popup);
     QTimer::singleShot(0, QApplication::instance(), [safe] {
@@ -2483,7 +2159,7 @@ static void observeComboPopupModel(QWidget* popup) {
 
 static void refreshComboPopupWidthNow(QWidget* popup) {
     if (!isComboPopup(popup) || g_activeComboPopupWidthRefreshes.contains(popup)) return;
-    trackWidthRefreshLifetime(popup);
+    trackWidthLifetime(popup);
     g_pendingComboPopupWidthRefreshes.remove(popup);
     g_activeComboPopupWidthRefreshes.insert(popup);
     QPointer<QWidget> safe(popup);
@@ -2532,6 +2208,9 @@ class TranslatorFilter : public QObject {
 public:
     using QObject::QObject;
     bool eventFilter(QObject* object, QEvent* event) override {
+        // Native cache refresh may synchronously polish or resize children;
+        // measure only after that entire event dispatch has completed.
+        const bool nativeSizeRefresh = g_refreshingTextSizeCaches;
         if (event->type() == QEvent::Show ||
             event->type() == QEvent::WindowTitleChange ||
             event->type() == QEvent::WinIdChange) {
@@ -2542,8 +2221,9 @@ public:
             event->type() == QEvent::Resize || event->type() == QEvent::WinIdChange) {
             if (auto* widget = qobject_cast<QWidget*>(object)) registerDagPaintDevice(widget);
         }
-        if (event->type() == QEvent::Show || event->type() == QEvent::Polish ||
-            event->type() == QEvent::Resize || event->type() == QEvent::FontChange) {
+        if (!nativeSizeRefresh && (event->type() == QEvent::Show ||
+            event->type() == QEvent::Polish || event->type() == QEvent::Resize ||
+            event->type() == QEvent::FontChange)) {
             if (auto* widget = qobject_cast<QWidget*>(object)) {
                 if (isComboPopup(widget)) {
                     if (event->type() == QEvent::Show || event->type() == QEvent::FontChange)
@@ -2557,9 +2237,9 @@ public:
             if (auto* edit = qobject_cast<QLineEdit*>(object)) syncLineEditDisplayWidth(edit);
             if (auto* group = qobject_cast<QGroupBox*>(object)) syncGroupBoxDisplayWidth(group);
         }
-        if (event->type() == QEvent::Show || event->type() == QEvent::Polish ||
+        if (!nativeSizeRefresh && (event->type() == QEvent::Show || event->type() == QEvent::Polish ||
             event->type() == QEvent::ActionAdded || event->type() == QEvent::ActionChanged ||
-            event->type() == QEvent::ActionRemoved || event->type() == QEvent::FontChange) {
+            event->type() == QEvent::ActionRemoved || event->type() == QEvent::FontChange)) {
             if (auto* menu = qobject_cast<QMenu*>(object)) {
                 if (event->type() == QEvent::Show || event->type() == QEvent::FontChange) {
                     g_pendingMenuWidthRefreshes.remove(menu);
@@ -2571,10 +2251,6 @@ public:
                 syncMenuDisplayWidths(bar);
             }
         }
-        if (event->type() == QEvent::Show || event->type() == QEvent::Polish ||
-            event->type() == QEvent::FontChange || event->type() == QEvent::StyleChange ||
-            event->type() == QEvent::LayoutRequest)
-            if (auto* tab = qobject_cast<QTabBar*>(object)) syncTabDisplayWidth(tab);
         if (g_enabled && event->type() == QEvent::ToolTip) {
             auto* widget = qobject_cast<QWidget*>(object);
             if (widget) {
@@ -2786,6 +2462,55 @@ static bool isUiPainter(const QPainter* painter) {
         (dynamic_cast<QWidget*>(painter->device()) != nullptr || isDagPainter(painter));
 }
 
+// The Viewer creates Furnace analysis warnings as text-only QImages while
+// painting its visible GL surface. Admit reviewed messages only when
+// the current GL window lies inside a visible Viewer panel. General QImages
+// remain untouched, including rendered frames and exported pixels.
+static bool isViewerWarningPainter(const QPainter* painter, const QString& source) {
+    if (!g_viewerOverlaySources.contains(source) ||
+        !onGuiThread() || !painter || !painter->isActive() ||
+        !dynamic_cast<const QImage*>(painter->device())) return false;
+    const QOpenGLContext* context = QOpenGLContext::currentContext();
+    const QWindow* surface = context ? dynamic_cast<const QWindow*>(context->surface()) : nullptr;
+    if (!surface || !surface->isVisible() ||
+        qstrcmp(surface->metaObject()->className(), "Foundry::UI::GLWindow") != 0) return false;
+    const QRect surfaceRect(surface->mapToGlobal(QPoint(0, 0)), surface->size());
+    for (QWidget* widget : QApplication::allWidgets()) {
+        if (!widget || !widget->isVisible() || !widget->inherits("Viewer_Window")) continue;
+        const QRect viewerRect(widget->mapToGlobal(QPoint(0, 0)), widget->size());
+        if (viewerRect.contains(surfaceRect)) return true;
+    }
+    return false;
+}
+
+static bool isDisplayPainter(const QPainter* painter, const QString& source) {
+    return isUiPainter(painter) || isViewerWarningPainter(painter, source);
+}
+
+// Furnace renders Viewer warnings into a temporary QImage using a Latin UI
+// font. Its fallback CJK glyphs are hard to read at this small pixel size.
+// Change the painter only for the reviewed, visible Viewer warning draw call;
+// save/restore keeps the host's subsequent painting and image data untouched.
+class ViewerWarningFont final {
+public:
+    ViewerWarningFont(QPainter* painter, const QString& source, const QString& translation)
+        : painter_(painter && !translation.isEmpty() &&
+                   isViewerWarningPainter(painter, source) ? painter : nullptr) {
+        if (!painter_) return;
+        painter_->save();
+        QFont font = painter_->font();
+        font.setFamily(QStringLiteral("Microsoft YaHei UI"));
+        font.setStyleStrategy(static_cast<QFont::StyleStrategy>(
+            QFont::PreferOutline | QFont::PreferAntialias));
+        painter_->setFont(font);
+        painter_->setRenderHint(QPainter::TextAntialiasing, true);
+    }
+    ~ViewerWarningFont() { if (painter_) painter_->restore(); }
+
+private:
+    QPainter* painter_;
+};
+
 #ifdef NUKE_LOCALIZER_PROBE_BUILD
 struct PaintDeviceProbeEntry {
     QString source;
@@ -2805,6 +2530,13 @@ struct PaintDeviceProbeEntry {
     int drawRectWidth = -1;
     int translatedPixelWidth = 0;
     int sourcePixelWidth = 0;
+    int imageWidth = 0;
+    int imageHeight = 0;
+    qreal imageDevicePixelRatio = 0;
+    QString fontFamily;
+    int fontPixelSize = 0;
+    qreal fontPointSize = 0;
+    bool textAntialiasing = false;
     int count = 0;
 };
 static QHash<QString, PaintDeviceProbeEntry> g_paintDeviceProbe;
@@ -2867,8 +2599,17 @@ static void observePaintDevice(const QPainter* painter, const QString& source,
         row.deviceAddress = reinterpret_cast<quintptr>(device);
         row.translatedPixelWidth = QFontMetrics(painter->font()).horizontalAdvance(candidate);
         row.sourcePixelWidth = QFontMetrics(painter->font()).horizontalAdvance(source);
+        if (const auto* image = dynamic_cast<const QImage*>(device)) {
+            row.imageWidth = image->width();
+            row.imageHeight = image->height();
+            row.imageDevicePixelRatio = image->devicePixelRatio();
+            row.fontFamily = painter->font().family();
+            row.fontPixelSize = painter->font().pixelSize();
+            row.fontPointSize = painter->font().pointSizeF();
+            row.textAntialiasing = painter->testRenderHint(QPainter::TextAntialiasing);
+        }
     }
-    row.allowed = row.allowed || isUiPainter(painter);
+    row.allowed = row.allowed || isDisplayPainter(painter, source);
     if (rectWidth >= 0 && (row.drawRectWidth < 0 || rectWidth < row.drawRectWidth))
         row.drawRectWidth = rectWidth;
 }
@@ -2887,14 +2628,30 @@ static void savePaintDeviceProbe() {
             {"device_address", QString::number(it->deviceAddress)},
             {"allowed", it->allowed},
             {"applied_count", g_paintTranslationHits.value(it->source)},
-            {"anchored_offset", g_dagTextOffsets.value(it->source)},
             {"draw_rect_width", it->drawRectWidth},
             {"translated_pixel_width", it->translatedPixelWidth},
             {"source_pixel_width", it->sourcePixelWidth},
+            {"image_width", it->imageWidth},
+            {"image_height", it->imageHeight},
+            {"image_device_pixel_ratio", it->imageDevicePixelRatio},
+            {"font_family", it->fontFamily},
+            {"font_pixel_size", it->fontPixelSize},
+            {"font_point_size", it->fontPointSize},
+            {"text_antialiasing", it->textAntialiasing},
             {"count", it->count}});
     QSaveFile output(g_plugInDir + QStringLiteral("/../extraction/node_devices.json"));
     if (output.open(QIODevice::WriteOnly)) {
-        output.write(QJsonDocument(QJsonObject{{"rows", rows}}).toJson());
+        QJsonArray dagPoints;
+        for (auto it = g_dagPointSamples.cbegin(); it != g_dagPointSamples.cend(); ++it)
+            dagPoints.append(it.value());
+        QJsonArray metricCalls;
+        for (auto it = g_metricProbeCalls.cbegin(); it != g_metricProbeCalls.cend(); ++it) {
+            const int separator = it.key().indexOf(QChar(0x1f));
+            metricCalls.append(QJsonObject{{"operation", it.key().left(separator)},
+                {"source", it.key().mid(separator + 1)}, {"count", it.value()}});
+        }
+        output.write(QJsonDocument(QJsonObject{{"rows", rows},
+            {"dag_points", dagPoints}, {"metrics_calls", metricCalls}}).toJson());
         output.commit();
     }
 }
@@ -2909,7 +2666,7 @@ static QString translatePaint(QPainter* painter, const QString& text,
     (void)api;
     (void)rectWidth;
 #endif
-    if (painter && !isUiPainter(painter)) return {};
+    if (painter && !isDisplayPainter(painter, text)) return {};
     if (!g_enabled || !isPaintTextCandidate(text)) return {};
     // Cheap reject for values that can never be UI text (numbers, tiny tokens),
     // so the expensive QLabel recovery + fuzzy-normalization path is not hit on
@@ -3048,8 +2805,8 @@ public:
     ~PluginLabelPen() { if (painter_) painter_->setPen(previous_); }
 };
 
-// Nuke sizes native property tabs from their English source text. Fit only the
-// translated paint run in that existing rectangle; the tab text stays intact.
+// A final paint fallback for host-constrained text controls. Menus and tabs
+// use native translated metrics and never shrink their font here.
 class TranslatedControlFont final {
     QPainter* painter_ = nullptr;
     QFont original_;
@@ -3058,9 +2815,7 @@ public:
                       const QString& display, int availableWidth) {
         if (!painter || availableWidth <= 0 || !isUiPainter(painter)) return;
         QWidget* control = dynamic_cast<QWidget*>(painter->device());
-        if (!control || (!qobject_cast<QMenuBar*>(control) &&
-            !qobject_cast<QTabBar*>(control) &&
-            !qobject_cast<QComboBox*>(control) &&
+        if (!control || (!qobject_cast<QComboBox*>(control) &&
             !qobject_cast<QAbstractButton*>(control) &&
             !qobject_cast<QLabel*>(control))) return;
         original_ = painter->font();
@@ -3083,65 +2838,60 @@ public:
     ~TranslatedControlFont() { if (painter_) painter_->setFont(original_); }
 };
 
-class DagAnchoredTextFit final {
-    QPainter* painter_ = nullptr;
-    QFont original_;
-    qreal offset_ = 0;
-public:
-    DagAnchoredTextFit(QPainter* painter, const QString& source, const QString& display) {
-        if (!painter || display.isEmpty() || source.contains(QLatin1Char('\n')) ||
-            !isDagPainter(painter)) return;
-        const bool nativeCaption = !translatedNodeName(source).isEmpty() ||
-            !translatedNodeCaption(source).isEmpty();
-        const bool reviewedProse = source.size() >= 20 &&
-            source.contains(QLatin1Char(' ')) &&
-            !source.contains(QLatin1Char('/')) &&
-            !source.contains(QLatin1Char('\\'));
-        if (!nativeCaption && !reviewedProse) return;
-        original_ = painter->font();
-        const int sourceWidth = QFontMetrics(original_).horizontalAdvance(source);
-        if (sourceWidth <= 0) return;
-        int displayWidth = QFontMetrics(original_).horizontalAdvance(display);
-        if (displayWidth > sourceWidth) {
-            QFont fitted = original_;
-            const int pixels = QFontInfo(original_).pixelSize();
-            for (int size = pixels - 1; size >= 8; --size) {
-                fitted.setPixelSize(size);
-                displayWidth = QFontMetrics(fitted).horizontalAdvance(display);
-                if (displayWidth <= sourceWidth) {
-                    painter_ = painter;
-                    painter_->setFont(fitted);
-                    break;
-                }
-            }
-        }
-        if (displayWidth <= sourceWidth)
-            offset_ = (sourceWidth - displayWidth) / 2.0;
 #ifdef NUKE_LOCALIZER_PROBE_BUILD
-        g_dagTextOffsets.insert(source, offset_);
+static void observeDagPoint(const QPainter* painter, const QString& source,
+                            const QString& translatedText, const QPointF& input,
+                            qreal offset, const char* api) {
+    if (qEnvironmentVariable("NUKE_CHINESE_NODE_PROBE") != QLatin1String("1") ||
+        !isDagPainter(painter) || source.size() > 128 || g_dagPointSamples.size() >= 5000)
+        return;
+    NukeFontMetricsHooks::RawMeasurementScope raw;
+    const QString display = translatedText.isEmpty() ? source : translatedText;
+    const QFontMetricsF metrics(painter->font());
+    const QPointF final = input + QPointF(offset, 0);
+    const QRectF glyphs(final.x(), final.y() - metrics.ascent(),
+        metrics.horizontalAdvance(display), metrics.height());
+    const QRectF deviceGlyphs = painter->worldTransform().mapRect(glyphs);
+    const QString key = source + QChar(0x1f) + QString::fromLatin1(api) +
+        (g_enabled ? QStringLiteral("/zh") : QStringLiteral("/en"));
+    g_dagPointSamples.insert(key, QJsonObject{
+        {"source", source}, {"display", display}, {"enabled", g_enabled.load()},
+        {"api", QString::fromLatin1(api)}, {"input_x", input.x()}, {"input_y", input.y()},
+        {"offset", offset}, {"final_x", final.x()}, {"final_y", final.y()},
+        {"source_width", metrics.horizontalAdvance(source)},
+        {"display_width", metrics.horizontalAdvance(display)},
+        {"font_pixels", QFontInfo(painter->font()).pixelSize()},
+        {"device_left", deviceGlyphs.left()}, {"device_top", deviceGlyphs.top()},
+        {"device_width", deviceGlyphs.width()}, {"device_height", deviceGlyphs.height()},
+        {"scale_x", painter->worldTransform().m11()},
+        {"scale_y", painter->worldTransform().m22()}});
+}
 #endif
-    }
-    qreal offset() const { return offset_; }
-    ~DagAnchoredTextFit() { if (painter_) painter_->setFont(original_); }
-};
 
 static void hookedDrawPoint(QPainter* p, const QPoint& pt, const QString& t) {
     PluginLabelPen color(p, t);
     QString tr = translatePaint(p, t, "drawPoint");
-    DagAnchoredTextFit fitted(p, t, tr);
+    ViewerWarningFont warningFont(p, t, tr);
+#ifdef NUKE_LOCALIZER_PROBE_BUILD
+    observeDagPoint(p, t, tr, pt, 0, "drawPoint");
+#endif
     if (isUiPainter(p)) recordPaintAudit(t, tr);
-    if (g_drawPoint) g_drawPoint(p, pt + QPoint(qRound(fitted.offset()), 0), tr.isEmpty() ? t : tr);
+    if (g_drawPoint) g_drawPoint(p, pt, tr.isEmpty() ? t : tr);
 }
 static void hookedDrawPointF(QPainter* p, const QPointF& pt, const QString& t) {
     PluginLabelPen color(p, t);
     QString tr = translatePaint(p, t, "drawPointF");
-    DagAnchoredTextFit fitted(p, t, tr);
+    ViewerWarningFont warningFont(p, t, tr);
+#ifdef NUKE_LOCALIZER_PROBE_BUILD
+    observeDagPoint(p, t, tr, pt, 0, "drawPointF");
+#endif
     if (isUiPainter(p)) recordPaintAudit(t, tr);
-    if (g_drawPointF) g_drawPointF(p, pt + QPointF(fitted.offset(), 0), tr.isEmpty() ? t : tr);
+    if (g_drawPointF) g_drawPointF(p, pt, tr.isEmpty() ? t : tr);
 }
 static void hookedDrawRect(QPainter* p, const QRect& r, int f, const QString& t, QRect* br) {
     PluginLabelPen color(p, t);
     QString tr = translatePaint(p, t, "drawText", r.width());
+    ViewerWarningFont warningFont(p, t, tr);
     TranslatedControlFont fitted(p, t, tr, r.width());
     if (isUiPainter(p)) recordPaintAudit(t, tr);
     if (g_drawRect) g_drawRect(p, r, f, tr.isEmpty() ? t : tr, br);
@@ -3149,6 +2899,7 @@ static void hookedDrawRect(QPainter* p, const QRect& r, int f, const QString& t,
 static void hookedDrawRectFOption(QPainter* p, const QRectF& r, const QString& t, const QTextOption& o) {
     PluginLabelPen color(p, t);
     QString tr = translatePaint(p, t, "drawText", static_cast<int>(r.width()));
+    ViewerWarningFont warningFont(p, t, tr);
     TranslatedControlFont fitted(p, t, tr, static_cast<int>(r.width()));
     if (isUiPainter(p)) recordPaintAudit(t, tr);
     if (g_drawRectFOption) g_drawRectFOption(p, r, tr.isEmpty() ? t : tr, o);
@@ -3156,6 +2907,7 @@ static void hookedDrawRectFOption(QPainter* p, const QRectF& r, const QString& t
 static void hookedDrawRectFAlign(QPainter* p, const QRectF& r, int f, const QString& t, QRectF* br) {
     PluginLabelPen color(p, t);
     QString tr = translatePaint(p, t, "drawText", static_cast<int>(r.width()));
+    ViewerWarningFont warningFont(p, t, tr);
     TranslatedControlFont fitted(p, t, tr, static_cast<int>(r.width()));
     if (isUiPainter(p)) recordPaintAudit(t, tr);
     if (g_drawRectFAlign) g_drawRectFAlign(p, r, f, tr.isEmpty() ? t : tr, br);
@@ -3163,12 +2915,14 @@ static void hookedDrawRectFAlign(QPainter* p, const QRectF& r, int f, const QStr
 static void hookedDrawXY(QPainter* p, int x, int y, const QString& t) {
     PluginLabelPen color(p, t);
     QString tr = translatePaint(p, t, "drawXY");
-    if (isUiPainter(p)) recordPaintAudit(t, tr);
+    ViewerWarningFont warningFont(p, t, tr);
+    if (isDisplayPainter(p, t)) recordPaintAudit(t, tr);
     if (g_drawXY) g_drawXY(p, x, y, tr.isEmpty() ? t : tr);
 }
 static void hookedDrawXYWH(QPainter* p, int x, int y, int w, int h, int f, const QString& t, QRect* br) {
     PluginLabelPen color(p, t);
     QString tr = translatePaint(p, t, "drawText", w);
+    ViewerWarningFont warningFont(p, t, tr);
     TranslatedControlFont fitted(p, t, tr, w);
     if (isUiPainter(p)) recordPaintAudit(t, tr);
     if (g_drawXYWH) g_drawXYWH(p, x, y, w, h, f, tr.isEmpty() ? t : tr, br);
@@ -3176,6 +2930,7 @@ static void hookedDrawXYWH(QPainter* p, int x, int y, int w, int h, int f, const
 static void hookedDrawPointF2(QPainter* p, const QPointF& pt, const QString& t, int f, int d) {
     PluginLabelPen color(p, t);
     QString tr = translatePaint(p, t, "drawPointF2");
+    ViewerWarningFont warningFont(p, t, tr);
     if (isUiPainter(p)) recordPaintAudit(t, tr);
     if (g_drawPointF2) g_drawPointF2(p, pt, tr.isEmpty() ? t : tr, f, d);
 }
@@ -3195,7 +2950,7 @@ private:
     HMODULE module_ = nullptr;
 };
 
-// Inspect each IAT once, looking up draw targets.
+// Inspect each IAT once, looking up drawing and UI measurement targets.
 // The original address comparison remains atomic, so another patcher cannot
 // make us overwrite an import that changed during inspection.
 static void patchModuleImports(HMODULE module, size_t imageSize,
@@ -3265,6 +3020,24 @@ static bool sameModuleIdentity(const ModuleImportIdentity& left,
         _wcsicmp(left.path.c_str(), right.path.c_str()) == 0;
 }
 
+// Widths used by Qt widgets and Nuke's UI are display geometry. Keep rendering,
+// file exporters and the general PySide QtGui API outside this import layer;
+// they may measure text for an output image rather than a widget.
+static bool isFontMetricsDisplayModule(const MODULEENTRY32W& module) {
+    if (_wcsicmp(module.szModule, kWidgetsModule) == 0 ||
+        _wcsicmp(module.szModule, L"UI.dll") == 0 ||
+        _wcsicmp(module.szModule, L"NukeStudio.dll") == 0 ||
+        ((_wcsnicmp(module.szModule, L"nuke-", 5) == 0 ||
+          _wcsnicmp(module.szModule, L"studio-", 7) == 0) &&
+         std::wcslen(module.szModule) > 4 &&
+         _wcsicmp(module.szModule + std::wcslen(module.szModule) - 4, L".dll") == 0) ||
+        module.hModule == GetModuleHandleW(nullptr)) return true;
+#ifdef NUKE_LOCALIZER_MODULE_CACHE_TEST
+    if (_wcsicmp(module.szModule, L"metrics_client.dll") == 0) return true;
+#endif
+    return false;
+}
+
 // A Show batch still enumerates modules to discover late-loaded plug-ins, but
 // only new/replaced modules need the much larger IAT walk. Forget unloaded
 // modules after each snapshot. A periodic full pass also catches a DLL that
@@ -3287,7 +3060,9 @@ static void patchLoadedModuleImports(bool forceFullScan) {
         for (const auto& symbol : symbols)
             if (symbol.original) replacements.emplace(symbol.original, symbol.replacement);
     }
-    if (replacements.empty()) return;
+    auto uiReplacements = replacements;
+    uiReplacements.insert(g_fontMetricReplacements.begin(), g_fontMetricReplacements.end());
+    if (uiReplacements.empty()) return;
     HANDLE snapshot = CreateToolhelp32Snapshot(TH32CS_SNAPMODULE | TH32CS_SNAPMODULE32, GetCurrentProcessId());
     if (snapshot == INVALID_HANDLE_VALUE) return;
     const ULONGLONG now = GetTickCount64();
@@ -3299,11 +3074,12 @@ static void patchLoadedModuleImports(bool forceFullScan) {
         std::unordered_map<HMODULE, ModuleImportIdentity> inspected;
         inspected.reserve(g_inspectedModuleImports.size() + 8);
         do {
-            // Include Qt6Widgets/Gui because their style and delegate drawing
-            // use the same text entry points as the host's own controls.
+            // Drawing can originate in host/plugins. Measurement replacements
+            // are separately selected for modules responsible for UI layout.
             if (_wcsnicmp(module.szModule, kHookDllPrefix, wcslen(kHookDllPrefix)) == 0 ||
                 _wcsicmp(module.szModule, kCoreModule) == 0) continue;
             HMODULE base = reinterpret_cast<HMODULE>(module.modBaseAddr);
+            if (base == g_selfModule) continue;
             ModuleImportIdentity identity{module.modBaseSize, module.szExePath};
             const auto previous = g_inspectedModuleImports.find(base);
             if (!recheck && previous != g_inspectedModuleImports.end() &&
@@ -3313,7 +3089,8 @@ static void patchLoadedModuleImports(bool forceFullScan) {
             }
             LoadedModuleReference reference(module.modBaseAddr);
             if (auto handle = reference.get()) {
-                patchModuleImports(handle, module.modBaseSize, replacements);
+                patchModuleImports(handle, module.modBaseSize,
+                    isFontMetricsDisplayModule(module) ? uiReplacements : replacements);
 #ifdef NUKE_LOCALIZER_MODULE_CACHE_TEST
                 ++g_moduleImportScanCount;
 #endif
@@ -3346,6 +3123,18 @@ static void installDrawTextHooks() {
         "?drawText@QPainter@@QEAAXHHHHHAEBVQString@@PEAVQRect@@@Z");
     g_drawPointF2 = (DrawPointF2)GetProcAddress(qtGui,
         "?drawText@QPainter@@QEAAXAEBVQPointF@@AEBVQString@@HH@Z");
+    NukeFontMetricsHooks::configure(&translated, &onGuiThread, &cachedNoteSizeTranslation);
+#ifdef NUKE_LOCALIZER_PROBE_BUILD
+    NukeFontMetricsHooks::setObserver(&observeMetricText);
+#endif
+    const size_t metricExports = NukeFontMetricsHooks::appendReplacements(
+        qtGui, g_fontMetricReplacements, true);
+    const size_t expectedMetrics = NukeFontMetricsHooks::expectedExportCount(true);
+    if (metricExports != expectedMetrics) {
+        const QString diagnostic = QStringLiteral("NukeChinese: font metrics exports %1/%2\n")
+            .arg(static_cast<qulonglong>(metricExports)).arg(static_cast<qulonglong>(expectedMetrics));
+        OutputDebugStringW(reinterpret_cast<LPCWSTR>(diagnostic.utf16()));
+    }
     g_hooksInstalled = true;
     patchLoadedModuleImports();
 }
@@ -3377,8 +3166,21 @@ static void repaintAll(const WidgetSnapshot& widgets) {
 static void refreshLayouts(const WidgetSnapshot& widgets, bool visibleOnly) {
     for (const auto& w : widgets) {
         if (!w) continue;
+        // These Qt controls cache text sizes. Refresh their native layout after
+        // a language change without replacing styles, text, actions or QFont.
+        if (qobject_cast<QMenuBar*>(w) || qobject_cast<QTabBar*>(w) ||
+            qobject_cast<QMenu*>(w) || qobject_cast<QLabel*>(w) ||
+            qobject_cast<QAbstractButton*>(w) || qobject_cast<QComboBox*>(w) ||
+            qobject_cast<QLineEdit*>(w) || qobject_cast<QGroupBox*>(w) ||
+            qobject_cast<QAbstractItemView*>(w)) {
+            QEvent changed(QEvent::FontChange);
+            {
+                QScopedValueRollback<bool> refreshing(g_refreshingTextSizeCaches, true);
+                QCoreApplication::sendEvent(w.data(), &changed);
+            }
+            if (!w) continue;
+        }
         syncMenuDisplayWidths(w.data());
-        if (auto* tab = qobject_cast<QTabBar*>(w.data())) syncTabDisplayWidth(tab);
         syncComboPopupWidth(w.data());
         if (auto* label = qobject_cast<QLabel*>(w.data())) syncLabelDisplayWidth(label);
         if (auto* button = qobject_cast<QAbstractButton*>(w.data())) syncButtonDisplayWidth(button);
@@ -3386,11 +3188,7 @@ static void refreshLayouts(const WidgetSnapshot& widgets, bool visibleOnly) {
         if (auto* edit = qobject_cast<QLineEdit*>(w.data())) syncLineEditDisplayWidth(edit);
         if (auto* group = qobject_cast<QGroupBox*>(w.data())) syncGroupBoxDisplayWidth(group);
         if (visibleOnly && !w->isVisible()) continue;
-        // QMenuBar's internal layout uses cached action geometries and does not
-        // tolerate a blanket invalidate during startup; invalidating it can make
-        // actionGeometry() return garbage and blank the top menu bar. Leave menu
-        // bars/menus alone here. Their paint hook still follows the current
-        // language; geometry is recalculated by the host on its next layout.
+        // Menus have already refreshed their own action geometry above.
         if (qobject_cast<QMenuBar*>(w) || qobject_cast<QMenu*>(w))
             continue;
         if (w) w->updateGeometry();
@@ -3648,11 +3446,12 @@ static void RunOnGuiThread(QApplication* app) {
     // Phase 1: QApplication exists and execution is on its GUI thread.
     // Install every hook that can be resolved immediately.
     loadDictionaries();
+    if (loadOfficialQtTranslator(app)) syncOfficialQtTranslator(app);
     installProxyStyle();
     const auto widgets = guardedObjects(QApplication::allWidgets());
     for (const auto& widget : widgets) if (widget) registerDagPaintDevice(widget);
-    applyTranslations(widgets);
     installDrawTextHooks();
+    applyTranslations(widgets);
     refreshLayouts(widgets);
     app->installEventFilter(new TranslatorFilter(app));
     installAuthorLink();

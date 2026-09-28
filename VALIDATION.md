@@ -289,3 +289,28 @@ Qt 6 运行时回归、Qt 5.15.2 编译、启动兼容性、词典与打包测�
 中文版启动器实机打开官方 `examples/Foundry_displacegeo.nk` 的逐字节副本，接口记录 12 个节点、三轮快照、零错误/恢复提示；原始示例和副本的 SHA-256 在测试前后均为 `a84b092f4692b82ccb5b8ecbfc046f906369e3491204e58af862682794e92f50`。进程确认加载安装目录内的 Hook。中文宽度 API 复测有 0 条确认溢出；8 个顶部菜单项的动作矩形均比对应译文字形宽 8 px，图标按钮和单字符技术标记按实际绘制方式排除，不将无法判定的控件报为通过。测试报告在 `build/sample_probe/sample_probe.json`。
 
 工作区的历史编译对象与临时缓存仍可再生，但先前精确路径的删除被自动审批在执行前拒绝；本轮未绕过拒绝，也未删除示例、恢复文件、审校证据或正式安装包。
+
+
+## 2026-09-29 中文字体度量与布局简化
+
+按新的显示层边界，取消“通用字体度量必须返回英文宽度”的限制。Qt Widgets 与 Nuke UI 模块的字体度量导入现在测量实际译文；工作线程、一般 PySide QtGui 接口、输出模块及明确要求原始尺寸的局部测量保持原生行为。没有写入宿主 QAction、页签文字、模型、节点或工程参数，也没有改动其他汉化项目。本轮未改变应用级 QTranslator 策略。
+
+删除菜单／页签 DisplayWidthStyle 代理、对应生命周期状态、重复补宽与节点文字二次居中／缩字代码。菜单和页签沿用原生样式计算边距及点击区域；固定宽控件、下拉弹层保留必要的约束适配。原生控件清理尺寸缓存后再测量，避免 FontChange 及其同步产生的 Polish／Resize 事件使用旧缓存。切换语言不改变字体属性。
+
+实机发现 StickyNote 将全文 size() 结果缓存，而每行 advance() 会重新测量。词典生成器据现有官方注释审校记录标记 183 个完整源文本，仅其 size()/sizeF() 预留中英文最大尺寸；每行 advance() 仍精确测量当前语言，以同时保持背景容纳与居中。25,191 条 Nuke UI 和 1,876 条 Qt 6 译文与本轮基线键值完全一致，没有删除或更改译文。Qt 5 仍使用自身的 1,157 条官方词典。
+
+Qt 5.15.2 和 Qt 6.5.3 的 /O2 /W4 /WX 发布构建、Qt 5 烟雾测试、兼容性夹具、词典及 Python 检查通过。新增真实 IAT ABI 测试分别解析 16/19 个度量导出，缺失数均为 0，验证标量、结构返回值、递归旁路、线程边界、双语背景尺寸及英文初始模式。SDK Qt 与 Nuke 自带 Qt 的运行时回归合计 571 PASS、0 FAIL，覆盖原生尺寸缓存、带父控件和真实事件过滤器、菜单点击区域、控件文本区、固定约束恢复及非 UI 模块保护。日志：build/metrics-runtime-order-final.log。该回归的 20 次切换为 SDK 3 ms／宿主 5 ms，20 万次查询为 5/6 ms，20 次模块刷新为 9/10 ms；这是本机该夹具的结果，不是所有工程的性能保证。
+
+Nuke 与 Studio 使用官方示例的独立副本，经接口完成中文→英文→中文切换。两模式均核对 12 节点的 776 个参数及 root 的 61 个参数，跨语言序列化一致；节点连接、坐标、工程文件哈希不变，root.modified 为 false。节点和注释共 10 组中英文字中心的最大差为 0.398 px（整数定位舍入），字体大小不变；便签两种语言均有 295×46 的背景容纳。已检查可见控件的确认溢出为 0。Studio 的五项 Sequence 表单保留冒号及右对齐，中文宽度等于实际字形宽度加 2 px。Cache 查找及 Studio Python 桥接正常。报告：build/font_metrics_probe/verified-nuke、verified-studio；测试只使用接口，没有截图。
+
+最终安装包 dist/NukeChineseInstaller.exe 的 SHA-256：99244928052cc626cd512efa5615364b001bcb222f667fab6b3a35f35acdbdad。已更新本机 Nuke17.1v2 的 ChineseLauncher，10 项发布载荷和安装检查 DLL 均与清单匹配；11 个原厂宿主文件哈希未变。Nuke 15/16 未安装，因此对应宿主 GUI 尚未实测；Qt 5 构建／ABI 验证不等同于 Nuke 15 实机验证。
+
+安装后的正式 Studio 再次完成三轮接口验收，确认实际加载 ChineseLauncher 内的正式 DLL，IAT 测量分流符合预期。本次示例合成上下文显示 10 个顶部动作，全部点击命中正确、中文宽度保留约 8 px 的原生边距；Project／Clip／Timeline 未出现在该上下文，不计入本次验收。采集 390 个可见控件，确认的中文溢出为 0；五项 Sequence 标签的冒号和右对齐、便签双语容纳、全部参数序列化及工程哈希再次通过，三阶段均无错误或模态提示。报告：build/font_metrics_probe/production-studio/summary.json。
+
+## 2026-09-29 官方 Qt 翻译、Furnace 词条与 Viewer 提示字体
+
+安装并随中英文开关移除对应 Qt 版本的官方中文 `QTranslator`；Qt 6 使用 `qtbase_zh_CN.qm`，Qt 5 使用 `qt_zh_CN.qm`。在 Nuke 17.1v2 的一次性进程中，`QDialogButtonBox/OK` 随开关在“确定”和 `OK` 之间切换；另以仅翻译 `Nuke/Cache` 的测试 `QTranslator` 验证，`QCoreApplication.translate()` 返回“缓存”时，`nuke.menu("Nuke").menu("Cache")` 仍可查找并支持 `addAction`，没有 Python 异常。测试译器随即移除；正式载荷仅安装官方 Qt 词库。
+
+词典现有 25,325 条 Nuke UI 译文，旧版 25,191 个键值与基线逐一比较均未删除或改变。新增 Furnace 面板文字、提示及 15 条经原厂插件资源核对的 Viewer 警告；节点默认名清单有 561 个基名。只在当前可见 Viewer 的 GL 窗口绘制经审校警告文字的临时 `QImage` 时允许替换文字，一般离屏图像仍维持原文；原始节点、控件和项目数据未改。针对红色 Viewer 警告中文字发糊，绘制调用临时选用“Microsoft YaHei UI”并启用文字抗锯齿，调用结束后恢复原画笔。Nuke 17 GUI 的 API 检查确认默认 Verdana 对该提示的 17 个汉字全部缺字，而微软雅黑 UI 17 个字均有字形且精确匹配；诊断进程未稳定重现用户截图中的静止帧红条，最终视觉清晰度仍待该场景实机复核。
+
+Qt 5.15.2 和 Qt 6.5.3 发布构建、Qt 5 烟雾测试、Qt 6 SDK 与 Nuke Qt 运行时回归、字体度量 ABI、兼容性、词典和打包测试均通过。安装包 12 项载荷与清单一致；`dist/NukeChineseInstaller.exe` 的 SHA-256 为 `665f33a85037ecb4404e2a45bed216551047fd2b021dd1f983d1d2bb0c93f9a9`。Nuke 15/16 尚未安装，不能把 SDK 测试视为对应宿主的实机验证。

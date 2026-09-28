@@ -26,7 +26,7 @@ def audit(root=ROOT):
     native_instance = (
         re.compile(r"^(?:" + "|".join(
             re.escape(base) for base in sorted(native_bases, key=len, reverse=True)
-        ) + r")\d+(?:_\d+)?\*?$") if native_bases else None
+        ) + r")\d+\*?$") if native_bases else None
     )
     rows = []
     counts = {"catalog_hit_render_unverified": 0, "node_instance_rule_render_unverified": 0,

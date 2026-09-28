@@ -1,10 +1,10 @@
 {
-  "ui_entries": 25191,
+  "ui_entries": 25325,
   "qt_entries": 1876,
-  "candidate_strings": 149662,
-  "priority_strings": 20935,
+  "candidate_strings": 149730,
+  "priority_strings": 21005,
   "uncovered_priority": 0,
-  "raw_uncovered_candidates": 125158,
+  "raw_uncovered_candidates": 125154,
   "retained_priority": 2264,
-  "rule_translated_priority": 560
+  "rule_translated_priority": 548
 }

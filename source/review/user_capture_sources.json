@@ -12480,6 +12480,222 @@
     ],
     "<b>zoom_window_wh_size_ref</b>": [
       "gui_full.json"
+    ],
+    "10% of Frames": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "<b>Analysis Region</b>": [
+      "Furnace group toolTip: exact Qt API capture 2026-09-29"
+    ],
+    "<b>Points</b>": [
+      "Furnace group toolTip: exact Qt API capture 2026-09-29"
+    ],
+    "<b>Rig Region Box</b>": [
+      "Furnace group toolTip: exact Qt API capture 2026-09-29"
+    ],
+    "Absolute Lock": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_Steadiness1 / Enumeration_Widget / items"
+    ],
+    "All Frames": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "Analysis Cleared": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "Auto-analyse failed to auto select a noise region, please 'Auto-analyse' on a different frame or use 'Sample Region' and select the noise region manually.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "Block Size": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_DeFlicker2_1 / QLabel / text"
+    ],
+    "Clean Plate": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items"
+    ],
+    "CleanPlate": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: Furnace node DAG / paint audit / drawText"
+    ],
+    "Clear Analysis": [
+      "User screenshot 2026-09-29: F_Align/F_Steadiness controls and Viewer analysis warning"
+    ],
+    "DeFlicker Amount": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_DeFlicker2_1 / QLabel / text"
+    ],
+    "Five Points": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items"
+    ],
+    "Forward and Backward": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "Frames Searched": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / QLabel / text"
+    ],
+    "Frames Used in Range": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / QLabel / text"
+    ],
+    "From Grain Clip": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_ReGrain1 / Enumeration_Widget / items"
+    ],
+    "Grain Amount": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_ReGrain1 / QLabel / text"
+    ],
+    "Grain Plate": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_ReGrain1 / Enumeration_Widget / items"
+    ],
+    "Grain Size": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_ReGrain1 / QLabel / text"
+    ],
+    "Grain Type": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_ReGrain1 / QLabel / text"
+    ],
+    "Half of Frames": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "Incremental Lock": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_Steadiness1 / Enumeration_Widget / items"
+    ],
+    "Lum Block Size": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / QLabel / text"
+    ],
+    "Luminance Correct": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / AnimatedCheckButton / text"
+    ],
+    "Max 25 Frames": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "Max Rig Movement": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / QLabel / text"
+    ],
+    "No valid key framed analysis found, please press Analyse.": [
+      "User screenshot 2026-09-29: F_Align/F_Steadiness controls and Viewer analysis warning",
+      "Exact ASCII resource in installed F_Furnace.ofx",
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "Note : no valid key framed analysis found. Analysing during render.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "On-Screen Wire": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / QLabel / text"
+    ],
+    "Please connect a grain clip to analyse grain from.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "Please position the analysis region over a flat area of a frame.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "Please position the analysis region over a flat area of the grain clip.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "Please set the Plate Size and position the analysis region over a flat area of a frame.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "Preset Stock": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_ReGrain1 / QLabel / text",
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_ReGrain1 / Enumeration_Widget / items"
+    ],
+    "Quarter of Frames": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "Ref": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: Furnace node DAG / paint audit / drawText"
+    ],
+    "Render During Analysis": [
+      "User screenshot 2026-09-29: F_Align/F_Steadiness controls and Viewer analysis warning"
+    ],
+    "Repair": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items",
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / QLabel / text"
+    ],
+    "Repair Matted": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items"
+    ],
+    "Rig Region": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / QLabel / text"
+    ],
+    "Rig Region Box": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / GroupButton / text"
+    ],
+    "RigMask": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: Furnace node DAG / paint audit / drawText"
+    ],
+    "RigMask Alpha": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "RigMask Inverted Alpha": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "RigMask Inverted Luminance": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "RigMask Luminance": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "Show On Screen Controls": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / AnimatedCheckButton / text"
+    ],
+    "Smoothing Analysis": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "Spatial": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items"
+    ],
+    "Specified Range": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_Align1 / Enumeration_Widget / items",
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_Steadiness1 / Enumeration_Widget / items",
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items"
+    ],
+    "Src Alpha": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "Src Inverted Alpha": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_RigRemoval1 / Enumeration_Widget / items"
+    ],
+    "Temporal Offset": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / QLabel / text"
+    ],
+    "Temporal with Moving Scene": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items"
+    ],
+    "Temporal with Static Scene": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items"
+    ],
+    "The clip from which the grain was analysed has changed. Press Analyse or move the analysis region to re-analyse grain.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "The clip from which the noise was analysed has changed. Press Analyse or move the analysis region to re-analyse noise.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "The source clip is a static frame, no useful analysis will be possible.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "The specified range does not have any frames to analyse.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "Three Points": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items"
+    ],
+    "Track End": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / QLabel / text"
+    ],
+    "Track Range": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / QLabel / text"
+    ],
+    "Track Start": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / QLabel / text"
+    ],
+    "Two Points": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items"
+    ],
+    "Unable to analyse - not enough valid frames in range.": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
+    ],
+    "Use Motion": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_DeFlicker2_1 / AnimatedCheckButton / text"
+    ],
+    "Wire Matte": [
+      "Nuke17.1v2 Furnace API capture 2026-09-29: F_WireRemoval1 / Enumeration_Widget / items"
+    ],
+    "You cannot analyse without a license!": [
+      "Furnace analysis display message: exact resource in F_Furnace.ofx, reviewed 2026-09-29"
     ]
   }
 }

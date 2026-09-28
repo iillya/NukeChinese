@@ -10,6 +10,7 @@
 #include <QtWidgets/QItemEditorFactory>
 #include <QtWidgets/QListView>
 #include <iostream>
+#include "font_metrics_iat_tests.h"
 
 class HostDelegate final : public QStyledItemDelegate {
 public:
@@ -181,6 +182,22 @@ int main(int argc, char** argv) {
     g_plugInDir = QString::fromLocal8Bit(argv[1]);
     loadDictionaries();
     check(g_translations.size() > 5000, "dictionary load");
+    check(loadOfficialQtTranslator(&app), "official Qt catalog loads");
+    syncOfficialQtTranslator(&app);
+    QAction nativeCacheAction(QStringLiteral("Cache"));
+    check(g_officialQtTranslatorInstalled &&
+          QCoreApplication::translate("QDialogButtonBox", "OK") == QStringLiteral("确定") &&
+          QCoreApplication::translate("Nuke", "Cache") == QStringLiteral("Cache") &&
+          nativeCacheAction.text() == QStringLiteral("Cache"),
+          "official Qt translator covers Qt controls without changing host Cache lookup");
+    g_enabled = false;
+    syncOfficialQtTranslator(&app);
+    check(!g_officialQtTranslatorInstalled &&
+          QCoreApplication::translate("QDialogButtonBox", "OK") == QStringLiteral("OK") &&
+          nativeCacheAction.text() == QStringLiteral("Cache"),
+          "English toggle removes official Qt catalog and preserves host action");
+    g_enabled = true;
+    syncOfficialQtTranslator(&app);
     check(translated(QString(10000, QLatin1Char('A'))).isEmpty(), "oversized display text rejected before matching");
     {
         QTemporaryDir catalogs;
@@ -214,6 +231,69 @@ int main(int argc, char** argv) {
         g_plugInDir = originalPath;
         loadDictionaries();
     }
+    {
+        const QString source = QStringLiteral("CachedControlWidth");
+        const QString display = QStringLiteral(
+            "需要准确刷新缓存的较长中文控件标题，长度明显超过原始英文以区分两种布局");
+        g_translations[source.toStdString()] = display.toUtf8().toStdString();
+        QWidget controlsParent;
+        QPushButton button(source, &controlsParent);
+        QComboBox combo(&controlsParent);
+        combo.addItem(source, 73);
+        QPushButton referenceButton(display);
+        QComboBox referenceCombo;
+        referenceCombo.addItem(display, 73);
+        const QSize englishButton = button.sizeHint();
+        const QSize englishCombo = combo.sizeHint();
+        const QSize chineseButton = referenceButton.sizeHint();
+        const QSize chineseCombo = referenceCombo.sizeHint();
+        const QFont buttonFont = button.font();
+        const QFont comboFont = combo.font();
+        check(chineseButton.width() > englishButton.width() &&
+              chineseCombo.width() > englishCombo.width(),
+              "cached-control fixture has distinct native English and Chinese widths");
+        button.setFixedWidth(englishButton.width());
+        combo.setFixedWidth(englishCombo.width());
+        TranslatorFilter cacheFilter;
+        app.installEventFilter(&cacheFilter);
+        installDrawTextHooks();
+        const WidgetSnapshot controls{&button, &combo};
+        applyTranslations(controls);
+        refreshLayouts(controls);
+        check(button.sizeHint() == chineseButton && combo.sizeHint() == chineseCombo &&
+              button.font() == buttonFont && combo.font() == comboFont,
+              "late hook installation refreshes preexisting button and combo size caches");
+        QStyleOptionComboBox comboOption;
+        comboOption.initFrom(&combo);
+        comboOption.currentText = combo.currentText();
+        const QRect comboTextRect = combo.style()->subControlRect(
+            QStyle::CC_ComboBox, &comboOption, QStyle::SC_ComboBoxEditField, &combo);
+        const int chineseComboTextWidth = QFontMetrics(combo.font()).horizontalAdvance(display);
+        check(button.minimumWidth() >= chineseButton.width() &&
+              button.minimumWidth() <= chineseButton.width() + 2 &&
+              button.maximumWidth() >= button.minimumWidth() &&
+              combo.maximumWidth() >= combo.minimumWidth() &&
+              comboTextRect.width() >= chineseComboTextWidth,
+              "real event filter reserves parented controls only after native size caches refresh");
+        toggleTranslation();
+        check(button.sizeHint() == englishButton && combo.sizeHint() == englishCombo &&
+              button.minimumWidth() == englishButton.width() &&
+              button.maximumWidth() == englishButton.width() &&
+              combo.minimumWidth() == englishCombo.width() &&
+              combo.maximumWidth() == englishCombo.width(),
+              "English toggle restores native button and combo natural sizes");
+        toggleTranslation();
+        check(button.sizeHint() == chineseButton && combo.sizeHint() == chineseCombo &&
+              button.font() == buttonFont && combo.font() == comboFont &&
+              button.minimumWidth() >= chineseButton.width() &&
+              button.minimumWidth() <= chineseButton.width() + 2 &&
+              button.text() == source && combo.itemText(0) == source &&
+              combo.currentData().toInt() == 73,
+              "Chinese toggle restores natural sizes without changing font or control data");
+        app.removeEventFilter(&cacheFilter);
+    }
+    check(g_drawPoint && g_drawPointF && g_drawRect && g_drawRectFOption &&
+          g_drawRectFAlign && g_drawXY && g_drawXYWH && g_drawPointF2, "8 draw exports");
     check(translated(QStringLiteral("Node Graph")) == QStringLiteral("节点图"), "Nuke panel lookup");
     check(translated(QStringLiteral("Start a new Project...")) == QStringLiteral("新建工程...") &&
           translated(QStringLiteral("Open a Project...")) == QStringLiteral("打开工程...") &&
@@ -276,11 +356,29 @@ int main(int argc, char** argv) {
         {QStringLiteral("Viewer1"), QStringLiteral("检视器1")},
         {QStringLiteral("ParticleSettings1"), QStringLiteral("粒子设置1")},
         {QStringLiteral("CameraTracker1"), QStringLiteral("摄像机跟踪1")},
+        {QStringLiteral("ViewMetaData1"), QStringLiteral("查看元数据1")},
+        {QStringLiteral("F_Align1"), QStringLiteral("F_对齐1")},
+        {QStringLiteral("F_Steadiness1"), QStringLiteral("F_稳定1")},
+        {QStringLiteral("F_DeFlicker2_12"), QStringLiteral("F_去闪烁2_12")},
+        {QStringLiteral("F_ReGrain1"), QStringLiteral("F_恢复颗粒1")},
+        {QStringLiteral("F_RigRemoval1"), QStringLiteral("F_设备移除1")},
+        {QStringLiteral("F_WireRemoval1"), QStringLiteral("F_去钢丝1")},
+        {QStringLiteral("Expression42"), QStringLiteral("表达式42")},
+        {QStringLiteral("AudioRead2"), QStringLiteral("读取音频2")},
+        {QStringLiteral("GeoSphere3"), QStringLiteral("几何球体3")},
+        {QStringLiteral("Scrn2"), QStringLiteral("滤色2")},
         {QStringLiteral("Card3D12"), QStringLiteral("三维卡片12")},
         {QStringLiteral("GridWarp3_12"), QStringLiteral("网格扭曲3_12")}})
         check(translated(sample.first) == sample.second, "native numbered node display alias");
     check(translated(QStringLiteral("Camera001*")) == QStringLiteral("摄像机001*"),
           "node number and state suffix preserved");
+    check(translated(QStringLiteral("Scrn")) == QStringLiteral("滤色") &&
+          translated(QStringLiteral("Scrn (screen)")) == QStringLiteral("滤色（滤色）"),
+          "native Screen preset translates its unnumbered first instance and caption");
+    for (const QString& source : {QStringLiteral("my_F_Align1"), QStringLiteral("ViewMetaData_custom1"),
+         QStringLiteral("f_align1"), QStringLiteral("F_Align1.exr"), QStringLiteral("C:/ViewMetaData1"),
+         QStringLiteral("Group1.F_Align1"), QStringLiteral("Offset42"), QStringLiteral("balance12")})
+        check(translatedNodeName(source).isEmpty(), "native factory names exclude custom names paths and numbered parameters");
     bool allNativeNames = true;
     for (const auto& entry : NukeNodeNames::entries) {
         const QString base = QString::fromUtf8(entry.base);
@@ -605,6 +703,7 @@ int main(int argc, char** argv) {
           "selectable QLabel keeps native paint path and source text");
     app.removeEventFilter(&groupFilter);
     g_translations["BigCat"] = QStringLiteral("大规模机器学习训练").toUtf8().toStdString();
+    toggleTranslation();
     QTabWidget widthTabs;
     QWidget firstTab;
     QWidget secondTab;
@@ -615,9 +714,10 @@ int main(int argc, char** argv) {
     QApplication::processEvents();
     QStyle* originalTabStyle = widthBar->style();
     const int nativeTabWidth = widthBar->tabRect(0).width();
-    syncTabDisplayWidth(widthBar);
+    toggleTranslation();
     check(widthBar->tabText(0) == QStringLiteral("BigCat") &&
           translated(widthBar->tabText(0)) == QStringLiteral("大规模机器学习训练") &&
+          widthBar->style() == originalTabStyle &&
           widthBar->tabRect(0).width() > nativeTabWidth &&
           widthBar->tabRect(0).width() >=
               widthBar->fontMetrics().horizontalAdvance(
@@ -638,9 +738,8 @@ int main(int argc, char** argv) {
     QTabBar lateBar;
     QStyle* lateHostStyle = lateBar.style();
     const bool lateHostOwnStyle = lateBar.testAttribute(Qt::WA_SetStyle);
-    syncTabDisplayWidth(&lateBar);
     lateBar.addTab(QStringLiteral("LateTab"));
-    check(lateBar.style() != lateHostStyle &&
+    check(lateBar.style() == lateHostStyle &&
           lateBar.tabText(0) == QStringLiteral("LateTab") &&
           lateBar.tabRect(0).width() >= lateBar.fontMetrics().horizontalAdvance(
               QStringLiteral("后来创建的中文属性页")) &&
@@ -656,29 +755,22 @@ int main(int argc, char** argv) {
     styledTabs.setStyleSheet(QStringLiteral("QTabBar { background: #303030; }"));
     const bool styledTabsOwnStyle = styledTabs.testAttribute(Qt::WA_SetStyle);
     styledTabs.addTab(QStringLiteral("BigCat"));
-    syncTabDisplayWidth(&styledTabs);
-    DisplayWidthStyle* styledTabProxy = g_tabWidths.value(&styledTabs).applied;
-    for (int i = 0; i < 8; ++i) syncTabDisplayWidth(&styledTabs);
-    check(styledTabProxy && g_tabWidths.value(&styledTabs).applied == styledTabProxy &&
+    QStyle* styledTabStyle = styledTabs.style();
+    check(styledTabs.tabRect(0).width() >= styledTabs.fontMetrics().horizontalAdvance(
+              QStringLiteral("大规模机器学习训练")),
+          "native stylesheet tab measurement fits Chinese text");
+    styledTabs.setStyleSheet(QStringLiteral("QTabBar { background: #404040; }"));
+    check(styledTabs.style() == styledTabStyle &&
           styledTabs.tabRect(0).width() >= styledTabs.fontMetrics().horizontalAdvance(
               QStringLiteral("大规模机器学习训练")),
-          "stylesheet tab width hook stays single and fits Chinese text");
-    styledTabs.setStyleSheet(QStringLiteral("QTabBar { background: #404040; }"));
-    syncTabDisplayWidth(&styledTabs);
-    styledTabProxy = g_tabWidths.value(&styledTabs).applied;
-    for (int i = 0; i < 8; ++i) syncTabDisplayWidth(&styledTabs);
-    check(styledTabProxy && g_tabWidths.value(&styledTabs).applied == styledTabProxy,
-          "stylesheet refresh does not stack tab width proxies");
+          "stylesheet refresh preserves tab style and Chinese width");
     styledTabs.setStyleSheet(QStringLiteral("QTabBar::tab { padding: 4px; }"));
-    syncTabDisplayWidth(&styledTabs);
-    styledTabProxy = g_tabWidths.value(&styledTabs).applied;
     for (int i = 0; i < 4; ++i) {
         styledTabs.setStyleSheet(QStringLiteral("QTabBar::tab { padding: %1px; }")
             .arg(4 + i));
-        syncTabDisplayWidth(&styledTabs);
     }
-    check(styledTabProxy && g_tabWidths.value(&styledTabs).applied == styledTabProxy,
-          "item stylesheet updates do not stack tab width proxies");
+    check(styledTabs.style() == styledTabStyle,
+          "item stylesheet updates preserve native tab style identity");
     check(styledTabs.tabRect(0).width() >= styledTabs.fontMetrics().horizontalAdvance(
               QStringLiteral("大规模机器学习训练")),
           "item stylesheet tab reserves translated glyph width");
@@ -788,12 +880,17 @@ int main(int argc, char** argv) {
     const QRect displayRect = fieldLabelPaintRect(
         &fieldLabel, sourceRect, fieldFlags, fieldSource, fieldDisplay);
     const QFontMetrics fieldMetrics(fieldLabel.font());
-    const int sourceRun = fieldMetrics.horizontalAdvance(fieldSource);
-    const int displayRun = fieldMetrics.horizontalAdvance(fieldDisplay);
-    const int bearingCorrection = qBound(-fieldMetrics.height(),
-        (displayRun - fieldMetrics.boundingRect(fieldDisplay).right()) -
-        (sourceRun - fieldMetrics.boundingRect(fieldSource).right()),
-        fieldMetrics.height());
+    int sourceRun = 0;
+    int bearingCorrection = 0;
+    {
+        NukeFontMetricsHooks::RawMeasurementScope raw;
+        sourceRun = fieldMetrics.horizontalAdvance(fieldSource);
+        const int displayRun = fieldMetrics.horizontalAdvance(fieldDisplay);
+        bearingCorrection = qBound(-fieldMetrics.height(),
+            (displayRun - fieldMetrics.boundingRect(fieldDisplay).right()) -
+            (sourceRun - fieldMetrics.boundingRect(fieldSource).right()),
+            fieldMetrics.height());
+    }
     check(!fieldDisplay.isEmpty() &&
           displayRect.left() == sourceRect.left() &&
           displayRect.width() == sourceRun + bearingCorrection &&
@@ -833,6 +930,13 @@ int main(int argc, char** argv) {
     check(measuredButton.minimumWidth() > 90 &&
           measuredButton.text() == QStringLiteral("WidthButton"),
           "button width follows translated glyphs without changing source");
+    QPushButton naturalButton(QStringLiteral("WidthButton"), &widthParent);
+    const int naturalButtonHint = naturalButton.sizeHint().width();
+    naturalButton.resize(naturalButtonHint, naturalButton.sizeHint().height());
+    syncButtonDisplayWidth(&naturalButton);
+    check(naturalButton.minimumWidth() <= naturalButtonHint + 2 &&
+          naturalButton.sizeHint().width() == naturalButtonHint,
+          "naturally measured Chinese button receives no duplicate width compensation");
     CompactTextButton fixedTextButton(QStringLiteral("WidthButton"), &widthParent);
     fixedTextButton.setFixedWidth(50);
     syncButtonDisplayWidth(&fixedTextButton);
@@ -876,6 +980,10 @@ int main(int argc, char** argv) {
     popupCombo.showPopup();
     QApplication::processEvents();
     QWidget* comboPopup = popupCombo.view()->window();
+    // Exercise host-specific fixed popup/view constraints even when native Qt
+    // chooses a wider popup through the shared font-metrics hook.
+    comboPopup->setFixedWidth(95);
+    popupCombo.view()->setFixedWidth(95);
     syncComboPopupWidth(comboPopup);
     QApplication::processEvents();
     const int originalPopupMinimum = g_comboPopupWidths.value(comboPopup).originalMinimum;
@@ -891,15 +999,22 @@ int main(int argc, char** argv) {
           popupCombo.itemText(0) == QStringLiteral("hiero/shot") &&
           popupCombo.itemData(0).toInt() == 42,
           "combo popup fits translated item without changing source or data");
+    const int translatedPopupMinimum = comboPopup->minimumWidth();
     popupCombo.setItemText(0, QStringLiteral("A"));
     syncComboPopupWidth(comboPopup);
-    check(comboPopup->minimumWidth() == originalPopupMinimum &&
-          g_comboPopupWidths.value(comboPopup).appliedMinimum == originalPopupMinimum &&
-          popupCombo.view()->minimumWidth() == originalPopupViewMinimum,
-          "combo popup releases stale Chinese width after its item becomes short");
+    // Even a one-letter item may have a native delegate minimum (120 px on
+    // Fusion). The fallback must shrink to that native requirement, not to a
+    // host clamp that is too narrow for the delegate itself.
+    const int shortPopupMinimum = qMax(qMax(originalPopupMinimum, popupCombo.width()),
+        popupCombo.view()->sizeHintForColumn(0) +
+            g_comboPopupWidths.value(comboPopup).originalOuterOverhead);
+    check(comboPopup->minimumWidth() == shortPopupMinimum &&
+          comboPopup->minimumWidth() < translatedPopupMinimum &&
+          popupCombo.view()->minimumWidth() >= popupCombo.view()->sizeHintForColumn(0),
+          "combo popup drops stale Chinese space while retaining native delegate width");
     syncComboPopupWidth(comboPopup);
-    check(comboPopup->minimumWidth() == originalPopupMinimum &&
-          g_comboPopupWidths.value(comboPopup).appliedMinimum == originalPopupMinimum,
+    check(comboPopup->minimumWidth() == shortPopupMinimum &&
+          g_comboPopupWidths.value(comboPopup).appliedMinimum == shortPopupMinimum,
           "short combo item does not repeatedly reapply stale popup width");
     popupCombo.setItemText(0, QStringLiteral("hiero/shot"));
     syncComboPopupWidth(comboPopup);
@@ -907,6 +1022,7 @@ int main(int argc, char** argv) {
           g_comboPopupWidths.value(comboPopup).appliedMinimum > originalPopupMinimum,
           "combo popup reserves width again after its item grows");
     popupCombo.hidePopup();
+    toggleTranslation();
     QMenuBar measuredMenu(&widthParent);
     QAction* fileAction = measuredMenu.addAction(QStringLiteral("File"));
     QMenu* cacheMenu = measuredMenu.addMenu(QStringLiteral("Cache"));
@@ -919,7 +1035,7 @@ int main(int argc, char** argv) {
     QStyle* originalMenuStyle = measuredMenu.style();
     const int nativeWide = measuredMenu.actionGeometry(wideAction).width();
     const int nativeShort = measuredMenu.actionGeometry(shortAction).width();
-    syncMenuDisplayWidths(&measuredMenu);
+    toggleTranslation();
     auto findHostMenu = [&measuredMenu](const QString& source) -> QMenu* {
         for (QAction* action : measuredMenu.actions())
             if (action->text() == source) return action->menu();
@@ -929,6 +1045,7 @@ int main(int argc, char** argv) {
           findHostMenu(QStringLiteral("Cache")) == cacheMenu &&
           wideAction->text() == QStringLiteral("WidthMenuSource") &&
           measuredMenu.font() == originalMenuFont &&
+          measuredMenu.style() == originalMenuStyle &&
           measuredMenu.actionGeometry(wideAction).width() > nativeWide &&
           measuredMenu.actionGeometry(shortAction).width() < nativeShort &&
           measuredMenu.actionAt(measuredMenu.actionGeometry(wideAction).center()) ==
@@ -941,33 +1058,24 @@ int main(int argc, char** argv) {
     styledMenu.setStyleSheet(QStringLiteral("QMenuBar { background: #303030; }"));
     const bool styledMenuOwnStyle = styledMenu.testAttribute(Qt::WA_SetStyle);
     QAction* styledAction = styledMenu.addAction(QStringLiteral("WidthMenuSource"));
-    syncMenuDisplayWidths(&styledMenu);
-    DisplayWidthStyle* styledMenuProxy = g_menuBarWidths.value(&styledMenu).applied;
-    for (int i = 0; i < 8; ++i) syncMenuDisplayWidths(&styledMenu);
-    check(styledMenuProxy &&
-          g_menuBarWidths.value(&styledMenu).applied == styledMenuProxy &&
+    QStyle* styledMenuStyle = styledMenu.style();
+    check(styledMenu.actionGeometry(styledAction).width() >=
+              styledMenu.fontMetrics().horizontalAdvance(
+                  QStringLiteral("这是用于自动扩展顶部菜单宽度的中文测试项")),
+          "native stylesheet menu measurement fits Chinese text");
+    styledMenu.setStyleSheet(QStringLiteral("QMenuBar { background: #404040; }"));
+    check(styledMenu.style() == styledMenuStyle &&
           styledMenu.actionGeometry(styledAction).width() >=
               styledMenu.fontMetrics().horizontalAdvance(
                   QStringLiteral("这是用于自动扩展顶部菜单宽度的中文测试项")),
-          "stylesheet menu width hook stays single and fits Chinese text");
-    styledMenu.setStyleSheet(QStringLiteral("QMenuBar { background: #404040; }"));
-    syncMenuDisplayWidths(&styledMenu);
-    styledMenuProxy = g_menuBarWidths.value(&styledMenu).applied;
-    for (int i = 0; i < 8; ++i) syncMenuDisplayWidths(&styledMenu);
-    check(styledMenuProxy &&
-          g_menuBarWidths.value(&styledMenu).applied == styledMenuProxy,
-          "stylesheet refresh does not stack menu width proxies");
+          "stylesheet refresh preserves menu style and Chinese width");
     styledMenu.setStyleSheet(QStringLiteral("QMenuBar::item { padding: 4px; }"));
-    syncMenuDisplayWidths(&styledMenu);
-    styledMenuProxy = g_menuBarWidths.value(&styledMenu).applied;
     for (int i = 0; i < 4; ++i) {
         styledMenu.setStyleSheet(QStringLiteral("QMenuBar::item { padding: %1px; }")
             .arg(4 + i));
-        syncMenuDisplayWidths(&styledMenu);
     }
-    check(styledMenuProxy &&
-          g_menuBarWidths.value(&styledMenu).applied == styledMenuProxy,
-          "item stylesheet updates do not stack menu width proxies");
+    check(styledMenu.style() == styledMenuStyle,
+          "item stylesheet updates preserve native menu style identity");
     check(styledMenu.actionGeometry(styledAction).width() >=
               styledMenu.fontMetrics().horizontalAdvance(
                   QStringLiteral("这是用于自动扩展顶部菜单宽度的中文测试项")),
@@ -986,10 +1094,10 @@ int main(int argc, char** argv) {
     g_translations["PopupWidthSource"] =
         QStringLiteral("Hiero 镜头（hiero/camera）").toUtf8().toStdString();
     syncMenuDisplayWidths(&measuredPopup);
-    check(measuredPopup.minimumWidth() >=
-              measuredPopup.fontMetrics().horizontalAdvance(
-                  QStringLiteral("Hiero 镜头（hiero/camera）")) &&
-          measuredPopup.maximumWidth() >= measuredPopup.minimumWidth() &&
+    check(measuredPopup.minimumWidth() == 120 &&
+          measuredPopup.maximumWidth() >= measuredPopup.sizeHint().width() &&
+          measuredPopup.maximumWidth() >= measuredPopup.fontMetrics().horizontalAdvance(
+              QStringLiteral("Hiero 镜头（hiero/camera）")) &&
           popupAction->data().toInt() == 31 &&
           popupAction->text() == QStringLiteral("PopupWidthSource"),
           "popup menu fits translated item without changing action text or data");
@@ -1047,6 +1155,10 @@ int main(int argc, char** argv) {
         observedCombo.showPopup();
         QApplication::processEvents();
         QWidget* observedPopup = observedCombo.view()->window();
+        observedPopup->setFixedWidth(95);
+        observedCombo.view()->setFixedWidth(95);
+        refreshComboPopupWidthNow(observedPopup);
+        QApplication::processEvents();
         const int observedNativeMinimum =
             g_comboPopupWidths.value(observedPopup).originalMinimum;
         const int observedTranslatedMinimum = observedPopup->minimumWidth();
@@ -1062,8 +1174,10 @@ int main(int argc, char** argv) {
         const auto shrunkPopupState = g_comboPopupWidths.value(observedPopup);
         const int nativePopupCapacity = qBound(shrunkPopupState.originalMinimum,
             shrunkPopupState.originalWidth, shrunkPopupState.originalMaximum);
-        const int expectedShortMinimum = observedCombo.width() > nativePopupCapacity ?
+        const int nativeShortMinimum = observedCombo.width() > nativePopupCapacity ?
             observedCombo.width() : shrunkPopupState.originalMinimum;
+        const int expectedShortMinimum = qMax(nativeShortMinimum,
+            observedCombo.view()->sizeHintForColumn(0) + shrunkPopupState.originalOuterOverhead);
         check(observedPopup->minimumWidth() == expectedShortMinimum &&
               observedPopup->minimumWidth() < observedTranslatedMinimum,
               "combo popup releases translated width after model data shrinks");
@@ -1157,9 +1271,6 @@ int main(int argc, char** argv) {
           "numeric statistics template preserves all five measurements");
     check(g_templates.translate(QStringLiteral("Memory: file GB (4.4%) CPU: 121.7% Disk: 0.2 MB/s Network: 0.0 MB/s")).isEmpty(),
           "statistics template excludes filenames and arbitrary text");
-    installDrawTextHooks();
-    check(g_drawPoint && g_drawPointF && g_drawRect && g_drawRectFOption &&
-          g_drawRectFAlign && g_drawXY && g_drawXYWH && g_drawPointF2, "8 draw exports");
     {
         alignas(IMAGE_NT_HEADERS) std::array<unsigned char, 1024> image{};
         auto* dos = reinterpret_cast<IMAGE_DOS_HEADER*>(image.data());
@@ -1183,10 +1294,6 @@ int main(int argc, char** argv) {
         check(true, "import scanner rejects truncated headers and out-of-image RVAs");
     }
     const QString en = QStringLiteral("Node Graph"), zh = QStringLiteral("节点图");
-    QFontMetrics fm(app.font());
-    check(fm.elidedText(en, Qt::ElideRight, 300) == en &&
-          fm.size(0, en) != fm.size(0, zh),
-          "general font metrics retain host source text and measurements");
     auto draw = [&](const QString& text) {
         QImage image(260, 60, QImage::Format_ARGB32_Premultiplied);
         image.fill(Qt::white);
@@ -1257,13 +1364,15 @@ int main(int argc, char** argv) {
         check(visible.changes == initialVisible && hidden.changes == initialHidden &&
               !visible.property("_nuke_font_refresh_pending").isValid() &&
               !hidden.property("_nuke_font_refresh_pending").isValid(),
-              "language toggle does not send synthetic font changes or write host properties");
+              "language toggle leaves ordinary host panels and their font properties alone");
         app.removeEventFilter(&filter);
     }
     check(drawUi(mixedMessage) == drawUi(QStringLiteral("无法保存文件 测试合成.nk。")),
           "mixed filename widget paint pixels match reviewed translation");
-    check(fm.elidedText(mixedMessage, Qt::ElideRight, 1000) == mixedMessage,
-          "mixed filename general font measurements retain source");
+    check(QFontMetrics(app.font()).elidedText(mixedMessage, Qt::ElideRight, 1000) ==
+              QStringLiteral("无法保存文件 测试合成.nk。") &&
+          mixedMessage == QStringLiteral("The file 测试合成.nk could not be saved."),
+          "mixed filename display elision preserves the filename and caller text");
     {
         QMenu menu;
         for (int i = 0; i < 50; ++i) menu.addAction(QStringLiteral("Test %1").arg(i));
@@ -1327,34 +1436,34 @@ int main(int argc, char** argv) {
     installProxyStyle();
     check(app.style() == hostStyle && !hostStyleDestroyed && !g_proxyStyleInstalled,
           "custom factory-named host style identity and lifetime preserved");
-    if (!g_enabled) toggleTranslation();
+    if (g_enabled) toggleTranslation();
     QMenuBar hostMenu;
     hostMenu.resize(800, 34);
     QAction* hostMenuAction = hostMenu.addAction(QStringLiteral("WidthMenuSource"));
     const int hostNativeWidth = hostMenu.actionGeometry(hostMenuAction).width();
-    syncMenuDisplayWidths(&hostMenu);
+    toggleTranslation();
     const QRect hostChineseRect = hostMenu.actionGeometry(hostMenuAction);
     check(app.style() == hostStyle && !hostStyleDestroyed &&
-          hostMenu.style() != hostStyle &&
+          hostMenu.style() == hostStyle &&
           hostChineseRect.width() > hostNativeWidth &&
           hostMenu.actionAt(hostChineseRect.center()) == hostMenuAction &&
           hostMenuAction->text() == QStringLiteral("WidthMenuSource"),
-          "host style survives per-action Chinese menu geometry and hit testing");
+          "host style supplies Chinese menu geometry and hit testing");
     hostMenu.show();
     QImage hostMenuImage(hostMenu.size(), QImage::Format_ARGB32_Premultiplied);
     hostMenuImage.fill(Qt::transparent);
     hostStyle->textPasses = 0;
     hostMenu.render(&hostMenuImage);
-    check(hostStyle->textPasses > 0, "local menu width style delegates host text painting");
+    check(hostStyle->textPasses > 0, "native menu retains host text painting");
     toggleTranslation();
     check(hostMenu.style() == hostStyle &&
           hostMenu.actionGeometry(hostMenuAction).width() == hostNativeWidth &&
           hostMenuAction->text() == QStringLiteral("WidthMenuSource"),
           "English toggle restores exact host menu style and action width");
     toggleTranslation();
-    check(hostMenu.style() != hostStyle &&
+    check(hostMenu.style() == hostStyle &&
           hostMenu.actionGeometry(hostMenuAction).width() > hostNativeWidth,
-          "Chinese toggle reapplies per-action host menu sizing");
+          "Chinese toggle reapplies native host menu sizing");
     hostMenu.hide();
     for (int i = 0; i < 20; ++i) {
         toggleTranslation();
@@ -1875,6 +1984,7 @@ int main(int argc, char** argv) {
     patchLoadedModuleImports(true);
     check(g_moduleImportScanCount > initialModuleScans,
           "forced module recheck rescans imports for same-base reload safety");
+    runFontMetricsIatChecks(app, check);
     g_guiThreadId.store(0);
     return failures ? 1 : 0;
 }
