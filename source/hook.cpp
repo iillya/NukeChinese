@@ -95,6 +95,7 @@
 #include <QtGui/QOpenGLContext>
 #include <QtGui/QColor>
 #include <QtGui/QFontMetrics>
+#include "viewer_warning_layout.h"
 #include <QtGui/QTextDocument>
 #include <QtGui/QTextOption>
 #include <QtGui/QKeyEvent>
@@ -2487,15 +2488,17 @@ static bool isDisplayPainter(const QPainter* painter, const QString& source) {
     return isUiPainter(painter) || isViewerWarningPainter(painter, source);
 }
 
-// Furnace renders Viewer warnings into a temporary QImage using a Latin UI
-// font. Its fallback CJK glyphs are hard to read at this small pixel size.
-// Change the painter only for the reviewed, visible Viewer warning draw call;
-// save/restore keeps the host's subsequent painting and image data untouched.
+// Furnace Viewer warnings can be painted either into a temporary QImage or
+// directly onto a visible UI paint device. Both paths need a CJK-capable font:
+// the host's Latin UI font falls back to a tiny bitmap face with missing-looking
+// strokes. translatePaint has already checked the display boundary before this
+// helper sees a nonempty translation; avoid repeating the context-sensitive
+// check here. Save/restore leaves subsequent drawing and data untouched.
 class ViewerWarningFont final {
 public:
     ViewerWarningFont(QPainter* painter, const QString& source, const QString& translation)
         : painter_(painter && !translation.isEmpty() &&
-                   isViewerWarningPainter(painter, source) ? painter : nullptr) {
+                   g_viewerOverlaySources.contains(source) ? painter : nullptr) {
         if (!painter_) return;
         painter_->save();
         QFont font = painter_->font();
@@ -2506,6 +2509,12 @@ public:
         painter_->setRenderHint(QPainter::TextAntialiasing, true);
     }
     ~ViewerWarningFont() { if (painter_) painter_->restore(); }
+
+    QPoint fitPoint(QPoint anchor, const QString& text) const {
+        if (!painter_) return anchor;
+        const auto* image = dynamic_cast<const QImage*>(painter_->device());
+        return image ? NukeViewerWarningLayout::fit(*painter_, *image, anchor, text) : anchor;
+    }
 
 private:
     QPainter* painter_;
@@ -2916,8 +2925,9 @@ static void hookedDrawXY(QPainter* p, int x, int y, const QString& t) {
     PluginLabelPen color(p, t);
     QString tr = translatePaint(p, t, "drawXY");
     ViewerWarningFont warningFont(p, t, tr);
+    const QPoint position = warningFont.fitPoint(QPoint(x, y), tr);
     if (isDisplayPainter(p, t)) recordPaintAudit(t, tr);
-    if (g_drawXY) g_drawXY(p, x, y, tr.isEmpty() ? t : tr);
+    if (g_drawXY) g_drawXY(p, position.x(), position.y(), tr.isEmpty() ? t : tr);
 }
 static void hookedDrawXYWH(QPainter* p, int x, int y, int w, int h, int f, const QString& t, QRect* br) {
     PluginLabelPen color(p, t);

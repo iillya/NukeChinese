@@ -55,6 +55,24 @@ protected:
     }
 };
 
+class ViewerWarningPaintWidget final : public QWidget {
+public:
+    QString duringFont;
+    QString restoredFont;
+protected:
+    void paintEvent(QPaintEvent*) override {
+        QPainter painter(this);
+        painter.setFont(QFont(QStringLiteral("Verdana"), 11));
+        {
+            ViewerWarningFont warning(&painter,
+                QStringLiteral("The source clip is a static frame, no useful analysis will be possible."),
+                QStringLiteral("源片段为静止帧，无法进行有效分析。"));
+            duringFont = painter.font().family();
+        }
+        restoredFont = painter.font().family();
+    }
+};
+
 class CompactTextButton final : public QPushButton {
 public:
     using QPushButton::QPushButton;
@@ -1306,6 +1324,49 @@ int main(int argc, char** argv) {
     check(draw(en) != draw(zh) &&
           draw(QStringLiteral("obj/scn")) != draw(QStringLiteral("对象/场景")),
           "offscreen image pixels retain their source text");
+    {
+        const QString source = QStringLiteral(
+            "The source clip is a static frame, no useful analysis will be possible.");
+        const bool previous = g_viewerOverlaySources.contains(source);
+        g_viewerOverlaySources.insert(source);
+        ViewerWarningPaintWidget widget;
+        widget.resize(320, 36);
+        QImage pixels(widget.size(), QImage::Format_ARGB32_Premultiplied);
+        widget.render(&pixels);
+        check(widget.duringFont == QStringLiteral("Microsoft YaHei UI") &&
+              widget.restoredFont == QStringLiteral("Verdana"),
+              "reviewed Viewer warning on QWidget uses CJK font and restores host font");
+        if (!previous) g_viewerOverlaySources.remove(source);
+    }
+    {
+        QImage image(220, 16, QImage::Format_ARGB32_Premultiplied);
+        image.fill(Qt::transparent);
+        QPainter painter(&image);
+        painter.setPen(Qt::white);
+        painter.setFont(QFont(QStringLiteral("Microsoft YaHei UI"), 11));
+        painter.setClipRect(QRect(0, 0, image.width(), 5));
+        const QRectF originalClip = painter.clipBoundingRect();
+        painter.save();
+        const QString warning = QStringLiteral("源片段为静止帧，无法进行有效分析。");
+        const QPoint at = NukeViewerWarningLayout::fit(
+            painter, image, QPoint(0, 1), warning);
+        const QRectF ink = QFontMetricsF(painter.font(), &image)
+            .tightBoundingRect(warning).translated(at);
+        painter.drawText(at, warning);
+        painter.restore();
+        int top = image.height(), bottom = -1;
+        for (int y = 0; y < image.height(); ++y)
+            for (int x = 0; x < image.width(); ++x)
+                if (qAlpha(image.pixel(x, y)) != 0) {
+                    top = qMin(top, y);
+                    bottom = qMax(bottom, y);
+                }
+        check(ink.left() >= 0 && ink.right() < image.width() &&
+              ink.top() >= 0 && ink.bottom() < image.height() &&
+              top > 0 && bottom < image.height() - 1 &&
+              painter.clipBoundingRect() == originalClip,
+              "Viewer warning fits CJK ink inside image and restores host clip");
+    }
     auto drawUi = [](const QString& text) {
         QLabel label(text);
         label.setTextFormat(Qt::PlainText);

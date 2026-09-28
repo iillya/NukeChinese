@@ -307,10 +307,14 @@ Nuke 与 Studio 使用官方示例的独立副本，经接口完成中文→英�
 
 安装后的正式 Studio 再次完成三轮接口验收，确认实际加载 ChineseLauncher 内的正式 DLL，IAT 测量分流符合预期。本次示例合成上下文显示 10 个顶部动作，全部点击命中正确、中文宽度保留约 8 px 的原生边距；Project／Clip／Timeline 未出现在该上下文，不计入本次验收。采集 390 个可见控件，确认的中文溢出为 0；五项 Sequence 标签的冒号和右对齐、便签双语容纳、全部参数序列化及工程哈希再次通过，三阶段均无错误或模态提示。报告：build/font_metrics_probe/production-studio/summary.json。
 
-## 2026-09-29 官方 Qt 翻译、Furnace 词条与 Viewer 提示字体
+## 2026-09-29 官方 Qt 翻译、Furnace 词条与 Viewer 提示字形
 
 安装并随中英文开关移除对应 Qt 版本的官方中文 `QTranslator`；Qt 6 使用 `qtbase_zh_CN.qm`，Qt 5 使用 `qt_zh_CN.qm`。在 Nuke 17.1v2 的一次性进程中，`QDialogButtonBox/OK` 随开关在“确定”和 `OK` 之间切换；另以仅翻译 `Nuke/Cache` 的测试 `QTranslator` 验证，`QCoreApplication.translate()` 返回“缓存”时，`nuke.menu("Nuke").menu("Cache")` 仍可查找并支持 `addAction`，没有 Python 异常。测试译器随即移除；正式载荷仅安装官方 Qt 词库。
 
-词典现有 25,325 条 Nuke UI 译文，旧版 25,191 个键值与基线逐一比较均未删除或改变。新增 Furnace 面板文字、提示及 15 条经原厂插件资源核对的 Viewer 警告；节点默认名清单有 561 个基名。只在当前可见 Viewer 的 GL 窗口绘制经审校警告文字的临时 `QImage` 时允许替换文字，一般离屏图像仍维持原文；原始节点、控件和项目数据未改。针对红色 Viewer 警告中文字发糊，绘制调用临时选用“Microsoft YaHei UI”并启用文字抗锯齿，调用结束后恢复原画笔。Nuke 17 GUI 的 API 检查确认默认 Verdana 对该提示的 17 个汉字全部缺字，而微软雅黑 UI 17 个字均有字形且精确匹配；诊断进程未稳定重现用户截图中的静止帧红条，最终视觉清晰度仍待该场景实机复核。
+词典现有 25,325 条 Nuke UI 译文，旧版 25,191 个键值与基线逐一比较均未删除或改变。新增 Furnace 面板文字、提示及 15 条经原厂插件资源核对的 Viewer 警告；节点默认名清单有 561 个基名。只在当前可见 Viewer 的 GL 窗口绘制经审校警告文字的临时 `QImage` 时允许替换文字，一般离屏图像仍维持原文；原始节点、控件和项目数据未改。用户更正红色 Viewer 警告的问题是中文字形残缺。新图中文字与 Nuke 内通过 Qt API 绘制的 16 像素宋体字形二值像素重合度为 0.948，且着色行的上下边缘未显示整行硬裁切；这支持宿主小字号字体回退是主要原因。已审校警告在可见 `QWidget` 与 Viewer 临时图像两种绘制路径上均临时选用“Microsoft YaHei UI”；临时 `QImage` 还按实际边界测量字形、调整基线和宿主英文裁剪区。绘制后恢复宿主字体与裁剪。Qt 6 SDK 与 Nuke 自带 Qt 的合成夹具确认 17 字中文像素完整落在 220×16 图像内部，原先的 5 像素宿主裁剪区恢复；新增可见控件夹具确认字体仅在该次警告绘制时切换。Nuke 17 GUI 接口确认默认 Verdana 对这 17 个字全部缺字，微软雅黑 UI 17 字均有字形。诊断进程仍未稳定重现静止帧红条，实际画面尚待同一场景复核。
 
-Qt 5.15.2 和 Qt 6.5.3 发布构建、Qt 5 烟雾测试、Qt 6 SDK 与 Nuke Qt 运行时回归、字体度量 ABI、兼容性、词典和打包测试均通过。安装包 12 项载荷与清单一致；`dist/NukeChineseInstaller.exe` 的 SHA-256 为 `665f33a85037ecb4404e2a45bed216551047fd2b021dd1f983d1d2bb0c93f9a9`。Nuke 15/16 尚未安装，不能把 SDK 测试视为对应宿主的实机验证。
+Qt 5.15.2 和 Qt 6.5.3 发布构建、Qt 5 烟雾测试、Qt 6 SDK 与 Nuke Qt 运行时回归、字体度量 ABI、兼容性、词典和打包测试均通过。安装包 12 项载荷与清单一致；`dist/NukeChineseInstaller.exe` 的 SHA-256 为 `d55acc04ce302572355769b97d7868eacc3a058b470ab7a4173ac65cce71467d`。Nuke 15/16 尚未安装，不能把 SDK 测试视为对应宿主的实机验证。
+
+该版本再次静默安装到 Nuke 17.1v2，12 项实际载荷哈希与清单全部相符。正式 NukeX 启动器运行的一次性会话确认加载安装目录中的新版 Hook；通过 Nuke API 对 `F_Align` 的静止单帧 Read 输入调用分析，没有 Python 异常。自动会话没有捕获到这句静止帧红条的实际绘制，因此这次运行只能验证启动与分析调用，不能冒充提示字形的实机视觉验收。
+
+正式安装复验：Nuke 17.1v2 的 `ChineseLauncher` 中 12 项实际文件哈希均与发布清单相符；通过正式 NukeX 中文启动器启动的进程实际加载 `ChineseLauncher/NukeChineseHook.dll`。接口检查 `QDialogButtonBox/OK` 随中文→英文→中文为“确定”→`OK`→“确定”，`Nuke/Cache` 始终返回 `Cache`，`nuke.menu("Nuke").menu("Cache")` 可用。一次性会话的 10 个节点及根节点全部 knob 序列化在切换前后逐项相同；插件探针本身创建节点使 root.modified 为 true，该值不用于证明用户工程未修改。测试会话已清理退出。
