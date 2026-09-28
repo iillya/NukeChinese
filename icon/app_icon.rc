@@ -1,0 +1,26 @@
+1 ICON "nuke.ico"
+
+#include "../source/version.h"
+1 VERSIONINFO
+ FILEVERSION NUKE_CHINESE_FILE_VERSION
+ PRODUCTVERSION NUKE_CHINESE_FILE_VERSION
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x0L
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404b0"
+  BEGIN
+   VALUE "FileDescription", "Nuke Chinese Localizer\0"
+   VALUE "FileVersion", NUKE_CHINESE_VERSION "\0"
+   VALUE "ProductName", "NukeChinese\0"
+   VALUE "ProductVersion", NUKE_CHINESE_VERSION "\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0804, 1200
+ END
+END

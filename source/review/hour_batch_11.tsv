@@ -1,0 +1,102 @@
+There is no room to set the soft trims in time	没有足够空间设置软修剪入点时间
+There is no room to set the soft trims out time	没有足够空间设置软修剪出点时间
+There were some problems during the import of this timeline	导入此时间线时出现问题
+These options mirror those found in the conforming dialog box in the UI.	这些选项与界面中套片对话框的选项对应。
+These settings specify how editing a time field affects the other time fields. For instance, if you change source in, should Hiero change the duration, trim the out, or change the speed?	这些设置指定编辑某个时间字段时如何影响其他字段。例如，更改源入点时，Hiero 应改变时长、修剪出点，还是改变速度？
+This action will open %lu control panels and may take a long time.  Do you want to continue?	此操作将打开 %lu 个控制面板，可能需要较长时间。是否继续？
+This control was added to preserve the behavior of previous versions of Nuke, where the metadata was always taken from the first input, and will be on by default when an old script is loaded.	此控件用于保留旧版 Nuke 始终从第一个输入获取元数据的行为。加载旧脚本时，默认启用此控件。
+This could be because the selected nodes may be of different type.	这可能是因为所选节点的类型不同。
+This could be resolved by adding a Reformat node before the Write node.	在写入节点之前添加格式调整节点，可能可以解决此问题。
+This curve can't be deleted.	无法删除此曲线。
+This does not affect exporting or rendering.	此设置不影响导出或渲染。
+This file no longer exists or is not a proper file.	此文件已不存在，或不是有效文件。
+This functionality has been removed, please check the documentation	此功能已移除，请查看文档
+This functionality is not available in non-commercial	非商业版不提供此功能
+This functionality is only available in NukeStudio, NukeX or NukeAssist.	此功能仅适用于 NukeStudio、NukeX 或 NukeAssist。
+This is Nuke Indie.	当前为 Nuke Indie。
+This is a non-commercial Nuke version.	当前为 Nuke 非商业版。
+This is an OFX plugin.	这是一个 OFX 插件。
+This is the track name used when bringing exported media back into a timeline.	将导出媒体重新导入时间线时使用的轨道名称。
+This is typically used only for perspective projections applied to geometry.	此设置通常仅用于几何体的透视投影。
+This node will be unlinked.	此节点将取消关联。
+This option is only enabled for timecode display and time bases that have a drop frame representation.	此选项仅适用于时间码显示，以及支持丢帧表示的时间基准。
+This option may result in a less responsive user interface during transcodes.	此选项可能使转码期间的界面响应变慢。
+This path remapping entry is configured through Python, and so is not editable.	此路径重映射项目通过 Python 配置，因此无法编辑。
+This probably means Nuke was not installed correctly.	这可能表示 Nuke 安装不正确。
+This project was created by %1. Some existing items on the timeline are locked.	此工程由 %1 创建，时间线上部分已有项目已锁定。
+This property controls the behaviour of timeline disk caching mode of this sequence when changes are made to a cached region	此属性控制更改已缓存区域时，此序列的时间线磁盘缓存模式行为
+This script will be run when the knob is created. You should return a custom python knob object.	创建控件时运行此脚本。脚本应返回自定义 Python 控件对象。
+This script will be run when the user presses the button.	用户点击按钮时运行此脚本。
+This setting affects both the timeline viewer and node graph. If a mode is invalid for the node graph, the node graph will default to wipe.	此设置同时影响时间线查看器和节点图。若所选模式不适用于节点图，节点图将默认使用划像模式。
+This setting will not affect Monitor Out devices or Monitor Out audio playback.	此设置不影响监视器输出设备或监视器输出音频播放。
+This structure defines the path into which the exported content will be written. See the tokens listed within the tooltip to build unique paths for each item exported.	此结构定义导出内容的写入路径。可使用提示文字中列出的标记，为每个导出项目构建唯一的路径。
+This system has %1GB of RAM.	此系统拥有 %1GB 内存。
+This task has been identified as a duplicate and will not run.	此任务被识别为重复任务，不会执行。
+This tells the application to use 2 threads to do transcodes and to use 25% (%1G) of RAM to cache.	此设置使应用程序使用 2 个线程转码，并使用 25%（%1G）的内存作为缓存。
+This text appears as a tooltip over the knob. Tooltips are commonly used as short help texts.	此文字作为控件的悬停提示显示，通常用于简短帮助说明。
+This track item isn't linked to anything!	此轨道项目没有关联任何内容！
+Those track items are already linked	这些轨道项目已关联
+Thumbnail thread failed.	缩略图线程失败。
+Time Display Format	时间显示格式
+Time Display:	时间显示：
+Time Edit Behaviours:	时间编辑行为：
+Time Zoom	时间缩放
+Time is out of sequence range	时间超出序列范围
+Timecode not found in AAF file	在 AAF 文件中找不到时间码
+Timecode source for RED files.	RED 文件的时间码来源。
+Timed out	已超时
+Timeline Disk Caching	时间线磁盘缓存
+Timeline Keyboard Shortcuts	时间线快捷键
+Timeline Out	时间线出点
+Timeline Paint	时间线绘制
+Timeline Shortcuts	时间线快捷键
+Timeline Tool Group	时间线工具组
+Timeline View	时间线视图
+Timeline cache database is invalid. Timeline disk caching will be disabled.	时间线缓存数据库无效，将禁用时间线磁盘缓存。
+Timeline disk cache full	时间线磁盘缓存已满
+Timeline disk cache render	时间线磁盘缓存渲染
+Timeline disk caching has been paused because there is insufficient cache space for further items	缓存空间不足以存储更多项目，时间线磁盘缓存已暂停
+Timeline duration will change according to new speed	时间线时长将根据新速度变化
+Timeline is not editable, items cannot be added.	时间线不可编辑，无法添加项目。
+Timeline only Node	仅用于时间线的节点
+To Sequence Resolution	适配序列分辨率
+To continue, follow the instructions in your web browser to authorize this device with your foundry.com account.	如需继续，请按照浏览器中的说明，使用 foundry.com 账户授权此设备。
+To disable the OCIO path for the GPU Viewer, turn off 'Enable OCIO GPU Path for GPU Viewer' checkbox, or turn off the GPU viewer under the Viewer properties.	如需禁用 GPU 查看器的 OCIO 路径，请取消勾选“为 GPU 查看器启用 OCIO GPU 路径”，或在查看器属性中关闭 GPU 查看器。
+To localize (bake) the data as keyframes use the snapshot buttons.	使用快照按钮，将数据本地化并烘焙为关键帧。
+To select all keys type Ctrl+A.	按 Ctrl+A 选择所有关键帧。
+Toggle Auto-selection	切换自动选择
+Toggle Fill Transparency	切换填充透明度
+Toggle Floating Viewers	切换浮动查看器
+Toggle Knob Visibility	切换控件可见性
+Toggle Python mode. When this is on the text is automatically wrapped up as a call to python.  Whether it is a python expression (the default) or statements is be determined by the next button	切换 Python 模式。启用后，文字会自动包装为 Python 调用。下一个按钮决定按 Python 表达式（默认）还是语句执行
+Toggle multi-line edit field. This allows newlines to be embedded within the expression text, but does not change how expressions are interpreted.	切换多行编辑字段。允许在表达式中插入换行，但不改变表达式的解释方式。
+Too many cache entries are in use to free any space.	正在使用的缓存项目过多，无法释放空间。
+Too many clips selected.	选择的片段过多。
+Tool is not an annotation tool	此工具不是批注工具
+Total Memory Usage:	总内存使用量：
+Track items cannot be tagged if they belong to a clip. (To tag a clip, drag tag into Viewer or Project bin view.)	属于片段的轨道项目无法添加标签。（如需标记片段，请将标签拖入查看器或工程素材箱视图。）
+Track locking prevented effect creation.	轨道已锁定，无法创建效果。
+Tracker linking dialog...	跟踪器关联对话框...
+Transform Order: RST	变换顺序：RST
+Transform Order: RTS	变换顺序：RTS
+Transform Order: SRT	变换顺序：SRT
+Transform Order: STR	变换顺序：STR
+Transform Order: TRS	变换顺序：TRS
+Transform Order: TSR	变换顺序：TSR
+Transform Order: Undefine	变换顺序：未定义
+Transform Order: Unknown	变换顺序：未知
+Transition Subtrack	转场子轨道
+Transition has no valid clips	转场没有有效片段
+Transition without enclosing sequence	转场没有所属序列
+Translates the texture map in the uv directions.	沿 UV 方向平移纹理贴图。
+Translation of the image used for source.	源图像的平移。
+Transparency of selected stroke.	所选笔划的透明度。
+Treat gaps in sequence numbering as separate sequences.	将序列编号中的间断视为独立序列。
+Tried to set frame range too long - limit set at 10 hours	所设帧范围过长，限制为 10 小时
+Trigger a manual file check, which checks and updates the states of localised files.	手动检查文件，并更新本地化文件的状态。
+Trim Clips	修剪片段
+Trim TrackItem	修剪轨道项目
+Trim item	修剪项目
+Trim sub track item	修剪子轨道项目
+Turn this option on to launch Nuke GUI sessions as NukeX.	启用此选项，以 NukeX 启动 Nuke 图形界面会话。
+Type of ramp across the blur area	模糊区域中的渐变类型

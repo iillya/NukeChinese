@@ -1,0 +1,102 @@
+{
+  "Edit mode": {
+    "translation": "编辑模式",
+    "origins": "plugins\\caravr\\C_GlobalWarp2_1.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "Not implemented": {
+    "translation": "未实现",
+    "origins": "plugins\\arriimagesdk_plugins\\ArriImageSdkTransformsCuda_module.9.0.1.dll | plugins\\dngReader.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "Timed Out": {
+    "translation": "已超时",
+    "origins": "plugins\\MonitorOut\\AJADevice.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "UNKNOWN ERROR": {
+    "translation": "未知错误",
+    "origins": "studio-17.1.2.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "UNKNOWN error": {
+    "translation": "未知错误",
+    "origins": "DDImage.dll | nuke-17.1.2.dll | studio-17.1.2.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "Unknown Error.": {
+    "translation": "未知错误。",
+    "origins": "plugins\\Deblur.dll | plugins\\Inference.dll | plugins\\Upscale.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "Unknown node": {
+    "translation": "未知节点",
+    "origins": "plugins\\ArriImageSdk.9.dll | plugins\\arriimagesdk_plugins\\ArriImageSdkTransformsCpuFma_module.9.0.1.dll | plugins\\arriimagesdk_plugins\\ArriImageSdkTransformsCpu_module.9.0.1.dll | plugins\\arriimagesdk_plugins\\ArriImageSdkTransformsCuda_module.9.0.1.dll | plugins\\arriimagesdk_plugins\\ArriImageSdkTransformsOpenCl_module.9.0.1.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "Unknown option": {
+    "translation": "未知选项",
+    "origins": "DDImage.dll | nuke-17.1.2.dll | studio-17.1.2.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "YCbCr matrix": {
+    "translation": "YCbCr 矩阵",
+    "origins": "plugins\\movReader.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "cannot open file": {
+    "translation": "无法打开文件",
+    "origins": "nuke-17.1.2.dll | plugins\\iffReader.dll | studio-17.1.2.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "delete selected": {
+    "translation": "删除所选项",
+    "origins": "plugins\\GeoGeneratePoints.dll | plugins\\PointCloudGenerator.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "display mode": {
+    "translation": "显示模式",
+    "origins": "plugins\\it8.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "not found": {
+    "translation": "未找到",
+    "origins": "UI.dll | plugins\\ArriImageSdk.9.dll | plugins\\BlackmagicRawAPI.dll | plugins\\SonyRawDev.dll | plugins\\UnrealReader.dll | plugins\\arriimagesdk_plugins\\ArriImageSdkTransformsCpuFma_module.9.0.1.dll | plugins\\arriimagesdk_plugins\\ArriImageSdkTransformsCpu_module.9.0.1.dll | plugins\\arriimagesdk_plugins\\ArriImageSdkTransformsCuda_module.9.0.1.dll | plugins\\arriimagesdk_plugins\\ArriImageSdkTransformsOpenCl_module.9.0.1.dll | plugins\\nkReader.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "patch size": {
+    "translation": "面片大小",
+    "origins": "plugins\\avfilter_Foundry_6_1-9.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "permission denied": {
+    "translation": "权限被拒绝",
+    "origins": "plugins\\BlackmagicRawAPI.dll | plugins\\DNxHR.dll | plugins\\DecoderCUDA.dll | plugins\\DecoderOpenCL.dll | plugins\\ProResRAW.dll | plugins\\REDCuda-x64.dll | plugins\\REDCuda-x86.dll | plugins\\REDDecoder-x64.dll | plugins\\REDDecoder-x86.dll | plugins\\REDOpenCL-x64.dll | plugins\\REDOpenCL-x86.dll | plugins\\REDR3D-x64.dll | plugins\\REDR3D-x86.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "timed out": {
+    "translation": "已超时",
+    "origins": "DDImage.dll | Nuke17.1.exe | nuke-17.1.2.dll | plugins\\BakedPointCloud.dll | plugins\\BakedPointCloudMesh.dll | plugins\\BigCat.dll | plugins\\BlackmagicRawAPI.dll | plugins\\BlinkBlur.dll | plugins\\BlinkScript.dll | plugins\\CameraTracker.dll | plugins\\ChromaKeyer.dll | plugins\\Convolve2.dll | plugins\\CopyCat.dll | plugins\\DNxHR.dll | plugins\\Deblur.dll | plugins\\DecoderCUDA.dll | plugins\\DecoderOpenCL.dll | plugins\\DepthGenerator.dll | plugins\\EdgeExtend.dll | plugins\\FnNukeCodecs.dll | plugins\\GeoBakedMesh.dll | plugins\\GeoBakedPointCloud.dll | plugins\\GeoBakedPointCloudMesh.dll | plugins\\GeoBakedPoints.dll | plugins\\GeoGeneratePoints.dll | plugins\\GridWarpTracker.dll | plugins\\Inference.dll | plugins\\Inpaint2.dll | plugins\\Kronos.dll | plugins\\LensDistortion.dll | plugins\\LensDistortion2.dll | plugins\\MatchGrade.dll | plugins\\ModelBuilder.dll | plugins\\Modeler.dll | plugins\\MotionBlur.dll | plugins\\OFlow2.dll | plugins\\PlanarTracker.dll | plugins\\PointCloudGenerator.dll | plugins\\ProResRAW.dll | plugins\\ProjectionSolver.dll | plugins\\REDCuda-x64.dll | plugins\\REDCuda-x86.dll | plugins\\REDDecoder-x64.dll | plugins\\REDDecoder-x86.dll | plugins\\REDOpenCL-x64.dll | plugins\\REDOpenCL-x86.dll | plugins\\REDR3D-x64.dll | plugins\\REDR3D-x86.dll | plugins\\SmartVector.dll | plugins\\UnrealReader.dll | plugins\\Upscale.dll | plugins\\VectorBlur2.dll | plugins\\VectorCornerPin.dll | plugins\\VectorDistort.dll | plugins\\VectorGenerator.dll | plugins\\ZDefocus2.dll | plugins\\caravr\\C_AlphaGenerator2_1.dll | plugins\\caravr\\C_Blender2_1.dll | plugins\\caravr\\C_Blur2_1.dll | plugins\\caravr\\C_CameraIngest2_1.dll | plugins\\caravr\\C_CameraSolver2_1.dll | plugins\\caravr\\C_ColourMatcher2_1.dll | plugins\\caravr\\C_DisparityGenerator2_1.dll | plugins\\caravr\\C_GlobalWarp2_1.dll | plugins\\caravr\\C_STMap2_1.dll | plugins\\caravr\\C_Stitcher2_1.dll | plugins\\caravr\\C_Tracker2_1.dll | studio-17.1.2.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "unable to open file": {
+    "translation": "无法打开文件",
+    "origins": "plugins\\movWriter.dll | plugins\\mxfWriter.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "unknown status": {
+    "translation": "未知状态",
+    "origins": "DDImage.dll | Nuke17.1.exe | nuke-17.1.2.dll | plugins\\BakedPointCloud.dll | plugins\\BakedPointCloudMesh.dll | plugins\\BigCat.dll | plugins\\BlinkBlur.dll | plugins\\BlinkScript.dll | plugins\\CameraTracker.dll | plugins\\ChromaKeyer.dll | plugins\\Convolve2.dll | plugins\\CopyCat.dll | plugins\\Deblur.dll | plugins\\DepthGenerator.dll | plugins\\EdgeExtend.dll | plugins\\FnNukeCodecs.dll | plugins\\GeoBakedMesh.dll | plugins\\GeoBakedPointCloud.dll | plugins\\GeoBakedPointCloudMesh.dll | plugins\\GeoBakedPoints.dll | plugins\\GeoGeneratePoints.dll | plugins\\GridWarpTracker.dll | plugins\\Inference.dll | plugins\\Inpaint2.dll | plugins\\Kronos.dll | plugins\\LensDistortion.dll | plugins\\LensDistortion2.dll | plugins\\MatchGrade.dll | plugins\\ModelBuilder.dll | plugins\\Modeler.dll | plugins\\MotionBlur.dll | plugins\\OFlow2.dll | plugins\\PlanarTracker.dll | plugins\\PointCloudGenerator.dll | plugins\\ProjectionSolver.dll | plugins\\SmartVector.dll | plugins\\UnrealReader.dll | plugins\\Upscale.dll | plugins\\VectorBlur2.dll | plugins\\VectorCornerPin.dll | plugins\\VectorDistort.dll | plugins\\VectorGenerator.dll | plugins\\ZDefocus2.dll | plugins\\caravr\\C_AlphaGenerator2_1.dll | plugins\\caravr\\C_Blender2_1.dll | plugins\\caravr\\C_Blur2_1.dll | plugins\\caravr\\C_CameraIngest2_1.dll | plugins\\caravr\\C_CameraSolver2_1.dll | plugins\\caravr\\C_ColourMatcher2_1.dll | plugins\\caravr\\C_DisparityGenerator2_1.dll | plugins\\caravr\\C_GlobalWarp2_1.dll | plugins\\caravr\\C_STMap2_1.dll | plugins\\caravr\\C_Stitcher2_1.dll | plugins\\caravr\\C_Tracker2_1.dll | studio-17.1.2.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "unrecognized file type": {
+    "translation": "无法识别文件类型",
+    "origins": "DDImage.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  },
+  "unsupported file format": {
+    "translation": "不支持的文件格式",
+    "origins": "nuke-17.1.2.dll | studio-17.1.2.dll",
+    "review": "exact spelling differs only by case; unambiguous dictionary equivalent"
+  }
+}

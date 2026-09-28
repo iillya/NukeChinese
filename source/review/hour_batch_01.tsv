@@ -1,0 +1,189 @@
+All Track Tags	所有轨道标签
+All Tracks	所有轨道
+Alter metadata	修改元数据
+Anchor current frame	固定当前帧
+Annotate Tool	批注工具
+Anonymous User	匿名用户
+Application will exit	应用程序即将退出
+Arrow Tool	箭头工具
+Assign View	分配视图
+Attachment maximum size	附件大小上限
+Audio Codec	音频编解码器
+Audio Crossfade	音频交叉淡化
+Audio Fade In	音频淡入
+Audio Fade Out	音频淡出
+Audio Only	仅音频
+Audio Scrubbing	音频拖动预听
+Audio Synced	音频已同步
+Audio Tracks	音频轨道
+Audio Waveforms	音频波形
+Audio and Video	音频和视频
+Audio latency adjustment:	音频延迟调整：
+Auto (Use Legacy Assignment)	自动（使用旧版分配方式）
+Available GPU Devices:	可用 GPU 设备：
+Available colorspaces:	可用色彩空间：
+Awaiting Task	等待任务
+Awaiting license...	等待许可证...
+Awaiting tasks ...	等待任务...
+Back surround left	左后环绕声
+Back surround right	右后环绕声
+Background render had errors, please view the error console.	后台渲染发生错误，请查看错误控制台。
+Basic Nuke Shot	基本 Nuke 镜头
+Basic Nuke Shot With Annotations	带批注的基本 Nuke 镜头
+Begin Group	开始分组
+Big Endian	大端字节序
+Bin must belong to a project	素材箱必须属于某个工程
+Bit Mask	位掩码
+Bitrate Tolerance	码率容差
+Bits per Channel	每通道位数
+Broadcast WAV Originator detail:	Broadcast WAV 创建者详情：
+Broadcast WAV Umid:	Broadcast WAV 统一媒体标识（UMID）：
+Brush hardness of the selected stroke.	所选笔划的笔刷硬度。
+Brush size of the selected stroke.	所选笔划的笔刷尺寸。
+Burn Tool	加深工具
+Bypass track based soft effects.	绕过轨道上的软效果。
+Byte order:	字节序：
+Cache Report	缓存报告
+Cache Selected Shot Ranges	缓存所选镜头范围
+Cache Sequence Range	缓存序列范围
+Cache Settings	缓存设置
+Camera Serial Number	相机序列号
+Cannot add channels to built-in layers.	无法向内置图层添加通道。
+Cannot add tags to items in this project.	无法为此工程中的项目添加标签。
+Cannot connect path to multi-view clip(s)	无法将路径连接到多视图片段
+Cannot create duplicate folder name.	无法创建同名文件夹。
+Cannot drop clips from a different project	无法拖入来自其他工程的片段
+Cannot execute on retimed shot	无法对已变速的镜头执行此操作
+Cannot find Profile Node or Profile Node is disabled	找不到性能分析节点，或该节点已禁用
+Cannot link those track items.	无法关联这些轨道项目。
+Cannot load legacy project.	无法加载旧版工程。
+Cannot modify locked annotation	无法修改锁定的批注
+Cannot paste a paint stroke into this node	无法将绘制笔划粘贴到此节点
+Cannot paste attributes onto a layer	无法将属性粘贴到图层
+Cannot paste points onto a layer	无法将控制点粘贴到图层
+Cannot remove active version from a BinItem	无法从素材箱项目移除当前版本
+Cannot remove all versions from a BinItem	无法移除素材箱项目的全部版本
+Cannot remove effect that does not belong to clip	无法移除不属于该片段的效果
+Cannot set drop frame for frame rate	无法为此帧率设置丢帧时间码
+Cannot set empty name.	名称不能为空。
+Cannot split mix of strokes and shapes.	无法拆分混合的笔划和形状。
+Cannot unlink this track item from linked track items.	无法取消此轨道项目与其他轨道项目的关联。
+Capture Mode:	采集模式：
+Change Annotation Time	更改批注时间
+Change Attributes	更改属性
+Change Clip Name	更改片段名称
+Change Clip Range	更改片段范围
+Change Clip Version	更改片段版本
+Change Curve Attributes	更改曲线属性
+Change Curve Flags	更改曲线标志
+Change Framerate	更改帧率
+Change Knob	更改控件
+Change Knob Properties	更改控件属性
+Change Shot Speed	更改镜头速度
+Change Spline Keys	更改样条关键帧
+Change Tag	更改标签
+Change Tag Time	更改标签时间
+Change Tool	更改工具
+Change input	更改输入
+Change shortcut key:	更改快捷键：
+Change workspace name:	更改工作区名称：
+Channel Format	通道格式
+Click to change the data type of this variable	点击更改此变量的数据类型
+Click to delete the group and its contents	点击删除分组及其内容
+Click to delete the knob	点击删除控件
+Click to delete the tab and its contents	点击删除标签页及其内容
+Click to toggle mute.	点击切换静音状态。
+Clip Media	片段媒体
+Clip Reformat:	片段格式调整：
+Clip has no Read node.	片段没有读取节点。
+Clip has no media source	片段没有媒体源
+Clip has no video tracks	片段没有视频轨道
+Clone using expression	使用表达式克隆
+Cloning BlinkScript effects is not currently supported.	目前不支持克隆 BlinkScript 效果。
+Color Sampler	颜色采样器
+Convergence offset	会聚偏移
+Conversion of legacy project failed.	旧版工程转换失败。
+Convert Curve	转换曲线
+Convert Project	转换工程
+Converting Project	正在转换工程
+Converting legacy project cancelled	旧版工程转换已取消
+Correlate Curves	关联曲线
+Correlate left from right using disparity	使用视差从右眼关联左眼
+Correlate left from right with Ocula	使用 Ocula 从右眼关联左眼
+Correlate right from left using disparity	使用视差从左眼关联右眼
+Correlate right from left with Ocula	使用 Ocula 从左眼关联右眼
+Corrupt correspondence-point data	对应点数据损坏
+Could not add clip	无法添加片段
+Could not create sequence	无法创建序列
+Could not create the tag	无法创建标签
+Could not find image for source layer:	找不到源图层的图像：
+Could not get colour transform.	无法获取颜色变换。
+Could not identify a suitable sequence importer for file:	找不到适用于此文件的序列导入器：
+Could not launch the background render.	无法启动后台渲染。
+Could not load OpenColorIO config file, using previous config.	无法加载 OpenColorIO 配置文件，将使用先前的配置。
+Could not open contact sheet	无法打开联系表
+Could not open file	无法打开文件
+Could not open legacy project.	无法打开旧版工程。
+Could not open project.	无法打开工程。
+Could not read from the background renderer.	无法读取后台渲染器的数据。
+Could not write to file:	无法写入文件：
+Could not write to the background renderer.	无法向后台渲染器写入数据。
+Current Shot Range	当前镜头范围
+Current Size:	当前大小：
+Currently direct export only supports sequence!	目前直接导出仅支持序列！
+Cursor Tool	光标工具
+Curve Editor Dope Sheet	曲线编辑器摄影表
+Curve cannot be pasted here	无法在此粘贴曲线
+Cusp Points	尖角点
+Cusped Bezier	尖角贝塞尔曲线
+Cusped Rectangle	尖角矩形
+Custom Format	自定义格式
+Custom plugins are not supported in non-commercial	非商业版不支持自定义插件
+Cut Curve Animation	剪切曲线动画
+Cut Curve Value	剪切曲线值
+Cut Items	剪切项目
+Cut Point Animation	剪切控制点动画
+Cut Point Values	剪切控制点值
+Data Range	数据范围
+Default Appearance	默认外观
+Default Behaviour	默认行为
+Default From File	使用文件默认值
+Default blink device	默认 Blink 设备
+Defines the output resolution of the Contact Sheet.	定义联系表的输出分辨率。
+Delete User Knob(s)	删除用户控件
+Deletes the selected file entry from the export structure	从导出结构删除所选文件项目
+Desktop Microphone	桌面麦克风
+Desktop Speaker	桌面扬声器
+Destination Duration	目标时长
+Destination Out	目标出点
+Device Name	设备名称
+Device unavailable	设备不可用
+Disk Cache path is not readable or writable.	磁盘缓存路径无法读取或写入。
+Disk Caching Mode:	磁盘缓存模式：
+Display Purposes	显示用途
+Display Set:	显示集合：
+Display Speed As:	速度显示方式：
+Dissolve item	溶解转场项目
+Do not warn again in this session	本次会话不再警告
+Do you really want to quit?	确定退出？
+Do you really want to stop this job?	确定停止此任务？
+Dock Layout	停靠布局
+Dodge Tool	减淡工具
+Downsize Filtering	缩小滤波
+Drag Point	拖动控制点
+Drag Tool	拖动工具
+Dragging tags	正在拖动标签
+Drop Clips	拖入片段
+Drop Frame	丢帧时间码
+Drop Items	拖入项目
+Drop items	拖入项目
+Dst Atop	目标置顶
+Dst Duration	目标时长
+Dst Out	目标出点
+Dual Link	双链路
+Dual Link - TSI	双链路 - TSI
+Dual Stereo	双路立体声
+Duplicate Curves	复制曲线
+Duplicate Tracks	复制轨道
+Duplicate attachment	重复附件
+Duplicate selected preset	复制所选预设

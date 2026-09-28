@@ -1,0 +1,79 @@
+Re-arrange User Knob(s)	重新排列用户控件
+Re-read the geometry from disk	从磁盘重新读取几何体
+Re-used media	重复使用的媒体
+Read Parameters	读取参数
+Read Settings	读取设置
+Read back from the written file to provide output from this node instead of rendering the input.	从已写入的文件回读此节点的输出，而不渲染输入。
+Read the Documentation	阅读文档
+Read-only presets can be applied to a node, but can't be overwritten or deleted.	只读预设可以应用到节点，但无法覆盖或删除。
+Reconnect Media	重新连接媒体
+Reconnect Media...	重新连接媒体...
+Reconnect Options	重新连接选项
+Reconnect media	重新连接媒体
+Rectangle Tool	矩形工具
+Redo the most recently undone operation.	重做最近撤销的操作。
+Reel Name	卷号名称
+Reference Media	参考媒体
+Reformat type:	格式调整类型：
+Region of Interest Tool	关注区域工具
+Relink AAF failed	AAF 重新链接失败
+Reloads the livegroup from the livegroups source file.	从 LiveGroup 源文件重新加载实时分组。
+Reorder Tracks	重新排列轨道
+Report cannot be uploaded by user request as it has already been uploaded	报告已上传，无法再次按用户请求上传
+Requested move is rejected. Overlapping track items and negative times are forbidden	移动请求被拒绝。不允许轨道项目重叠或使用负时间。
+Requested trim is rejected. Overlapping track items and negative times are forbidden	修剪请求被拒绝。不允许轨道项目重叠或使用负时间。
+Requesting licence...	正在请求许可证...
+Requestor Name:	申请者名称：
+Requires a restart to take effect.	需要重新启动才能生效。
+Rescan Clip Range	重新扫描片段范围
+Rescan clips	重新扫描片段
+Resize Object	调整对象大小
+Resize Transition	调整转场长度
+Restores the default presets which ship with the application.	恢复应用程序附带的默认预设。
+Restoring Audio Tracks...	正在恢复音频轨道...
+Restoring Metadata...	正在恢复元数据...
+Restoring Video Tracks...	正在恢复视频轨道...
+Restoring a snapshot will overwrite any subsequent changes that were made to the sequence.	恢复快照将覆盖此后对序列所做的所有更改。
+Restoring media...	正在恢复媒体...
+Restoring project presets...	正在恢复工程预设...
+Restoring project structure...	正在恢复工程结构...
+Restructure Shot Template	重新组织镜头模板
+Retain Shared	保留共享项
+Retime Clip	片段变速
+Return Licenses	归还许可证
+Return Login Licenses	归还登录许可证
+Return Roamed Licenses	归还漫游许可证
+Returning licenses...	正在归还许可证...
+Reverse Alpha	反转 Alpha
+Reverse Tool	反向工具
+Reversed clips can be made by applying a negative retime rate, e.g. -100%	使用负变速比例可创建倒放片段，例如 -100%
+Revert all knobs	还原所有控件
+Revert knobs	还原控件
+Revert override to LiveGroup value	将覆盖值还原为 LiveGroup 值
+Revert overrides to LiveGroup values	将覆盖值还原为 LiveGroup 值
+Revert the changes made since this control panel was opened and close it.	还原此控制面板打开后所做的更改，并关闭面板。
+Right Tangent:	右切线：
+Right level on this current frame.	当前帧的右声道电平。
+Right surround	右环绕声
+Right-click on an item to remove it from the pick list.	右键点击项目，将其从选择列表移除。
+Ripple Clear Range	波纹清除范围
+Ripple Delete	波纹删除
+Ripple Edit	波纹编辑
+Roam Licenses	漫游许可证
+Roam Login Licenses	漫游登录许可证
+Roam for	漫游期限
+Roaming enabled:	已启用漫游：
+Roll Edit	滚动编辑
+Room Speaker	房间扬声器
+Rotate Object	旋转对象
+Rotation Order: Undefine	旋转顺序：未定义
+Rotation Order: Unknown	旋转顺序：未知
+Rotation Order: XYZ	旋转顺序：XYZ
+Rotation Order: XZY	旋转顺序：XZY
+Rotation Order: YXZ	旋转顺序：YXZ
+Rotation Order: YZX	旋转顺序：YZX
+Rotation Order: ZXY	旋转顺序：ZXY
+Rotation Order: ZYX	旋转顺序：ZYX
+Run expressions on deep data.	对深度数据运行表达式。
+Run out of space in local cache:	本地缓存空间不足：
+Run out of space on disk:	磁盘空间不足：

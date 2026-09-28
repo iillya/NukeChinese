@@ -1,0 +1,240 @@
+{
+  "schema": "official-nuke-documentation-notes-zh-v1",
+  "language": "zh-CN",
+  "source_installation": "C:/Program Files/Nuke17.1v2",
+  "inventory_reference": "source/review/official_example_notes_inventory.json",
+  "scope": "Installed Documentation/**/*.nk; only StickyNote and BackdropNode label display text. Installation files are read only.",
+  "key_format": "Exact decoded display text from the Nuke label; JSON \\n represents the original line break. Candidate values preserve node/script identifiers, expression text, quoted property values, blank lines, and line-edge whitespace.",
+  "summary": {
+    "nk_files_scanned": 57,
+    "files_with_labeled_nodes": 51,
+    "target_nodes": 101,
+    "labeled_nodes": 100,
+    "unlabeled_nodes": 1,
+    "unique_source_labels": 98,
+    "translatable_unique_labels": 91,
+    "candidate_translation_labels": 90,
+    "preexisting_translation_labels": 1,
+    "covered_unique_labels": 91,
+    "translatable_coverage_percent": 100,
+    "covered_node_occurrences": 93,
+    "excluded_identifier_labels": 7,
+    "excluded_identifier_occurrences": 7,
+    "preexisting_exact_matches": 1
+  },
+  "translations": {
+    "Adjusting each particle's size over its lifetime \nusing the 'size' curve. This overrides the \nParticleEmitter's size value.": "调整每个粒子在其生命周期内的大小， \n使用的是'size'曲线。这会覆盖 \nParticleEmitter 的大小值。",
+    "Ballomatic:\nApplies a balloon-like effect to\nits src input. It requires random \naccess to its src and uses bilinear \ninterpolation.": "Ballomatic：\n对 src 输入施加类似气球的效果。\n它需要随机访问 src， \n并使用双线性 \n插值。",
+    "Basic setup\n\nemission rate - 100\nsize - 0.02\nspread - 0.05\n\nEmitting along the y axis with a slight spread applied.": "基础设置\n\nemission rate - 100\nsize - 0.02\nspread - 0.05\n\n沿 y 轴发射，并施加少量扩散。",
+    "Because 'channels' is set to 'a' on the Conditions tab, \nthis node only applies a directional force to particles in channel a.": "由于 Conditions 选项卡中的'channels'设为'a'， \n此节点只对通道 a 中的粒子施加定向力。",
+    "Because 'channels' is set to 'b' on the Conditions tab, \nthis node only applies a directional force to particles in channel b.": "由于 Conditions 选项卡中的'channels'设为'b'， \n此节点只对通道 b 中的粒子施加定向力。",
+    "Blend the foreground fragment with the\nsurface vertex color and merge onto \nthe background fragment with the specified\nblend and merge operation.": "将前景片段与\n表面顶点颜色混合，再按指定的 \n混合与合并操作，将其合并到\n背景片段上。",
+    "BoxBlur1D:\nA one-dimensional blur that\naccesses a 1D range from \nits input": "BoxBlur1D：\n一维模糊，\n在输入中访问一段 \n1D 范围。",
+    "BoxBlur2D:\nA two-dimensional blur that\naccesses a 2D range from \nits input": "BoxBlur2D：\n二维模糊，\n在输入中访问一块 \n2D 范围。",
+    "Buttons, Menus & Lists": "按钮、菜单与列表",
+    "Cards are being used as the representation for each particle.\n\nFor 3D viewing ease:\n\n- Press S over the Viewer and activate the Primitive Normals button \n in the 3D tab.\n\n- Open the Axis properties panel to view the moving axis that\n is driving the 'position' control.\n\n- Change the view to the attached Camera.\n\n- Play through to frame 40 and watch as the particles rotate\n to point towards the moving point.": "这里使用 Card 表示每个粒子。\n\n为便于在 3D 中查看：\n\n- 将鼠标移到 Viewer 上按 S，然后在 3D 选项卡中 \n 启用 Primitive Normals 按钮。\n\n- 打开 Axis 属性面板，查看正在移动的 Axis；\n 它驱动着'position'控件。\n\n- 切换到所连接的 Camera 视角。\n\n- 播放到第 40 帧，观察粒子如何旋转，\n 使其朝向移动中的点。",
+    "color = x(vel)>0?v(1, 0, 0):v(0, 0, 1)\n\nThis says:\n\nFor every particle moving along the x axis in some capacity, \nif the velocity is greater than 0 (i.e. going in the \npositive x direction), color the particle red [v(1,0,0)].\nElse, color it blue [v(0,0,1)].": "color = x(vel)>0?v(1, 0, 0):v(0, 0, 1)\n\n它的含义是：\n\n对于沿 x 轴方向运动的每个粒子， \n如果速度大于 0（也就是沿 x 轴 \n正方向运动），将粒子设为红色 [v(1,0,0)]。\n否则，将其设为蓝色 [v(0,0,1)]。",
+    "Colors a particles based on an input image": "根据输入图像为粒子着色",
+    "ConvolutionKernel:\nDoes a weighted blur on its src input,\nwith the weights taken from the\nfilter input. \n\nThis has 2D ranged access to its src input\nand random access to the filter input\n": "ConvolutionKernel：\n对 src 输入进行加权模糊，\n权重来自\nfilter 输入。 \n\n它对 src 输入进行 2D 范围访问，\n并随机访问 filter 输入\n",
+    "Creates a radial displacement of particles\nfor creating shockwave effects": "对粒子进行径向位移，\n以产生冲击波效果",
+    "CurtainKernel:\nA rippling curtain effect with \n1D ranged access": "CurtainKernel：\n带波纹的幕帘效果， \n使用 1D 范围访问",
+    "Define a Cylinder that particles will flow around": "定义一个圆柱体，使粒子绕其流动",
+    "Define a sphere that particles are attracted to and will orbit around": "定义一个球体，吸引粒子并使其绕球体旋转",
+    "Define a sphere that particles are constrained to the surface of": "定义一个球体，将粒子约束在其表面",
+    "delete \"Brush1\" and draw a new, single stroke.\nTransfrom1 will snap to it.": "删除 \"Brush1\"，绘制一条新的单笔画。\nTransfrom1 会吸附到这条笔画。",
+    "Disable Premult in when in 3D View to see\na better representation of the textures.": "在 3D View 中关闭 Premult in，\n以便更清楚地查看纹理。",
+    "Displaces a particles based on an input image": "根据输入图像对粒子进行位移",
+    "dust size, opacity, position": "灰尘的大小、不透明度和位置",
+    "Example workflow": "示例工作流程",
+    "explosion color & velocity": "爆炸的颜色与速度",
+    "For 3D viewing ease:\n\n- Hit S over the Viewer and activate the Primitive Normals button \n in the 3D tab.\n\n- Open the Axis properties panel to view the moving axis that\n is driving the 'position' control.\n\n- Change the view to the attached Camera. \n- Watch in 3D view to see the direction of each\nparticle change accordingly.": "为便于在 3D 中查看：\n\n- 将鼠标移到 Viewer 上按 S，然后在 3D 选项卡中 \n 启用 Primitive Normals 按钮。\n\n- 打开 Axis 属性面板，查看正在移动的 Axis；\n 它驱动着'position'控件。\n\n- 切换到所连接的 Camera 视角。 \n- 在 3D 视图中观察每个\n粒子的朝向如何随之变化。",
+    "Fuses particles together as they collide": "让相互碰撞的粒子融合在一起",
+    "Generates a grid of particles based on a defined cube": "根据定义好的立方体生成粒子网格",
+    "Here, 'color from texture' is enabled in\nthe ParticleEmitter node.": "这里在 ParticleEmitter 节点中启用了\n'color from texture'。",
+    "Here, 'colour from texture' is enabled\nin the ParticleEmitter node.": "这里在 ParticleEmitter 节点中启用了\n'colour from texture'。",
+    "Here, the 'to' value in the ParticleVortex properties\nis expression-linked to the 'translate' value in the\nAxis properties. This means the Axis node controls\nthe ending point of the ParticleVortex arrow.": "这里，ParticleVortex 属性中的'to'值\n通过表达式链接到 Axis 属性中的\n'translate'值。这意味着 Axis 节点控制\nParticleVortex 箭头的终点。",
+    "Here, the 'to' value in the ParticleWind properties\nis expression-linked to the 'translate' value in the\nAxis properties. This means the Axis node controls\nthe ending point of the ParticleWind arrow.": "这里，ParticleWind 属性中的'to'值\n通过表达式链接到 Axis 属性中的\n'translate'值。这意味着 Axis 节点控制\nParticleWind 箭头的终点。",
+    "Here, the position of the point from which \nparticles are repelled is determined by \nthe Axis node, which is expression-linked \nto the 'position' value in the ParticlePointForce \nproperties.": "这里，粒子排斥点的位置 \n由 Axis 节点决定； \n该节点通过表达式链接到 \nParticlePointForce \n属性中的'position'值。",
+    "Here, VectorBlur generates motion blur based on the motion \nvector channels created by ScanlineRender.\n\n'Motion vector channels' in the ScanlineRender properties\nand 'uv channels' in the VectorBlur properties have both\nbeen set to 'forward'.\n\nYou can use 'multiply' in the VectorBlur properties to adjust \nthe amount of blur.": "这里，VectorBlur 根据 ScanlineRender 创建的 \n运动矢量通道生成运动模糊。\n\nScanlineRender 属性中的'Motion vector channels'\n和 VectorBlur 属性中的'uv channels'都\n设为'forward'。\n\n可以使用 VectorBlur 属性中的'multiply' \n调整模糊量。",
+    "Here, VectorBlur generates motion blur based on the motion \nvector channels created by ScanlineRender.\n\n'Motion vector channels' in the ScanlineRender properties\nand 'uv channels' in the VectorBlur properties have both\nbeen set to 'forward'.\n\nYou can use motion blur controls in the VectorBlur properties to adjust \nthe amount of blur.": "这里，VectorBlur 根据 ScanlineRender 创建的 \n运动矢量通道生成运动模糊。\n\nScanlineRender 属性中的'Motion vector channels'\n和 VectorBlur 属性中的'uv channels'都\n设为'forward'。\n\n可以使用 VectorBlur 属性中的运动模糊控件 \n调整模糊量。",
+    "In the ParticleBounce properties, \n'object' is set to 'sphere'.": "在 ParticleBounce 属性中， \n'object'设为'sphere'。",
+    "In this example, the particles are:\n- red or blue based on the direction they are travelling in\n- fading to nothing the over their lifetime\n- increasing in size over their lifetime\n- starting from a random x, y, z position within a 1x1x1 cube\n  area on the grid.": "在此示例中，粒子：\n- 根据运动方向显示为红色或蓝色\n- 在生命周期内逐渐淡出，直至不可见\n- 在生命周期内逐渐变大\n- 从 1x1x1 立方体范围内随机的 x、y、z 位置开始\n  该区域位于网格上。",
+    "Layout, Channels & Views": "布局、通道与视图",
+    "LensFlareKernel:\nThis generates a simple lens flare.\nIt requires no inputs.": "LensFlareKernel：\n生成简单的镜头光晕。\n它不需要输入。",
+    "Main rocket emission\n- Particles are emitted randomly from points on the Card.\n- They are placed in the default channel (a).": "主火箭发射\n- 粒子从 Card 上的随机位置发射。\n- 粒子进入默认通道 (a)。",
+    "Makes particles spiral in a helix formation\nFor creating tornados": "使粒子形成螺旋排列\n可用于制作龙卷风",
+    "Median5x5Kernel:\nA median filter that makes use of \nBlink's median function": "Median5x5Kernel：\n使用 Blink 中值函数的 \n中值滤镜",
+    "Open Channels/Views": "打开通道/视图",
+    "Open Menus": "打开菜单",
+    "ParticleGravity makes the particles \nfall down onto the bounce object.": "ParticleGravity 使粒子 \n下落到碰撞对象上。",
+    "pos = new?randomv:pos\ncould also be written: \nnew?v(random,random,random):pos\n\nIf the particle is new, give it a random position and direction.\nElse, give it the position it had.\n\nBasically, this is bypassing using the Sphere as the emitter.": "pos = new?randomv:pos\n也可以写成： \nnew?v(random,random,random):pos\n\n如果是新粒子，就赋予随机的位置和方向。\n否则，沿用它原有的位置。\n\n基本上，这绕过了使用 Sphere 作为发射器的方式。",
+    "ResizeKernel:\nA Blink resize done in two passes, \nhorizontal then vertical.\n\nThe same kernel is used for both \npasses, with different values for the\n\"horizontal\" parameter": "ResizeKernel：\nBlink 缩放分两次完成， \n先水平，再垂直。\n\n两次使用同一个内核， \n但 \"horizontal\" 参数的\n值不同。",
+    "rocket trails": "火箭尾迹",
+    "Rocket velocities\n\n- v(0.005, 0, 0) is applying an extra acceleration of 0.005 \nin the positive x direction to each particles movement.\n\n- Affecting the particles in the default channel (a),\n which is set in the Conditions tab.": "火箭速度\n\n- v(0.005, 0, 0) 为每个粒子施加 0.005 的额外加速度， \n方向为 x 轴正向。\n\n- 影响默认通道 (a) 中的粒子，\n 该通道在 Conditions 选项卡中设置。",
+    "ScanlineRender workflow": "ScanlineRender 工作流程",
+    "Screengrab each tab using the OSX grab app set to 'Window'": "使用 OSX grab 应用，将其设为'Window'，截取每个选项卡",
+    "Smooth transition between 4 user defined colors over the lifetime of the particle": "让粒子在生命周期内平滑过渡于 4 种用户定义的颜色",
+    "Specify a direction for the particles to be pushed in\nIn this example the region controls are used to split the particle stream": "指定推动粒子的方向\n此示例使用 region 控件将粒子流分开",
+    "Swirlomatic:\nWarps part of its input around in a swirl. \nUses random access, trigonometric\nfunctions and bilinear interpolation.": "Swirlomatic：\n将输入图像的一部分扭成旋涡。 \n使用随机访问、三角函数\n和双线性插值。",
+    "The age is the current age that the particle is \n(the frame count since emission).\n\nThe life is the entire time until it expires (the max lifetime).\n\n-----\n\nSo for an axample case where the max lifetime is set to 100:\n\n1-(age/lifetime)\n\n1 - (1/100) = 0.99    > close to being fully opaque\n1 - (50/100) = 0.5    > semi-transparent\n1 - (100/100) = 0     > can't see it  ": "age 是粒子当前的年龄 \n（从发射起经过的帧数）。\n\nlife 是粒子到期前的总寿命（最大寿命）。\n\n-----\n\n例如，最大寿命设为 100 时：\n\n1-(age/lifetime)\n\n1 - (1/100) = 0.99    > 几乎完全不透明\n1 - (50/100) = 0.5    > 半透明\n1 - (100/100) = 0     > 完全不可见  ",
+    "The MotionBlur2D node uses 2D\ntransform data to generate motion\nvectors. The 2D transform input can\nbe a Transform or Tracker node.\n\nThe generated motion vectors can \nthen be used with a VectorBlur node \nto apply motion blur to the footage.\n\nHere, we have enlarged the bounding box \nusing an AdjBBox node, so that the \ngenerated vectors cover the entire \nmotion blurred area.": "MotionBlur2D 节点使用 2D\n变换数据生成运动\n矢量。2D 变换输入可以\n来自 Transform 或 Tracker 节点。\n\n生成的运动矢量 \n可供 VectorBlur 节点使用， \n为素材施加运动模糊。\n\n这里使用 AdjBBox 节点 \n扩大了边界框， \n使生成的矢量覆盖整个 \n运动模糊区域。",
+    "The MotionBlur2D node uses 2D\ntransform data to generate motion\nvectors. The 2D transform input can\nbe a Transform or Tracker node.\n\nThe generated motion vectors can \nthen be used with a VectorBlur node \nto apply motion blur to the footage.\n\nHere, we have enlarged the bounding box \nusing the expand blur bbox control, so that the \ngenerated vectors cover the entire \nmotion blurred area.": "MotionBlur2D 节点使用 2D\n变换数据生成运动\n矢量。2D 变换输入可以\n来自 Transform 或 Tracker 节点。\n\n生成的运动矢量 \n可供 VectorBlur 节点使用， \n为素材施加运动模糊。\n\n这里使用 expand blur bbox 控件 \n扩大了边界框， \n使生成的矢量覆盖整个 \n运动模糊区域。",
+    "The radius of the point from which \nparticles are repelled is determined by \nthe 'radius' value in the ParticlePointForce\nproperties.": "这里，粒子排斥点的半径 \n由 ParticlePointForce \n属性中的'radius'值\n决定。",
+    "This example applies drag to particles to \ngradually alter their velocity over time.": "此示例对粒子施加阻力， \n使其速度随时间逐渐变化。",
+    "This example applies noise to the particle movement.": "此示例为粒子的运动添加噪波。",
+    "This example creates a whirlpool of particles.\nOpen the ParticleVortex properties to see the \narrow that determines the direction and velocity \nof the vortex effect. The bigger and longer the arrow \n(in the 3D Viewer), the stronger the effect.": "此示例创建粒子旋涡。\n打开 ParticleVortex 属性，查看 \n决定旋涡方向和速度的箭头。 \n箭头越大、越长 \n（在 3D Viewer 中），效果越强。",
+    "This example demonstrates all the\nknob types that can be automatically \ncreated for the kernel parameters in\nBlinkScript. \n\nLook at the Kernel Parameters tab\nto see the Nuke knobs that have been \ngenerated for each of the KnobsKernel's\nparameters.\n\nThe KnobsKernel is just intended to \ndemonstrate the knob creation,\nso it does no processing except to\ncopy its input to its output.\n\n": "此示例展示了所有\n可为内核参数自动创建的 \n控件类型；这些参数定义在\nBlinkScript 中。 \n\n查看 Kernel Parameters 选项卡，\n可以看到 Nuke 自动生成的控件， \n它们分别对应 KnobsKernel 的\n各个参数。\n\nKnobsKernel 仅用于 \n演示控件创建，\n因此除了将输入复制到输出，\n不执行其他处理。\n\n",
+    "This example places the particles into separate channels\nand then makes individual ParticleDirectionalForce\nnodes affect each channel separately downstream.\n": "此示例将粒子放入不同的通道，\n然后让下游的各个 ParticleDirectionalForce\n节点分别作用于每个通道。\n",
+    "This example repels particles\nfrom a point in 3D space. To see the\npoint in the Viewer, open the\nParticlePointForce properties.": "此示例从 3D 空间中的一点\n排斥粒子。要在 Viewer 中\n查看这个点，请打开\nParticlePointForce 属性。",
+    "This example simulates a wind blowing on the particles.\nOpen the ParticleWind properties to see the \narrow that determines the direction and velocity \nof the wind effect. The bigger and longer the arrow,\nthe stronger the effect.": "此示例模拟吹动粒子的风。\n打开 ParticleWind 属性，查看 \n决定风向与风速的箭头。 \n箭头越大、越长，\n效果越强。",
+    "This example uses the world pos value as the color of each particle.\n\nIn the ParticleExpression properties, the 'color' expression value is 'pos'.": "此示例使用 world pos 值作为每个粒子的颜色。\n\n在 ParticleExpression 属性中，'color'表达式的值为'pos'。",
+    "This is here because of an existing bug in the VectorBlur node.": "此节点是为规避 VectorBlur 节点中已知的错误而设置的。",
+    "Turns particles into a rudimentary flocking system": "让粒子形成一个简易的群集系统",
+    "Use this expression to despill \na bluescreen shot.": "使用此表达式消除 \n蓝幕素材的溢色。",
+    "Use this expression to despill \na greenscreen shot.": "使用此表达式消除 \n绿幕素材的溢色。",
+    "VectorBlur workflow": "VectorBlur 工作流程",
+    "While similar to the MotionBlur2D node \nin that it does not produce motion blur \nindependently, MotionBlur3D is designed \nspecifically for camera moves rather \nthan 2D transforms.\n\nIt generates motion vectors from\nfootage and a camera input. \nIf a z-depth channel is available,\nthis is also taken into account.\n\nThe generated motion vectors can\nthen be used in the VectorBlur node\nto apply motion blur to the footage.\n\n": "与 MotionBlur2D 节点类似， \n它也无法独立生成 \n运动模糊；但 MotionBlur3D \n是专为摄像机运动设计的， \n而非 2D 变换。\n\n它根据素材和 Camera 输入\n生成运动矢量。 \n如果有 z-depth 通道，\n也会将其纳入计算。\n\n生成的运动矢量\n可供 VectorBlur 节点使用，\n为素材施加运动模糊。\n\n",
+    "Will kill affected particles\nThis example using the Region parameters to define a cube\nAll particles which enter the cube are instantly killed": "会删除受影响的粒子\n此示例使用 Region 参数定义一个立方体\n所有进入该立方体的粒子都会立即被删除",
+    "WipeKernel:\nA simple transition between two\ninputs.": "WipeKernel：\n在两个输入之间\n执行简单过渡。",
+    "Comparison": "对比",
+    "Curves": "曲线",
+    "Data": "数据",
+    "Direction": "方向",
+    "dust": "灰尘",
+    "Example": "示例",
+    "explosion": "爆炸",
+    "Flock": "群集",
+    "Fuse": "融合",
+    "Grid": "网格",
+    "Histogram": "直方图",
+    "Kill": "删除",
+    "Shockwave": "冲击波",
+    "Specialist": "专用控件",
+    "Toolbar": "工具栏",
+    "Transforms": "变换",
+    "Widgets": "界面控件"
+  },
+  "preexisting_exact_matches": [
+    {
+      "source": "This example displaces a Card node \nbased on a noise image.",
+      "translation": "此示例对卡片节点进行几何置换，\n依据的是一张噪波图像。",
+      "occurrence": {
+        "path": "Documentation/html/content/example_scripts/displacegeo.nk",
+        "line": 112,
+        "node_type": "StickyNote",
+        "node_name": "StickyNote1",
+        "area": "documentation_example_scripts"
+      },
+      "note": "Already present in resource_pairs_zh.json; omitted from candidate translations to avoid a conflicting duplicate."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "AttractToSphere",
+      "reason": "示例节点或工具集的技术标识，保留原拼写以便与节点名称对应。",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_attracttosphere.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source": "ColorByAge",
+      "reason": "示例节点或工具集的技术标识，保留原拼写以便与节点名称对应。",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_colorbyage.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source": "ConstrainToSphere",
+      "reason": "示例节点或工具集的技术标识，保留原拼写以便与节点名称对应。",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_constraintosphere.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode3",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source": "CylinderFlow",
+      "reason": "示例节点或工具集的技术标识，保留原拼写以便与节点名称对应。",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_cylinderflow.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode4",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source": "HelixFlow",
+      "reason": "示例节点或工具集的技术标识，保留原拼写以便与节点名称对应。",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_helixflow.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode10",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source": "ProjectDisplace",
+      "reason": "示例节点或工具集的技术标识，保留原拼写以便与节点名称对应。",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_projectdisplace.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode14",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source": "ProjectImage",
+      "reason": "示例节点或工具集的技术标识，保留原拼写以便与节点名称对应。",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_projectimage.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode11",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    }
+  ],
+  "untranslatable_nodes": [
+    {
+      "source": null,
+      "reason": "BackdropNode 未设置 label，没有可翻译的源文本。",
+      "occurrence": {
+        "path": "Documentation/html/content/example_scripts/particles_fireworks.nk",
+        "line": 4,
+        "node_type": "BackdropNode"
+      }
+    }
+  ],
+  "review_notes": [
+    "The apparent typo Transfrom1 is a referenced node name and is deliberately unchanged.",
+    "Expression lines, channel IDs, quoted knob values, Nuke node/class names, and file-like identifiers remain in English.",
+    "The Card displacement note exactly reuses the existing translation in resource_pairs_zh.json."
+  ]
+}

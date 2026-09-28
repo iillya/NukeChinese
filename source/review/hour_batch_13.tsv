@@ -1,0 +1,40 @@
+What this attribute applies to (points, vertices, faces, etc.).	此属性作用的对象类型（点、顶点、面等）。
+When deactivated, the file controls are disabled and the regular controls are enabled so they can be edited. In this case, the file is not read when the node is instantiated and any modifications 'stick'.	禁用后，文件控件不可用，常规控件可用并允许编辑。此时创建节点不会读取文件，所做的修改会保留。
+When enabled, any alpha channel will be treated as premultiplied transparency. If off, the alpha channel will be ignored.	启用后，Alpha 通道将被视为预乘透明度。禁用后，将忽略 Alpha 通道。
+When enabled, if the playhead goes outside of the current visible range then the visible range will automatically change to follow the playhead.	启用后，播放头超出当前可见范围时，可见范围将自动调整以跟随播放头。
+When not enabled the parent prim xform is extracted separately and placed in the local parent xform TRS knobs, while the local prim xform is extracted and placed in the local axis xform TRS knobs.	禁用后，父图元变换会单独提取到本地父级变换 TRS 控件中，本地图元变换则提取到本地轴变换 TRS 控件中。
+When set to Manual, the stream name will only change when the sender name knob is edited.	设为手动时，仅在编辑发送者名称控件后更改流名称。
+When this option is enabled, selecting an event also selects any others linked to it (for example audio tracks that were ingested with the video).	启用后，选择一个事件时，也会选择与它关联的其他事件，例如与视频一同导入的音频轨道。
+When this option is enabled, selecting an event selects all others that have the same name.	启用后，选择一个事件时，也会选择所有同名事件。
+Whether the Python should be interpreted as an expression (unactivated), or interpreted as a series of statements (activated).  When activated the return value should be set by assigning to the 'ret' variable.	Python 内容按表达式（未启用）还是一系列语句（启用）解释。启用时，应通过为“ret”变量赋值来设置返回值。
+Which view?	哪个视图？
+Window Manager	窗口管理器
+Workspace "%1" does not exist.	工作区“%1”不存在。
+Workspace name:	工作区名称：
+Would you like to apply the same localisation policy to all versions of the clip: %1?	是否将相同的本地化策略应用到片段 %1 的所有版本？
+Would you like to apply the same localisation policy to all versions of the selected clips?	是否将相同的本地化策略应用到所选片段的所有版本？
+Write Timecode	写入时间码
+Write nodes are disabled in Nuke Assist.	Nuke Assist 中已禁用写入节点。
+Write requires an input connection	写入需要连接输入
+Writing to file failed	写入文件失败
+Wrong type of knob	控件类型不正确
+XML (*.xml);;All files (*.*)	XML 文件 (*.xml);;所有文件 (*.*)
+YCbCr Matrix	YCbCr 矩阵
+You are about to switch to OpenGL Stereo Mode. You might experience some disruption to your desktop environment while this happens	即将切换到 OpenGL 立体模式。切换期间桌面环境可能短暂受到影响
+You cannot attach the same file multiple times.	无法重复附加同一个文件。
+You have made changes to your export templates.  Do you want to keep them?	导出模板已更改。是否保留更改？
+You have successfully logged out.	已成功退出登录。
+You may want to change the Auto Save File in Preferences	可尝试在偏好设置中更改自动保存文件
+You must quit and restart the application for changes to this setting to take effect.	必须退出并重新启动应用程序，此设置的更改才会生效。
+You must select the file type, or use a "type:" prefix or a ".type" extension on the file name to figure out what type of file to write.	必须选择文件类型，或在文件名中使用“type:”前缀或“.type”扩展名，以确定要写入的文件类型。
+You must specify a %sfile name to write to.	必须指定要写入的 %s文件名。
+You must supply a file name.	必须提供文件名。
+You need OpenGL 2.1 or better	需要 OpenGL 2.1 或更高版本
+Your browser should have opened a login prompt. Use your Foundry identity to login	浏览器应已打开登录提示，请使用 Foundry 账户登录
+Your color as it appears to other participants in the session.	此会话中其他参与者看到的您的颜色。
+Your name as it appears to other participants in the session.	此会话中其他参与者看到的您的名称。
+Your project had invalid output resolutions. They were updated to HD 1080.	工程的输出分辨率无效，已更新为 HD 1080。
+Your project was loaded but there were some problems.  It may have been corrupted.  Please report this as a bug.	工程已加载，但出现了一些问题，工程可能已损坏。请提交错误报告。
+Your project was saved but there were some problems.  It may have been corrupted.  Please report this as a bug.	工程已保存，但出现了一些问题，工程可能已损坏。请提交错误报告。
+Zoom project bin content view elements.	缩放工程素材箱内容视图中的项目。
+Don't show this dialog again	不再显示此对话框

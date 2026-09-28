@@ -1,0 +1,98 @@
+No selected group to expand.	未选择可展开的分组。
+No sequence output format given	未指定序列输出格式
+No shapes or layers selected to track.	未选择要跟踪的形状或图层。
+No suitable device	没有合适的设备
+No top level composition found. May be caused by AAF wrappers containing media, but no sequence data.	未找到顶层合成。AAF 封装可能仅包含媒体，不包含序列数据。
+No unused files found.	未找到未使用的文件。
+No valid export task:	没有有效的导出任务：
+No valid project setting for 16Bit LUT	16 位 LUT 的工程设置无效
+No valid project setting for 8Bit LUT	8 位 LUT 的工程设置无效
+No valid project setting for Log LUT	对数 LUT 的工程设置无效
+No valid project setting for Monitor Out	监视器输出的工程设置无效
+No valid project setting for Thumbnail	缩略图的工程设置无效
+No valid project setting for WorkingSpace	工作色彩空间的工程设置无效
+No valid source prim to snapshot from.	没有可用于创建快照的有效源图元。
+No viewer window to capture	没有可采集的查看器窗口
+No visible tracking layers found.	未找到可见的跟踪图层。
+Node Toolbar	节点工具栏
+Node is not a valid Backdrop Node	节点不是有效的背景框节点
+Node panel	节点面板
+Node panel title	节点面板标题
+Node to disable Viewer Dithering	用于禁用查看器抖动的节点
+Node to handle monitor out parameters	用于处理监视器输出参数的节点
+Non Critical	非关键
+Non-comercial Nuke	Nuke 非商业版
+Non-commercial NukeStudio	NukeStudio 非商业版
+Non-commercial mode encrypted gizmo cannot be loaded except when executing.	非商业模式的加密 Gizmo 仅能在执行时加载。
+Non-existent LUT chosen	所选 LUT 不存在
+Non-existent channel used for mask	遮罩使用的通道不存在
+Non-existent channel used for unpremult	取消预乘使用的通道不存在
+Non-existent lut chosen	所选 LUT 不存在
+Non-existent processed channel used for mask	遮罩使用的已处理通道不存在
+Not a QuickTime file	不是 QuickTime 文件
+Not enough handles to slip.	预留帧不足，无法进行滑移编辑。
+Not in GUI mode - you must supply a file name.	当前不是图形界面模式，必须提供文件名。
+Not ready reading %%(FileName)%%.	尚未就绪，无法读取 %%(FileName)%%。
+Note that only LiveGroup nodes which point to a version of the current script will be available in this list.	此列表仅显示指向当前脚本某个版本的 LiveGroup 节点。
+Note: Only set zero workers if you are relying on external machines as render workers.	注意：仅在使用外部计算机作为渲染工作机时，才将工作机数量设为零。
+Note: The default behaviour can be changed. See Preferences->Control Panels->Color Panel	注意：可以更改默认行为。请参阅“偏好设置 -> 控制面板 -> 颜色面板”。
+Note: if you want to track using the full dynamic range of your super-white or sub-zero footage, disable this option.	注意：如需使用超白或低于零的素材的完整动态范围进行跟踪，请禁用此选项。
+Nothing named '%s' in '%s'	找不到名为“%s”的项目（所在位置：“%s”）
+Nothing selected to reconnect to.	未选择重新连接的目标。
+Nudge Down	向下微调
+Nudge Items	微调项目
+Nudge Left	向左微调
+Nudge Left More	向左大幅微调
+Nudge Right	向右微调
+Nudge Right More	向右大幅微调
+Nuke Assist mode only supports a limited set of plugins.	Nuke Assist 模式仅支持部分插件。
+Nuke Crash Reporter	Nuke 崩溃报告工具
+Nuke Gizmo text	Nuke Gizmo 文本
+Nuke Indie Gizmo text	Nuke Indie Gizmo 文本
+Nuke Indie encrypted files cannot be read in Nuke Non-commercial.	Nuke 非商业版无法读取 Nuke Indie 加密文件。
+Nuke Non-commercial	Nuke 非商业版
+Nuke Non-commercial encrypted files cannot be read in Nuke Indie.	Nuke Indie 无法读取 Nuke 非商业版加密文件。
+Nuke Profiler	Nuke 性能分析器
+Nuke Script Project Settings	Nuke 脚本工程设置
+Num Versions	版本数量
+Nurbs curve type not supported	不支持 NURBS 曲线类型
+OCIO environment variable is set. Setting OCIO configs from within NukeStudio will be disabled.	已设置 OCIO 环境变量，将禁用 NukeStudio 内部的 OCIO 配置设置。
+OVERRIDE FAILED!	覆盖失败！
+Obey Alpha	遵循 Alpha
+Ocula settings	Ocula 设置
+Offline Codec	离线编解码器
+Old Roto format found!	发现旧版遮罩格式！
+Omni Directional Microphone	全向麦克风
+Only letters and digits are allowed, no spaces or punctuation.	只允许字母和数字，不能包含空格或标点。
+Only one project can be opened at once.	一次只能打开一个工程。
+Only show files matching the filter.	仅显示匹配筛选条件的文件。
+OpenColorIO Config	OpenColorIO 配置
+OpenColorIO config file not found	找不到 OpenColorIO 配置文件
+OpenColorIO error:	OpenColorIO 错误：
+OpenEXR helper threads to use	使用的 OpenEXR 辅助线程数
+OpenGL Info	OpenGL 信息
+OpenGL Stereo	OpenGL 立体显示
+OpenGL Stereo Mode is not supported or disabled on your system!	系统不支持 OpenGL 立体模式，或该模式已禁用！
+Original Format	原始格式
+Overwrite Existing? %1	覆盖已有项目？%1
+PAL 16:9 Square Pixels	PAL 16:9 方形像素
+Paint Event	绘制事件
+Panel Picker	面板选择器
+Parsing Sequence File	正在解析序列文件
+Parsing error (%s).	解析错误（%s）。
+ParticleCache data not found	找不到粒子缓存数据
+ParticleCache failed	粒子缓存失败
+ParticleCache requires an input connection	粒子缓存需要连接输入
+ParticleMerge limit reached.	已达到粒子合并上限。
+Paste Curve(s)	粘贴曲线
+Paste Read Node(s)	粘贴读取节点
+Path already added as version	该路径已添加为版本
+Paths that start with the text in the other two columns will be replaced with the text in this column.	以另外两列文本开头的路径，将被替换为此列中的文本。
+Paths that start with the text in this column will be replaced with the text in the %1 column.	以此列文本开头的路径，将被替换为 %1 列中的文本。
+Pattern and Search image pyramids have different depths.	图案和搜索图像金字塔的深度不同。
+Pattern image does not have correct dimensions.	图案图像尺寸不正确。
+Pattern image pyramid contains an invalid mask channel index.	图案图像金字塔包含无效的遮罩通道索引。
+Pattern mask image does not have correct dimensions.	图案遮罩图像尺寸不正确。
+Pattern mask pyramids have different dimensions.	图案遮罩金字塔的尺寸不同。
+Pen pressure changes the hardness of the brush.	笔压改变笔刷硬度。
+Pen pressure changes the opacity of this stroke.	笔压改变此笔划的不透明度。

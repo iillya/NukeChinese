@@ -1,0 +1,110 @@
+USB Audio	USB 音频
+Unable to convert projects saved in old versions of Nuke	无法转换由旧版 Nuke 保存的工程
+Unable to create directory '%s', %s	无法创建目录“%s”，%s
+Unable to create folder "%1" for the workspace file. Check the permissions.	无法为工作区文件创建文件夹“%1”，请检查权限。
+Unable to create new script:	无法创建新脚本：
+Unable to create the folder '%1'	无法创建文件夹“%1”
+Unable to import effect %s	无法导入效果 %s
+Unable to obtain OCIO config object from root node.	无法从根节点获取 OCIO 配置对象。
+Unable to open files in image sequence	无法打开图像序列中的文件
+Unable to read file	无法读取文件
+Unable to read nk write path	无法读取 Nuke 写入路径
+Unable to retrieve transform from layer.	无法从图层获取变换。
+Unable to retrieve transform from root layer.	无法从根图层获取变换。
+Unable to set current view to '%s'.	无法将当前视图设为“%s”。
+Unable to setup OFX plugin clips	无法设置 OFX 插件片段
+Unabled to create desired number of image pyramid levels.	无法创建指定数量的图像金字塔层级。
+Unavailable in Hiero Player	Hiero Player 不提供此功能
+Uncaught C++ exception occured during the execution of the python script!	执行 Python 脚本时发生未捕获的 C++ 异常！
+Uncheck every favourite node in tab search menu.	取消勾选 Tab 搜索菜单中的所有收藏节点。
+Undo the most recent operation.	撤销最近的操作。
+Unexpected error opening image file.	打开图像文件时发生意外错误。
+Unjoin Tool	取消连接工具
+Unknown Error	未知错误
+Unknown Node	未知节点
+Unknown User Knob Operation	未知用户控件操作
+Unknown Vendor	未知厂商
+Unknown curve type	未知曲线类型
+Unknown error occurred encoding preferences file	编码偏好设置文件时发生未知错误
+Unknown exception parsing preference file.	解析偏好设置文件时发生未知异常。
+Unknown or unsupported file encryption.	文件加密方式未知或不受支持。
+Unknown reason for audio mute!	音频静音原因未知！
+Unknown status	未知状态
+Unlink All	取消全部关联
+Unlink Selected	取消所选项的关联
+Unlink Selected Clips	取消所选片段的关联
+Unlink Versions	取消版本关联
+Unlink track items	取消轨道项目关联
+Unlock Track	解锁轨道
+Unpublished-rights reserved under the Copyright Laws of the United Kingdom.	未发表作品的权利受英国著作权法保护。
+Unrecognized audio bit depth	无法识别音频位深
+Unrecognized file type	无法识别文件类型
+Unrecognized format	无法识别格式
+Unselect All	取消全选
+Unselect all TrackItems and Tracks.	取消选择所有轨道项目和轨道。
+Unselect all TrackItems.	取消选择所有轨道项目。
+Unsupported file	不支持的文件
+Unsupported file format	不支持的文件格式
+Unsupported file format:	不支持的文件格式：
+Unsupported format.  Only jpg and png are supported.	不支持此格式。仅支持 JPG 和 PNG。
+Unsupported version of Attribute data within Paint	不支持此版本的绘制属性数据
+Unsupported version of Curve data within Paint	不支持此版本的绘制曲线数据
+Unsupported version of Paint data: %d	不支持绘制数据版本：%d
+Unsupported version of Sketch data within Paint	不支持此版本的绘制草图数据
+Unsupported version of Stroke data within Paint	不支持此版本的绘制笔划数据
+Uploaded Foundry crash report ID: '%1'	已上传 Foundry 崩溃报告，ID：“%1”
+Use Bin Version	使用素材箱版本
+Use Global Frame	使用全局帧
+Use Ocula?	使用 Ocula？
+Use Python (rather than TCL) to execute commands	使用 Python 而非 TCL 执行命令
+Use Track Item Version	使用轨道项目版本
+Use dynamic colors for slider backgrounds.	为滑块背景使用动态颜色。
+Use full available range	使用完整可用范围
+Use the Shift key to insert a new track between existing tracks while dragging	拖动时按住 Shift，可在现有轨道之间插入新轨道
+Use the following settings if the file does not contain the required information:<br>	若文件不包含所需信息，请使用以下设置：<br>
+Use the localized file cache for terminal mode.	在终端模式中使用本地化文件缓存。
+Use video mode level	使用视频模式电平
+Use viewer gain and gamma	使用查看器增益和伽马
+Used space: The current amount of data used by all timeline render files.	已用空间：所有时间线渲染文件当前占用的数据量。
+Used to calculate all the slopes except for the left slope of the first key and the right slope of the last key	用于计算所有斜率，但不包括第一个关键帧的左斜率和最后一个关键帧的右斜率
+User Knob Editor	用户控件编辑器
+User requested audio mute	用户请求音频静音
+Using Local export preset:	使用本地导出预设：
+Using OCIO Color management in Read and Write nodes is not supported for custom OCIO Colorspace nodes	自定义 OCIO 色彩空间节点不支持在读取和写入节点中使用 OCIO 颜色管理
+Using Project export preset:	使用工程导出预设：
+Valid names start with a letter or underscore and may only contain letters, digits and underscores.	有效名称必须以字母或下划线开头，且只能包含字母、数字和下划线。
+Values above 1 will increase the blurriness of the sampled texture.	大于 1 的值会增加采样纹理的模糊程度。
+Vanishing Brush	消失笔刷
+Vanishing Brush Tool	消失笔刷工具
+Version Max Available	最高可用版本
+Version Min Available	最低可用版本
+Version doesn't belong to this BinItem	此版本不属于该素材箱项目
+Versioning only works on TrackItems containing clips	版本管理仅适用于包含片段的轨道项目
+Versions Bin	版本素材箱
+Versions are only supported for BinItems holding Clips	只有包含片段的素材箱项目支持版本
+Versions index not recognized	无法识别版本索引
+Versions only supported for TrackItems containing clips	只有包含片段的轨道项目支持版本
+Versions only supported for TrackItems that contain clips	只有包含片段的轨道项目支持版本
+Very Good	很好
+Video Only	仅视频
+Video Range	视频范围
+Video Selector	视频选择器
+Video sequence in AAF file contains unknown content	AAF 文件中的视频序列包含未知内容
+View '%s' is not in the root view list.	视图“%s”不在根视图列表中。
+View already exists	视图已存在
+View doesn't exist	视图不存在
+View is not associated with the local root node	视图未关联到本地根节点
+View waveform as RGB parade	以 RGB 分列波形显示
+Viewer Settings	查看器设置
+Viewer Wipes	查看器划像
+Viewer channel selector	查看器通道选择器
+Viewer is already full screen	查看器已处于全屏状态
+Viewer is not full screen	查看器未处于全屏状态
+Visible range follows playhead	可见范围跟随播放头
+Visit the %1 Web Site	访问 %1 网站
+Visual Diagnostics	视觉诊断
+Warning: Localised file does not exist, reverting to original file:	警告：本地化文件不存在，将恢复使用原始文件：
+Warning: Rendering is disabled for this precomp because the Output is not connected to a Write node.	警告：此预合成的输出未连接到写入节点，因此已禁用渲染。
+Waveform displays as rectified (negative values are converted to positive).Waveform is filled between 0 and the rectified value.	波形以整流形式显示（负值转换为正值），并在零与整流后的值之间填充。
+We're sorry but crashes have occurred. Please send in the reports to help improve our software.	很抱歉，软件发生过崩溃。请发送报告，帮助我们改进软件。
+What happened?	发生了什么？

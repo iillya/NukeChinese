@@ -1,0 +1,147 @@
+A batch size between 4 and 16 is suitable for most scenarios.	4 到 16 的批量大小适用于大多数情况。
+A valid frame range must be set in the 'first' and 'last' knobs before rendering.	渲染前必须在“起始”和“结束”参数中设置有效的帧范围。
+Add keys separated by the step size.	按步长间隔添加关键帧。
+Adds blur based on the movement of the objects within the scene.	根据场景中物体的运动添加模糊。
+Adjust Format	调整格式
+All of the input formats must be the same.	所有输入的格式必须相同。
+All output files will have this name as their prefix.	所有输出文件都将以此名称作为前缀。
+An unknown error occurred during noise profiling.	分析噪声特征时发生未知错误。
+Aperture Blades - more geometric result due to the number of aperture blades.	光圈叶片——光圈叶片数量使结果更具几何形状。
+Applies a depth-dependent lens blur.	应用随深度变化的镜头模糊。
+At least one loss function must be enabled. Please enable L1 or L2 in the Loss functions tab.	必须启用至少一个损失函数。请在“损失函数”标签页中启用 L1 或 L2。
+Caching Inputs	正在缓存输入
+Can't fetch preview image.	无法获取预览图像。
+Can't read summary file	无法读取汇总文件
+Cannot train with a batch size less than 1. Please increase the batch size.	批量大小小于 1 时无法训练。请增大批量大小。
+Checking memory	正在检查内存
+Color augmentation cannot be applied as the Input images are missing the following color channels:	输入图像缺少以下颜色通道，无法应用颜色增强：
+Combined Loss	组合损失
+Could not find the selected model for perceptual loss:	找不到所选的感知损失模型：
+Deep Input	深度图像输入
+Delete Training Runs	删除训练记录
+Delete all the keys.	删除所有关键帧。
+Detail Transform	细节变换
+Distortion Equations	畸变方程
+Distortion Model	畸变模型
+Distortion Parameters	畸变参数
+Epochs must be greater than 0.	训练轮数必须大于 0。
+Error fetching STMap keyframe. Check that the 'STMap Keys' input can produce the correct channels.	获取 STMap 关键帧时出错。请检查“STMap 关键帧”输入是否能生成正确的通道。
+Error rendering motion vectors. Check that the 'Src' input and 'range' knobs are valid and try again.	渲染运动向量时出错。请检查“源”输入和“范围”参数是否有效，然后重试。
+Error rendering motion vectors. Check that the'Src' input, 'file' and 'range' knobs are valid and try again.	渲染运动向量时出错。请检查“源”输入、“文件”和“范围”参数是否有效，然后重试。
+Error setting up the frames to render, check your frame range and try again.	设置待渲染帧时出错。请检查帧范围后重试。
+Error while accessing the data directory. You may not have read, write or execute permissions for this directory.	访问数据目录时出错。您可能没有该目录的读取、写入或执行权限。
+Error while executing. See terminal for details.	执行时出错。详情请查看终端。
+Error while reading or writing a file. You may not have read, write or execute permissions for this directory.	读写文件时出错。您可能没有该目录的读取、写入或执行权限。
+Estimates, removes and applies lens distortion.	估计、移除或应用镜头畸变。
+Estimating training time	正在估算训练时间
+Estimation of training times was cancelled.	训练时间估算已取消。
+Failed to cache inputs.	缓存输入失败。
+Failed to fetch input or ground truth images	获取输入图像或真实参考图像失败
+Failed to get filter image for channels	获取通道的滤波图像失败
+Failed to get inputs.	获取输入失败。
+Fatal Error. Multi GPU processing failed.	致命错误：多 GPU 处理失败。
+Filename in 'file' knob does not vary with frames, include a frame number variable (for example, ####) to the file name.	“文件”参数中的文件名不随帧变化，请在文件名中加入帧号变量（例如 ####）。
+Filename in 'file' knob is not set.	未设置“文件”参数中的文件名。
+Filesystem error. See terminal for details.	文件系统错误。详情请查看终端。
+First corner:	第一个角点：
+For additional control you can tweak the training parameters, and you can monitor the training progress with the contact sheet overlay and the graphs in the 'Graphs' tab.	需要进一步控制时，可调整训练参数，并通过接触表叠加显示和“图表”标签页中的图表监控训练进度。
+For high motion shots, you should set this value closer to '1 frame'. Shots with low motion can be set closer to '64 frames'.	对于运动幅度较大的镜头，应将此值设得接近“1 帧”；运动幅度较小的镜头可设得接近“64 帧”。
+GPU encountered a problem when running kernel on device. Some GPU errors are fatal and might require a restart of Nuke.	GPU 在设备上运行计算内核时遇到问题。部分 GPU 错误可能无法恢复，需要重启 Nuke。
+If more than one A input is provided, they are composited one at a time into the result: A1 is composited with B, then A2 is composited with that result, then A3 with that, etc.	提供多个 A 输入时，将依次合成：先将 A1 与 B 合成，再将 A2 与该结果合成，然后合成 A3，依此类推。
+If you change this number you will get a different result.	更改此数值会得到不同的结果。
+Inconsistent channel sets across the inputs.	各输入的通道组不一致。
+Increase the roll off to generate a smoother result.	增大滚降值可生成更平滑的结果。
+Input and ground truth sequences are of different lengths.	输入序列与真实参考序列的长度不同。
+Input and ground truth sequences are of different sizes.	输入序列与真实参考序列的尺寸不同。
+Input and ground truth sequences are of different sizes. Frame: %zu.	输入序列与真实参考序列的尺寸不同。帧：%zu。
+Input and ground truth sequences are offset.	输入序列与真实参考序列存在偏移。
+Input frame range is not valid.	输入帧范围无效。
+Input or ground truth input is not connected.	输入或真实参考输入未连接。
+Insufficient memory available for FFT on %%(Device)%%.	%%(Device)%% 上可用于 FFT 的内存不足。
+Just pipe in your images, set an output directory, choose a training name and hit train.	连接图像，设置输出目录和训练名称，然后点击“训练”即可。
+Local - calculates motion by performing local block matching. This can sometimes lead to fragmentation in the vector fields. This is the legacy method used by previous versions of Kronos.	局部——通过局部块匹配计算运动，有时会导致向量场碎片化。这是旧版 Kronos 使用的方法。
+Matte input is missing requested channels.	蒙版输入缺少所需通道。
+Max kernel size is less than the maximum coc in the result, you may want to consider increasing the max kernel size above %d.	最大内核尺寸小于结果中的最大弥散圆，建议将最大内核尺寸增大到 %d 以上。
+Medium Resolution	中等分辨率
+Motion and source input must have the same format. Please check input and try again.	运动输入和源输入必须具有相同格式。请检查输入后重试。
+Motion input is missing motion channels. Please connect channels or disconnect temporal processing.	运动输入缺少运动通道。请连接所需通道，或关闭时间处理。
+Motion vectors not available. Load files or re-render.	运动向量不可用。请加载文件或重新渲染。
+Move the analysis region to analyse noise or press Lock Noise Analysis to disable this message.	移动分析区域以分析噪声，或点击“锁定噪声分析”关闭此提示。
+No input kernel connected!	未连接输入计算内核！
+No upstream SmartVector node found.	未找到上游 SmartVector 节点。
+No valid or writable data directory is selected.	未选择有效且可写的数据目录。
+Noise threshold per luminance value	各亮度值的噪声阈值
+Occlusion Threshold	遮挡阈值
+Perceptual Loss cannot be used as the only loss function. Please enable L1 or L2 loss in addition to perceptual loss.	感知损失不能作为唯一的损失函数。请同时启用 L1 或 L2 损失。
+Perceptual Loss requires Groundtruth Labels with RGB channels, missing:	感知损失需要带有 RGB 通道的真实参考标签，缺少：
+Please ensure they have the same size.	请确保它们的尺寸相同。
+Please expand the analysis region, a minimum size of 80x80 pixels is required.	请扩大分析区域，其尺寸至少需要为 80×80 像素。
+Please raise Nuke's cache limit in your preferences.	请在首选项中提高 Nuke 的缓存上限。
+Profile Report	分析报告
+Provides a fast filter to expand sampled channels to cover the image.	提供快速滤波器，将采样通道扩展至覆盖图像。
+Proxy mode is enabled. Would you like to proceed with training in proxy mode ?	代理模式已启用。是否继续在代理模式下训练？
+Reference frame is outside the valid frame range, check that it lies within both the SmartVector input's frame range.	参考帧超出有效帧范围，请检查它是否位于 SmartVector 输入的帧范围内。
+Reference frame is outside the valid frame range, check that it lies within the 'lifetime' knob's range.	参考帧超出有效帧范围，请检查它是否位于“生存期”参数的范围内。
+Render aborted before beginning.	渲染开始前已中止。
+Render aborted before doing anything.	尚未执行任何操作，渲染即已中止。
+Render aborted.	渲染已中止。
+Renders the motion vectors in the format required for SmartVector-enabled nodes.	以支持 SmartVector 的节点所需格式渲染运动向量。
+STMap Keys	STMap 关键帧
+Sequences are shorter than the batch size. Please lower the batch size accordingly.	序列长度小于批量大小。请相应减小批量大小。
+Sequences are smaller than the crop size. Please lower the crop size.	序列尺寸小于裁切尺寸。请减小裁切尺寸。
+Set the channel to use as a fill region.	设置用于填充区域的通道。
+Set the number of frames between adjacent keys.	设置相邻关键帧之间的帧数。
+SmartVector aborted before beginning.	SmartVector 开始前已中止。
+SmartVector aborted.	SmartVector 已中止。
+SmartVector can only render an st-map for a single keyframe.	SmartVector 只能为单个关键帧渲染 STMap。
+SmartVector input only has a single frame duration. Check your frame range and try again.	SmartVector 输入仅持续一帧。请检查帧范围后重试。
+SmartVector meta-data is using an older format, re-render the SmartVector data to continue.	SmartVector 元数据使用旧格式，请重新渲染 SmartVector 数据后继续。
+SmartVector needs exactly one keyframe when 'output' is set to st-map.	“输出”设为 STMap 时，SmartVector 必须且只能有一个关键帧。
+Some OpenCL errors are fatal and might require a restart of Nuke.	部分 OpenCL 错误可能无法恢复，需要重启 Nuke。
+Source pixels are sampled from outside the region and expanded to replace pixels inside it.	从区域外采样源像素并向内扩展，以替换区域内的像素。
+Supplied SmartVector data is missing or invalid, check your SmartVector input is set up correctly.	提供的 SmartVector 数据缺失或无效，请检查 SmartVector 输入是否正确设置。
+The TimeEcho operator merges multiple frames from different sample times into a single frame to create an echo-like effect.	TimeEcho 将不同采样时间的多个帧合并成一帧，生成类似残影的效果。
+The default is a good compromise and suitable for most scenarios.	默认值兼顾各项需求，适用于大多数情况。
+The fill region defines the area that is filled by inpainting.	填充区域定义通过图像修补填充的范围。
+The format the distortion was calculated at.	计算畸变时使用的格式。
+The frame at which the profile was estimated.	估计噪声特征时使用的帧。
+The inputs are not connected.	输入未连接。
+The noise input has changed.	噪声输入已更改。
+The number of epochs has already been reached. Please increase the number of epochs if you want to resume training.	已达到设定的训练轮数。若要继续训练，请增加训练轮数。
+The unsmoothed graph will tend to jump around a lot, so it is more instructive to view a smoothed version.	未经平滑的曲线通常波动较大，因此查看平滑后的曲线更有参考价值。
+There is no valid checkpoint to resume from.	没有可用于恢复训练的有效检查点。
+These checkpoints can be loaded in the Inference plug-in to see the results on a full image.	可在 Inference 插件中加载这些检查点，查看完整图像上的结果。
+These images are useful to visualize how the training is going, but use up space and slow the training process.	这些图像有助于查看训练情况，但会占用存储空间并降低训练速度。
+This functionality is only available in NukeX.	此功能仅适用于 NukeX。
+Too close to GPU memory limit to safely autocalculate batch size. Please try setting it manually or lowering the crop size.	GPU 内存用量接近上限，无法安全地自动计算批量大小。请手动设置，或减小裁切尺寸。
+Total Time:	总时间：
+Training error:	训练错误：
+Training loss reached NaN value. Please try to restart training with different training settings.	训练损失变为 NaN。请调整训练设置后重新开始训练。
+Trains a generalized neural network.	训练通用神经网络。
+Unable to access upstream SmartVector data.	无法访问上游 SmartVector 数据。
+Unable to fetch Matte input.	无法获取蒙版输入。
+Unable to find optimiser state and corresponding checkpoint to resume from.	找不到用于恢复训练的优化器状态及对应检查点。
+Unknown model type	未知模型类型
+Unknown training error occurred	发生未知训练错误
+Unsupported Cat file for Perceptual Loss calculation.	不支持使用该 Cat 文件计算感知损失。
+Unsupported bit depth (8 or 16 only)	不支持的位深（仅支持 8 位或 16 位）
+Unsupported channel set in file.	文件中的通道组不受支持。
+Unsupported channel set in image file.	图像文件中的通道组不受支持。
+Unsupported colour type (Luminance, RGB or RGBA only)	不支持的颜色类型（仅支持亮度、RGB 或 RGBA）
+Unsupported mixed pixel formats in image file.	不支持图像文件中的混合像素格式。
+Unsupported pixel format in image file.	图像文件中的像素格式不受支持。
+Use the log scale to see more detail at lower values.	使用对数刻度可查看较低数值处的更多细节。
+Uses SmartVectors to warp a cornerpinned image between 'User' keyframes.	使用 SmartVector 在“用户”关键帧之间扭曲经过角点定位的图像。
+Uses spatial or temporal filtering to remove noise or grain without losing image quality.	使用空间或时间滤波去除噪声或颗粒，同时保持图像质量。
+Validating Validation Inputs	正在校验验证输入
+Validating inputs	正在校验输入
+Validating inputs and checking memory	正在校验输入并检查内存
+Validation Loss:	验证损失：
+Vector file for current frame can't be read. It is most likely corrupt and needs to be re-rendered before use.	无法读取当前帧的向量文件。文件可能已损坏，使用前需要重新渲染。
+Vector file for current frame is missing and needs to be rendered before use.	缺少当前帧的向量文件，使用前需要渲染。
+Verification Failed: Inconsistencies found in the dataset.	校验失败：数据集中发现不一致之处。
+Warping corners failed	角点扭曲失败
+Warps the Src input with the supplied motion vectors using the GPU.	使用 GPU 根据提供的运动向量扭曲 Src 输入。
+You have hit the maximum amount of memory that your CPU can use. Please try reducing the crop or batch size.	已达到 CPU 可使用的内存上限。请减小裁切尺寸或批量大小。
+You have hit the maximum amount of memory that your compute device can use. Please try reducing the crop or batch size.	已达到计算设备可使用的内存上限。请减小裁切尺寸或批量大小。
+You have hit the maximum amount of memory that your compute device can use. Please try reducing the preview image size.	已达到计算设备可使用的内存上限。请减小预览图像尺寸。

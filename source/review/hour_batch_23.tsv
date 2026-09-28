@@ -1,0 +1,426 @@
+<b>geoRadius</b>	<b>几何体半径</b>
+<b>geoRadiusInc</b>	<b>几何体半径增量</b>
+<b>geoRotate</b>	<b>几何体旋转</b>
+<b>geoScale</b>	<b>几何体缩放</b>
+<b>geoScaling</b>	<b>几何体缩放</b>
+<b>geoTranslate</b>	<b>几何体平移</b>
+<b>geoUniformScale</b>	<b>几何体统一缩放</b>
+<b>geo_scale</b>	<b>几何体缩放</b>
+<b>geometry_options</b>	<b>几何体选项</b>
+<b>glow_color</b>	<b>辉光颜色</b>
+<b>glow_distance</b>	<b>辉光距离</b>
+<b>goal</b>	<b>目标</b>
+<b>goalAttainRate</b>	<b>目标到达速率</b>
+<b>grainmix</b>	<b>颗粒混合</b>
+<b>green_size</b>	<b>绿色尺寸</b>
+<b>grid_container</b>	<b>网格容器</b>
+<b>grid_index</b>	<b>网格索引</b>
+<b>grid_name</b>	<b>网格名称</b>
+<b>grid_type</b>	<b>网格类型</b>
+<b>groundTruthDataDirectory</b>	<b>真实参考数据目录</b>
+<b>group_animations</b>	<b>动画分组</b>
+<b>hide_all_curves</b>	<b>隐藏所有曲线</b>
+<b>highCut</b>	<b>高频截止</b>
+<b>highlightmerge</b>	<b>高光合并</b>
+<b>highlights.contrast</b>	<b>高光对比度</b>
+<b>highlights.gain</b>	<b>高光增益</b>
+<b>highlights.gamma</b>	<b>高光伽马</b>
+<b>highlights.offset</b>	<b>高光偏移</b>
+<b>highlights.saturation</b>	<b>高光饱和度</b>
+<b>highlights_gain</b>	<b>高光增益</b>
+<b>highlights_gamma</b>	<b>高光伽马</b>
+<b>highlights_offset</b>	<b>高光偏移</b>
+<b>histeqbins</b>	<b>直方图均衡分箱数</b>
+<b>huereset</b>	<b>重置色相</b>
+<b>huerolloffrange</b>	<b>色相滚降范围</b>
+<b>huerotation</b>	<b>色相旋转</b>
+<b>ignore_alpha</b>	<b>忽略 Alpha</b>
+<b>illuminant_in</b>	<b>输入照明体</b>
+<b>illuminant_out</b>	<b>输出照明体</b>
+<b>imageMetadatafilter</b>	<b>图像元数据过滤器</b>
+<b>imageMetadatafilterMode</b>	<b>图像元数据过滤模式</b>
+<b>in.end</b>	<b>输入结束</b>
+<b>in.start</b>	<b>输入开始</b>
+<b>index_attribute</b>	<b>索引属性</b>
+<b>initial_cursor_position</b>	<b>初始光标位置</b>
+<b>inner_radius</b>	<b>内半径</b>
+<b>inputDataDirectory</b>	<b>输入数据目录</b>
+<b>inputGroup</b>	<b>输入组</b>
+<b>inputLeftViews</b>	<b>左侧输入视图</b>
+<b>inputRightViews</b>	<b>右侧输入视图</b>
+<b>input_w</b>	<b>输入 W</b>
+<b>input_x</b>	<b>输入 X</b>
+<b>input_y</b>	<b>输入 Y</b>
+<b>input_z</b>	<b>输入 Z</b>
+<b>integrator_type</b>	<b>积分器类型</b>
+<b>inverse_line_color</b>	<b>反向线条颜色</b>
+<b>invert_alpha_mask</b>	<b>反转 Alpha 遮罩</b>
+<b>invert_bright_mask</b>	<b>反转亮度遮罩</b>
+<b>invert_field</b>	<b>反转场</b>
+<b>invert_hue_mask</b>	<b>反转色相遮罩</b>
+<b>invert_mask</b>	<b>反转遮罩</b>
+<b>invert_matrix</b>	<b>矩阵求逆</b>
+<b>invert_sat_mask</b>	<b>反转饱和度遮罩</b>
+<b>invert_transform</b>	<b>反向变换</b>
+<b>invert_values</b>	<b>反转数值</b>
+<b>invert_warp</b>	<b>反向扭曲</b>
+<b>isCachingEnabled</b>	<b>启用缓存</b>
+<b>kernelSource</b>	<b>计算内核源代码</b>
+<b>kernelSourceGroup</b>	<b>计算内核源代码组</b>
+<b>kernel_knob_group</b>	<b>计算内核参数组</b>
+<b>largeStars</b>	<b>大型星体</b>
+<b>last_frame</b>	<b>结束帧</b>
+<b>layerHintText</b>	<b>图层提示文字</b>
+<b>lens_distortion_group</b>	<b>镜头畸变</b>
+<b>lens_in_distortion</b>	<b>输入镜头畸变</b>
+<b>lens_in_focal</b>	<b>输入镜头焦距</b>
+<b>lens_in_haperture</b>	<b>输入镜头水平底片尺寸</b>
+<b>lens_in_power</b>	<b>输入镜头强度</b>
+<b>lighting_options_group</b>	<b>灯光选项</b>
+<b>lightposition</b>	<b>灯光位置</b>
+<b>lights_mask</b>	<b>灯光遮罩</b>
+<b>line_color</b>	<b>线条颜色</b>
+<b>linecolor</b>	<b>线条颜色</b>
+<b>linewidth</b>	<b>线条宽度</b>
+<b>link_knob_arrow_color</b>	<b>参数链接箭头颜色</b>
+<b>link_knob_arrows</b>	<b>参数链接箭头</b>
+<b>link_node_arrow_color</b>	<b>节点链接箭头颜色</b>
+<b>link_node_arrows</b>	<b>节点链接箭头</b>
+<b>load_first_selected</b>	<b>加载首个选中项</b>
+<b>local_parentxform_options</b>	<b>局部父级变换选项</b>
+<b>local_xform_options</b>	<b>局部变换选项</b>
+<b>localizationCompletedColor</b>	<b>本地化完成颜色</b>
+<b>localizationOutdatedColor</b>	<b>本地化过期颜色</b>
+<b>localizationPriority</b>	<b>本地化优先级</b>
+<b>localizationProgressColor</b>	<b>本地化进度颜色</b>
+<b>locator_use_light_for_fill_color</b>	<b>定位器使用灯光填充色</b>
+<b>look_axis</b>	<b>朝向轴</b>
+<b>lowCut</b>	<b>低频截止</b>
+<b>lower_limit</b>	<b>下限</b>
+<b>major_radius</b>	<b>主半径</b>
+<b>manualOverride</b>	<b>手动覆盖设置</b>
+<b>markcenter</b>	<b>标记中心</b>
+<b>maskChannelInput</b>	<b>遮罩通道输入</b>
+<b>mask_blur</b>	<b>遮罩模糊</b>
+<b>maskedgedetect</b>	<b>遮罩边缘检测</b>
+<b>maskemboss</b>	<b>遮罩浮雕</b>
+<b>maskgrain</b>	<b>遮罩颗粒</b>
+<b>maskinvert</b>	<b>反转遮罩</b>
+<b>material_color</b>	<b>材质颜色</b>
+<b>material_density</b>	<b>材质密度</b>
+<b>material_diffuse</b>	<b>材质漫反射</b>
+<b>material_emission</b>	<b>材质自发光</b>
+<b>material_group</b>	<b>材质组</b>
+<b>material_metallic</b>	<b>材质金属度</b>
+<b>material_options_group</b>	<b>材质选项</b>
+<b>material_roughness</b>	<b>材质粗糙度</b>
+<b>material_specular</b>	<b>材质镜面反射</b>
+<b>maxBlur</b>	<b>最大模糊</b>
+<b>maxSpeed</b>	<b>最大速度</b>
+<b>max_age</b>	<b>最大年龄</b>
+<b>max_distance</b>	<b>最大距离</b>
+<b>max_shininess</b>	<b>最大光泽度</b>
+<b>max_value</b>	<b>最大值</b>
+<b>maxdefocus</b>	<b>最大散焦</b>
+<b>maxlumapixvalue</b>	<b>最大亮度像素值</b>
+<b>memopt</b>	<b>内存优化</b>
+<b>mesh_attributes_group</b>	<b>网格属性</b>
+<b>mesh_topology</b>	<b>网格拓扑</b>
+<b>metadatafilter</b>	<b>元数据过滤器</b>
+<b>metadatafilterMode</b>	<b>元数据过滤模式</b>
+<b>metadatafiltermode</b>	<b>元数据过滤模式</b>
+<b>metafps</b>	<b>元数据帧率</b>
+<b>midtones.contrast</b>	<b>中间调对比度</b>
+<b>midtones.gain</b>	<b>中间调增益</b>
+<b>midtones.gamma</b>	<b>中间调伽马</b>
+<b>midtones.offset</b>	<b>中间调偏移</b>
+<b>midtones.saturation</b>	<b>中间调饱和度</b>
+<b>midtones_gain</b>	<b>中间调增益</b>
+<b>midtones_gamma</b>	<b>中间调伽马</b>
+<b>midtones_offset</b>	<b>中间调偏移</b>
+<b>min_age</b>	<b>最小年龄</b>
+<b>min_shininess</b>	<b>最小光泽度</b>
+<b>min_value</b>	<b>最小值</b>
+<b>min_visibility</b>	<b>最小可见度</b>
+<b>mindefocus</b>	<b>最小散焦</b>
+<b>minlumapixvalue</b>	<b>最小亮度像素值</b>
+<b>minor_radius</b>	<b>次半径</b>
+<b>minshadow</b>	<b>最小阴影</b>
+<b>mirrorCols</b>	<b>镜像列</b>
+<b>mirrorRows</b>	<b>镜像行</b>
+<b>motionblur_group</b>	<b>运动模糊</b>
+<b>mult_brightness</b>	<b>亮度倍率</b>
+<b>mult_brightness_seed</b>	<b>亮度随机种子</b>
+<b>mult_color</b>	<b>颜色倍率</b>
+<b>mult_color_seed</b>	<b>颜色随机种子</b>
+<b>mult_flattening</b>	<b>扁平化倍率</b>
+<b>mult_flattening_seed</b>	<b>扁平化随机种子</b>
+<b>mult_offset_seed</b>	<b>偏移随机种子</b>
+<b>mult_rotate</b>	<b>旋转倍率</b>
+<b>mult_rotate_seed</b>	<b>旋转随机种子</b>
+<b>mult_size</b>	<b>尺寸倍率</b>
+<b>mult_size_seed</b>	<b>尺寸随机种子</b>
+<b>mult_visibility</b>	<b>可见度倍率</b>
+<b>mult_visibility_seed</b>	<b>可见度随机种子</b>
+<b>noCameraTranslate</b>	<b>禁用相机平移</b>
+<b>normalize_x</b>	<b>归一化 X</b>
+<b>note_font</b>	<b>注释字体</b>
+<b>note_font_color</b>	<b>注释字体颜色</b>
+<b>note_font_size</b>	<b>注释字号</b>
+<b>numpixels</b>	<b>像素数量</b>
+<b>objects_mask</b>	<b>对象遮罩</b>
+<b>ocio_config_error_knob</b>	<b>OCIO 配置错误</b>
+<b>offsetxy</b>	<b>XY 偏移</b>
+<b>opacityChannel</b>	<b>不透明度通道</b>
+<b>optype</b>	<b>操作类型</b>
+<b>out.end</b>	<b>输出结束</b>
+<b>out.start</b>	<b>输出开始</b>
+<b>outer_radius</b>	<b>外半径</b>
+<b>outputBottomLeft</b>	<b>输出左下角</b>
+<b>outputBottomRight</b>	<b>输出右下角</b>
+<b>outputFile</b>	<b>输出文件</b>
+<b>outputFormat</b>	<b>输出格式</b>
+<b>outputGroup</b>	<b>输出组</b>
+<b>outputTopLeft</b>	<b>输出左上角</b>
+<b>outputTopRight</b>	<b>输出右上角</b>
+<b>output_matrix_options</b>	<b>输出矩阵选项</b>
+<b>output_shader_vectors</b>	<b>输出着色器向量</b>
+<b>parallel_falloff</b>	<b>平行衰减</b>
+<b>path_mask</b>	<b>路径遮罩</b>
+<b>path_mask_group</b>	<b>路径遮罩组</b>
+<b>pause_caching_in_background</b>	<b>后台暂停缓存</b>
+<b>pickerAddText</b>	<b>取样器添加文字</b>
+<b>pickerRemoveText</b>	<b>取样器移除文字</b>
+<b>pivot_rotate</b>	<b>枢轴旋转</b>
+<b>pivot_translate</b>	<b>枢轴平移</b>
+<b>pixeloffset</b>	<b>像素偏移</b>
+<b>planeBottomLeft</b>	<b>平面左下角</b>
+<b>planeBottomRight</b>	<b>平面右下角</b>
+<b>planeTopLeft</b>	<b>平面左上角</b>
+<b>planeTopRight</b>	<b>平面右上角</b>
+<b>point2d</b>	<b>二维点（point2d）</b>
+<b>point_a</b>	<b>点 A</b>
+<b>point_b</b>	<b>点 B</b>
+<b>point_c</b>	<b>点 C</b>
+<b>point_value</b>	<b>点值</b>
+<b>power_bias</b>	<b>幂偏置</b>
+<b>pre_blur</b>	<b>预模糊</b>
+<b>preserve_center</b>	<b>保留中心</b>
+<b>previewTexture</b>	<b>预览纹理</b>
+<b>preview_group</b>	<b>预览组</b>
+<b>primitive_attributes_group</b>	<b>图元属性</b>
+<b>processed_rows</b>	<b>已处理行数</b>
+<b>profileCurve</b>	<b>特征曲线</b>
+<b>projectPath</b>	<b>工程路径</b>
+<b>project_directory</b>	<b>工程目录</b>
+<b>project_on</b>	<b>投影目标</b>
+<b>python_source</b>	<b>Python 源代码</b>
+<b>rad_softness</b>	<b>径向柔化</b>
+<b>radial_falloff</b>	<b>径向衰减</b>
+<b>radial_size</b>	<b>径向尺寸</b>
+<b>random_broken_holes</b>	<b>随机断裂孔洞</b>
+<b>random_broken_start</b>	<b>随机断裂起点</b>
+<b>random_thick</b>	<b>随机厚度</b>
+<b>range_first</b>	<b>范围起始帧</b>
+<b>range_last</b>	<b>范围结束帧</b>
+<b>ray_falloff</b>	<b>光线衰减</b>
+<b>ray_options_group</b>	<b>光线选项</b>
+<b>raylength</b>	<b>光线长度</b>
+<b>raymarch_iterations</b>	<b>光线步进迭代次数</b>
+<b>raymarch_step</b>	<b>光线步进步长</b>
+<b>receive_shadow</b>	<b>接收阴影</b>
+<b>redStars</b>	<b>红色星体</b>
+<b>red_size</b>	<b>红色尺寸</b>
+<b>red_weight</b>	<b>红色权重</b>
+<b>ref_prim_path</b>	<b>参考图元路径</b>
+<b>reference_frame</b>	<b>参考帧</b>
+<b>refine_options</b>	<b>优化选项</b>
+<b>reflection_tint</b>	<b>反射色调</b>
+<b>reflection_value</b>	<b>反射值</b>
+<b>refraction_index</b>	<b>折射率</b>
+<b>refraction_value</b>	<b>折射值</b>
+<b>region_invert</b>	<b>反转区域</b>
+<b>relative_rotation</b>	<b>相对旋转</b>
+<b>relighting_group</b>	<b>重新打光</b>
+<b>reloadConfig</b>	<b>重新加载配置</b>
+<b>remove_from_beauty</b>	<b>从主渲染中移除</b>
+<b>renderProgress</b>	<b>渲染进度</b>
+<b>render_mode</b>	<b>渲染模式</b>
+<b>render_order</b>	<b>渲染顺序</b>
+<b>renderer_settings</b>	<b>渲染器设置</b>
+<b>replacerange</b>	<b>替换范围</b>
+<b>reset_handles</b>	<b>重置控制柄</b>
+<b>reset_selected</b>	<b>重置所选项</b>
+<b>reset_shape</b>	<b>重置形状</b>
+<b>reset_src_shape</b>	<b>重置源形状</b>
+<b>reset_tangents</b>	<b>重置切线</b>
+<b>retimedChannels</b>	<b>变速通道</b>
+<b>reverse_input</b>	<b>反转输入</b>
+<b>reverse_transform</b>	<b>反向变换</b>
+<b>rot_order</b>	<b>旋转顺序</b>
+<b>rotate_x</b>	<b>X 轴旋转</b>
+<b>rotate_y</b>	<b>Y 轴旋转</b>
+<b>rotate_z</b>	<b>Z 轴旋转</b>
+<b>rotation_factor</b>	<b>旋转系数</b>
+<b>rotation_offset</b>	<b>旋转偏移</b>
+<b>roughChannel</b>	<b>粗糙度通道</b>
+<b>roworder</b>	<b>行顺序</b>
+<b>runTable</b>	<b>运行记录表</b>
+<b>sampling_group</b>	<b>采样组</b>
+<b>satreset</b>	<b>重置饱和度</b>
+<b>satrolloffrange</b>	<b>饱和度滚降范围</b>
+<b>scalar_value</b>	<b>标量值</b>
+<b>scale_factor</b>	<b>缩放系数</b>
+<b>scale_offset</b>	<b>缩放偏移</b>
+<b>scanline_render_options</b>	<b>扫描线渲染选项</b>
+<b>scene_mask_group</b>	<b>场景遮罩组</b>
+<b>scene_masks</b>	<b>场景遮罩</b>
+<b>schema_name</b>	<b>模式名称</b>
+<b>scopesBlackpoint</b>	<b>示波器黑点</b>
+<b>scopesWhitepoint</b>	<b>示波器白点</b>
+<b>screen_type</b>	<b>屏幕类型</b>
+<b>scriptEditorClearOnSuccess</b>	<b>执行成功后清空脚本编辑器</b>
+<b>select_bbox</b>	<b>选择边界框</b>
+<b>selected_fill_color</b>	<b>选中项填充色</b>
+<b>selected_line_color</b>	<b>选中项线条颜色</b>
+<b>selection_color</b>	<b>选择颜色</b>
+<b>separate_faces</b>	<b>分离面</b>
+<b>sequence_group</b>	<b>序列组</b>
+<b>serverVersionText</b>	<b>服务器版本文字</b>
+<b>set_bbox</b>	<b>设置边界框</b>
+<b>setbrightness</b>	<b>设置亮度</b>
+<b>setsaturation</b>	<b>设置饱和度</b>
+<b>shader_file</b>	<b>着色器文件</b>
+<b>shadow_override</b>	<b>阴影覆盖设置</b>
+<b>shadow_softness</b>	<b>阴影柔度</b>
+<b>shadows.contrast</b>	<b>阴影对比度</b>
+<b>shadows.gain</b>	<b>阴影增益</b>
+<b>shadows.gamma</b>	<b>阴影伽马</b>
+<b>shadows.offset</b>	<b>阴影偏移</b>
+<b>shadows.saturation</b>	<b>阴影饱和度</b>
+<b>shadows_gain</b>	<b>阴影增益</b>
+<b>shadows_gamma</b>	<b>阴影伽马</b>
+<b>shadows_offset</b>	<b>阴影偏移</b>
+<b>sheen_options</b>	<b>绒光选项</b>
+<b>showGeometry</b>	<b>显示几何体</b>
+<b>showLayerNames</b>	<b>显示图层名称</b>
+<b>show_all_curves</b>	<b>显示所有曲线</b>
+<b>show_destination</b>	<b>显示目标</b>
+<b>show_source</b>	<b>显示来源</b>
+<b>showboth</b>	<b>同时显示两者</b>
+<b>shownmetadata</b>	<b>显示的元数据</b>
+<b>shutter_group</b>	<b>快门</b>
+<b>shuttercustomoffset</b>	<b>快门自定义偏移</b>
+<b>skewX</b>	<b>X 轴错切</b>
+<b>skewY</b>	<b>Y 轴错切</b>
+<b>snap_menu</b>	<b>吸附菜单</b>
+<b>source_black_outside</b>	<b>源图像外部置黑</b>
+<b>source_prim_path</b>	<b>源图元路径</b>
+<b>sparkle_crawl</b>	<b>闪烁游动</b>
+<b>sparks</b>	<b>火花</b>
+<b>sparks_angle</b>	<b>火花角度</b>
+<b>sparks_direction</b>	<b>火花方向</b>
+<b>specular_options</b>	<b>镜面反射选项</b>
+<b>splat_render_options</b>	<b>泼溅渲染选项</b>
+<b>splats_mask</b>	<b>泼溅遮罩</b>
+<b>splitinputs</b>	<b>拆分输入</b>
+<b>src_color</b>	<b>源颜色</b>
+<b>src_use_bbox</b>	<b>源使用边界框</b>
+<b>starFile</b>	<b>星体文件</b>
+<b>stereoScan</b>	<b>立体扫描</b>
+<b>stereoViewsInputSplitting</b>	<b>拆分立体视图输入</b>
+<b>stereo_offset</b>	<b>立体偏移</b>
+<b>subsurface_options</b>	<b>次表面选项</b>
+<b>surface_aovs_group</b>	<b>表面 AOV 组</b>
+<b>tabMenuClearFavorites</b>	<b>清空 Tab 菜单收藏</b>
+<b>tabMenuClearWeighting</b>	<b>清空 Tab 菜单权重</b>
+<b>tabMenuFavorites</b>	<b>Tab 菜单收藏</b>
+<b>tabMenuWeighting</b>	<b>Tab 菜单权重</b>
+<b>tangential_falloff</b>	<b>切向衰减</b>
+<b>thin_film_options</b>	<b>薄膜选项</b>
+<b>time_offset</b>	<b>时间偏移</b>
+<b>top_left_draw_position</b>	<b>左上角绘制位置</b>
+<b>top_radius</b>	<b>顶部半径</b>
+<b>total_rows</b>	<b>总行数</b>
+<b>trackStart</b>	<b>跟踪开始</b>
+<b>trackStop</b>	<b>跟踪停止</b>
+<b>track_color</b>	<b>跟踪点颜色</b>
+<b>track_type</b>	<b>跟踪类型</b>
+<b>transform_field</b>	<b>变换场</b>
+<b>transform_grid</b>	<b>变换网格</b>
+<b>transform_values</b>	<b>变换数值</b>
+<b>transmission_options</b>	<b>透射选项</b>
+<b>transmission_tint</b>	<b>透射色调</b>
+<b>triangle_thick</b>	<b>三角形厚度</b>
+<b>u_extent</b>	<b>U 范围</b>
+<b>u_invert</b>	<b>反转 U</b>
+<b>u_scale</b>	<b>U 缩放</b>
+<b>uniform_scale</b>	<b>统一缩放</b>
+<b>unique_rows</b>	<b>不重复行数</b>
+<b>upAxis</b>	<b>向上轴</b>
+<b>updateLocalization</b>	<b>更新本地化</b>
+<b>upper_limit</b>	<b>上限</b>
+<b>usd_source</b>	<b>USD 来源</b>
+<b>useFrame</b>	<b>使用帧</b>
+<b>useParallelDataFetch</b>	<b>并行获取数据</b>
+<b>use_alpha</b>	<b>使用 Alpha</b>
+<b>useconstant</b>	<b>使用常量</b>
+<b>uv_attrib_name</b>	<b>UV 属性名称</b>
+<b>uvw_attrib_name</b>	<b>UVW 属性名称</b>
+<b>v_extent</b>	<b>V 范围</b>
+<b>v_invert</b>	<b>反转 V</b>
+<b>v_scale</b>	<b>V 缩放</b>
+<b>velocityMatchRate</b>	<b>速度匹配速率</b>
+<b>vertexList</b>	<b>顶点列表</b>
+<b>vertex_eyedropper</b>	<b>顶点取样器</b>
+<b>view1</b>	<b>视图 1</b>
+<b>view2</b>	<b>视图 2</b>
+<b>view_source</b>	<b>视图来源</b>
+<b>viewer_AB_wipe_mode</b>	<b>查看器 A/B 擦除模式</b>
+<b>viewer_bg_color</b>	<b>查看器背景颜色</b>
+<b>viewer_bg_color_3D</b>	<b>三维查看器背景颜色</b>
+<b>viewer_fg_color</b>	<b>查看器前景颜色</b>
+<b>viewer_fg_color_3D</b>	<b>三维查看器前景颜色</b>
+<b>viewer_min_sel_color_3D</b>	<b>三维查看器最小选择颜色</b>
+<b>viewer_sel_color_3D</b>	<b>三维查看器选择颜色</b>
+<b>viewsPresets</b>	<b>视图预设</b>
+<b>views_button</b>	<b>视图按钮</b>
+<b>views_colours</b>	<b>视图颜色</b>
+<b>vismask</b>	<b>可见性遮罩</b>
+<b>vismask_size</b>	<b>可见性遮罩尺寸</b>
+<b>visualizations_group</b>	<b>可视化组</b>
+<b>visualize_confidence</b>	<b>显示置信度</b>
+<b>volume_end_color</b>	<b>体积末端颜色</b>
+<b>voxel_size</b>	<b>体素大小</b>
+<b>warningInput</b>	<b>输入警告</b>
+<b>warningOutput</b>	<b>输出警告</b>
+<b>windowScale</b>	<b>窗口缩放</b>
+<b>windowTranslate</b>	<b>窗口平移</b>
+<b>window_group</b>	<b>窗口组</b>
+<b>writeEnable</b>	<b>启用写入</b>
+<b>x_axis</b>	<b>X 轴</b>
+<b>x_offset</b>	<b>X 偏移</b>
+<b>x_size</b>	<b>X 尺寸</b>
+<b>xcells</b>	<b>X 单元数</b>
+<b>xform_order</b>	<b>变换顺序</b>
+<b>y_axis</b>	<b>Y 轴</b>
+<b>y_offset</b>	<b>Y 偏移</b>
+<b>y_size</b>	<b>Y 尺寸</b>
+<b>ycells</b>	<b>Y 单元数</b>
+<b>z_axis</b>	<b>Z 轴</b>
+<b>zcells</b>	<b>Z 单元数</b>
+<b>zchannel</b>	<b>Z 通道</b>
+<b>zdepthstepthresh</b>	<b>Z 深度步长阈值</b>
+<b>zoomMagnification_1</b>	<b>缩放倍率 1</b>
+<b>zoomMagnification_Tracker</b>	<b>跟踪器缩放倍率</b>
+<b>zoomWindowGroupKnob</b>	<b>缩放窗口组</b>
+<b>zoomWindowWHSize_1</b>	<b>缩放窗口宽高 1</b>
+<b>zoomWindowWHSize_Tracker</b>	<b>跟踪器缩放窗口宽高</b>
+<b>zoom_magnification</b>	<b>缩放倍率</b>
+<b>zoom_magnification_frame</b>	<b>帧缩放倍率</b>
+<b>zoom_magnification_keyframes</b>	<b>关键帧缩放倍率</b>
+<b>zoom_magnification_ref</b>	<b>参考缩放倍率</b>
+<b>zoom_window_wh_size</b>	<b>缩放窗口宽高</b>
+<b>zoom_window_wh_size_frame</b>	<b>帧缩放窗口宽高</b>
+<b>zoom_window_wh_size_keyframes</b>	<b>关键帧缩放窗口宽高</b>
+<b>zoom_window_wh_size_ref</b>	<b>参考缩放窗口宽高</b>

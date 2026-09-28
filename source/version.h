@@ -1,0 +1,3 @@
+#pragma once
+#define NUKE_CHINESE_VERSION "1.0.0"
+#define NUKE_CHINESE_FILE_VERSION 1,0,0,0

@@ -1,0 +1,90 @@
+add a new frame range.	添加新的帧范围。
+alpha none	无 Alpha
+always - always use the proxy file	始终——始终使用代理文件
+animation failed	动画操作失败
+animation not found.	未找到动画。
+animation selected	所选动画
+apply override	应用覆盖设置
+apply through alpha	通过 Alpha 应用
+apply user preset	应用用户预设
+audio device	音频设备
+audio sample	音频采样
+automatically rescan versions when moving off end of the version list	移出版本列表末尾时自动重新扫描版本
+cache objects	缓存对象
+can't paste data with multiple layers selected	选择多个图层时无法粘贴数据
+cannot clear script whilst executing	执行期间无法清空脚本
+clear comp Viewer cache when application goes to the background	应用程序进入后台时清空合成查看器缓存
+clear timeline Viewer cache when the application goes to the background	应用程序进入后台时清空时间线查看器缓存
+clip reformat	片段格式调整
+clip warning	片段警告
+clone node	克隆节点
+collapse selection	收起所选项
+copy the attributes of all selected strokes at this frame to the clipboard	将当前帧所有选中笔划的属性复制到剪贴板
+copy the attributes of all selected strokes at this frame to the clipboard and delete all current keys	将当前帧所有选中笔划的属性复制到剪贴板，并删除当前所有关键帧
+copy the shape of all selected strokes at this frame to the clipboard	将当前帧所有选中笔划的形状复制到剪贴板
+copy the shape of all selected strokes at this frame to the clipboard and delete all current keys	将当前帧所有选中笔划的形状复制到剪贴板，并删除当前所有关键帧
+correlate selected strokes from other view from the disparity map	使用视差图匹配另一视图中的选中笔划
+correlate selected strokes from other view with ocula	使用 Ocula 匹配另一视图中的选中笔划
+default text color	默认文本颜色
+delete selected strokes	删除选中笔划
+delete user knob	删除用户参数
+disable audio	禁用音频
+downsize proxy:	缩小代理：
+drop frame	丢帧
+enable bit depth selection	启用位深选择
+enable per-player cache bar display	为各播放器显示缓存条
+enable viewer transform	启用查看器变换
+excluded from planar track	从平面跟踪中排除
+execute script in terminal	在终端中执行脚本
+execute the script (rather than edit it)	执行脚本（而非编辑脚本）
+existing sequences will still be linked to the original .nk script.	现有序列仍将链接到原始 .nk 脚本。
+expand selection	展开所选项
+found new version	找到新版本
+frame server render timeout	帧服务器渲染超时
+frame specification	帧定义
+full frame processing	全帧处理
+image browser:	图像浏览器：
+improve speed of Blink-based soft effects in the Timeline	提高时间线中基于 Blink 的软效果处理速度
+included in planar track	包含在平面跟踪中
+invalid render mode, reverting to default	渲染模式无效，正在恢复默认模式
+invalid viewer window!	查看器窗口无效！
+invalid viewer!	查看器无效！
+less than two nodes selected	选中的节点不足两个
+mask blend by alpha	按 Alpha 遮罩混合
+move all selected strokes one position down in the list	将所有选中笔划在列表中下移一位
+move all selected strokes one position up in the list	将所有选中笔划在列表中上移一位
+move all selected strokes to the bottom of the list	将所有选中笔划移到列表底部
+move all selected strokes to the top of the list	将所有选中笔划移到列表顶部
+no root node	没有根节点
+no selected nodes?	没有选中的节点？
+node %s already exists	节点 %s 已存在
+node does not exist	节点不存在
+node does not produce an image	节点不生成图像
+node has no inputs	节点没有输入
+out of frame range	超出帧范围
+out of range, must be within the effect's timeline range	超出范围，必须位于效果的时间线范围内
+output video frame	输出视频帧
+paste all stroke attributes from the clipboard to the selected strokes at this frame and mark them as keyframes	将剪贴板中的所有笔划属性粘贴到当前帧的选中笔划，并标记为关键帧
+paste all stroke shapes from the clipboard to the selected strokes at this frame and mark them as keyframes	将剪贴板中的所有笔划形状粘贴到当前帧的选中笔划，并标记为关键帧
+pause comp Viewer when application goes to the background	应用程序进入后台时暂停合成查看器
+pause timeline Viewer when the application goes to the background	应用程序进入后台时暂停时间线查看器
+planar-track this shape (bkwd)...	向后平面跟踪此形状...
+planar-track this shape (fwd)...	向前平面跟踪此形状...
+planar-track this shape...	平面跟踪此形状...
+script browser:	脚本浏览器：
+select track	选择轨道
+show paged-out frames in cache bar	在缓存条中显示换出的帧
+start background renders on Comp save, Comp version change	保存合成或更改合成版本时启动后台渲染
+stroke will be visible from frame 0 up until now	笔划从第 0 帧到当前帧均可见
+stroke will only be visible in this frame	笔划仅在当前帧可见
+time until next frame (ms)	距离下一帧的时间（毫秒）
+turn on proxy mode (use -f to force full size)	开启代理模式（使用 -f 强制完整尺寸）
+unable to find non-user knob presets	无法找到非用户参数预设
+unable to find user knob presets	无法找到用户参数预设
+unsupported frame specification	不支持的帧定义
+use single frame	使用单帧
+viewer is not valid	查看器无效
+will be saved as an encrypted .nkind script.	将保存为加密的 .nkind 脚本。
+will be saved as an encrypted .nknc script.	将保存为加密的 .nknc 脚本。
+wrong animation command	动画命令错误
+zero-area image	图像面积为零

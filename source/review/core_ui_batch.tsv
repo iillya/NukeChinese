@@ -1,0 +1,342 @@
+Add Annotation Note	添加批注说明
+Add Audio Track	添加音频轨道
+Add Column	添加列
+Add Column...	添加列...
+Add Comment To the Annotation	为批注添加注释
+Add Correspondence Point	添加对应点
+Add Effect	添加效果
+Add Ellipse	添加椭圆
+Add Items	添加项目
+Add New Type	添加新类型
+Add Node to Export Structure	向导出结构添加节点
+Add Or Edit Expression	添加或编辑表达式
+Add Paint Stroke	添加绘制笔划
+Add Rectangle	添加矩形
+Add Sub Track Item	添加子轨道项目
+Add Text Annotation	添加文字批注
+Add Track Item	添加轨道项目
+Add User Knob	添加用户控件
+Add Video Track	添加视频轨道
+Add a favorite for the current directory.	将当前目录添加到收藏夹。
+Add a new group layer under the selected item's parent	在所选项目的父级下添加分组图层
+Add a note to this annotation...	为此批注添加说明...
+Add media	添加媒体
+Add new preset for the selected processor type	为所选处理器类型添加预设
+Add new row	添加行
+Apply override value to LiveGroup	将覆盖值应用到 LiveGroup
+Apply override values to LiveGroup	将覆盖值应用到 LiveGroup
+Cancel all unfinished timeline disk cache renders?	取消所有尚未完成的时间线磁盘缓存渲染？
+Choose Settings	选择设置
+Choose a file to import a sequence from	选择用于导入序列的文件
+Choose a script file	选择脚本文件
+Choose an OTIO file to import a sequence from	选择用于导入序列的 OTIO 文件
+Choose clip to use as a reference	选择参考片段
+Choose directory	选择目录
+Choose directory to import	选择要导入的目录
+Choose directory to search for media	选择搜索媒体的目录
+Choose files to import	选择要导入的文件
+Choose files to import tracks from	选择用于导入轨道的文件
+Choose the display format for times from this item.	选择此项目的时间显示格式。
+Choose the selected item and close.	选择当前项目并关闭。
+Choose whether to keep frame numbers or timecodes.	选择保留帧编号还是时间码。
+Choose which channels to capture profile data for.	选择要采集性能分析数据的通道。
+Clear Active Overrides	清除激活状态覆盖
+Clear Active Overrides:	清除激活状态覆盖：
+Clear All Overrides	清除所有覆盖
+Clear All Overrides:	清除所有覆盖：
+Clear Audio Cache	清除音频缓存
+Clear Audio Waveform Cache	清除音频波形缓存
+Clear Backward	向后清除
+Clear Complete	全部清除
+Clear Contact Sheet	清空联系表
+Clear Forward	向前清除
+Clear Menu	清空菜单
+Clear Payload Overrides	清除载荷覆盖
+Clear Payload Overrides:	清除载荷覆盖：
+Clear Query	清空查询
+Clear Query:	清空查询：
+Clear Range	清除范围
+Clear Selected Shot Ranges	清除所选镜头范围
+Clear Sequence	清除序列
+Clear Sequence Range	清除序列范围
+Clear Shared	清除共享缓存
+Clear Unused	清除未使用项
+Clear Unused Files	清除未使用文件
+Clear Visibility Overrides	清除可见性覆盖
+Clear Visibility Overrides:	清除可见性覆盖：
+Clear script entry history?	清空脚本输入历史？
+Clear the Asset cache.	清除资源缓存。
+Clear the Blink cache for all devices.	清除所有设备的 Blink 缓存。
+Clear the Contact Sheet. This is not undoable. Shift+R	清空联系表。此操作无法撤销。Shift+R
+Clear the RAM cache of all files.	清除所有文件的内存缓存。
+Clear the disk cache of all files.	清除所有文件的磁盘缓存。
+Close Curve Tool	关闭曲线工具
+Close the current tab	关闭当前标签页
+Close without selecting anything.	不选择任何项目并关闭。
+Copy All	全部复制
+Copy Cut Attribute Buffer	复制剪切属性缓冲区
+Copy Value	复制值
+Copy minidump path to the clipboard	将小型转储文件路径复制到剪贴板
+Copy the uploaded report ID to the clipboard	将已上传报告的 ID 复制到剪贴板
+Create Bin:	创建素材箱：
+Create Clip Version	创建片段版本
+Create New Annotation	创建批注
+Create User Knob	创建用户控件
+Create a new directory here.	在此创建目录。
+Create all-in-one node	创建一体化节点
+Create camera [3D Classic]	创建相机［经典 3D］
+Create camera [3D]	创建相机［3D］
+Create extra views:	创建附加视图：
+Create parents as separate nodes	将父级创建为独立节点
+Delete Drawings	删除绘图
+Delete Report	删除报告
+Delete Track	删除轨道
+Delete Unused Cached Data	删除未使用的缓存数据
+Delete Unused Localized Files	删除未使用的本地化文件
+Delete pending crash report	删除待处理的崩溃报告
+Delete selected preset	删除所选预设
+Delete selected rows	删除所选行
+Delete the selected favorite.	删除所选收藏项。
+Delete view named '%1'?	删除名为“%1”的视图？
+Disable Items	禁用项目
+Disable Mask Blend	禁用遮罩混合
+Disable Soft Trims on Clips	禁用片段软修剪
+Disable Track	禁用轨道
+Disable Track Blend	禁用轨道混合
+Disable Track Blend Mask	禁用轨道混合遮罩
+Disable the Hiero Player as a single instance feature.	禁用 Hiero Player 的单实例功能。
+Edit Annotation Comment	编辑批注注释
+Edit Event	编辑事件
+Edit Format	编辑格式
+Edit Sequence Properties	编辑序列属性
+Edit Settings	编辑设置
+Edit Source Duration	编辑源时长
+Edit Source In	编辑源入点
+Edit Source Out	编辑源出点
+Edit Timeline Duration	编辑时间线时长
+Edit Timeline In	编辑时间线入点
+Edit Timeline Out	编辑时间线出点
+Edit Worspace Details	编辑工作区详情
+Edit favorite	编辑收藏项
+Edit format	编辑格式
+Edit help	编辑帮助
+Edit link	编辑链接
+Edit the selected favorite.	编辑所选收藏项。
+Enable Input Process	启用输入处理
+Enable Item	启用项目
+Enable Items	启用项目
+Enable Mask Blend	启用遮罩混合
+Enable Masking	启用遮罩
+Enable Track Blend	启用轨道混合
+Enable Track Blend Mask	启用轨道混合遮罩
+Enable Wipe	启用划像对比
+Enable handles in the viewer to change the pen pressure.	启用查看器中的控制柄以调整笔压。
+Export Queue	导出队列
+Export Structure:	导出结构：
+Export Task Error	导出任务错误
+Export Task Warning	导出任务警告
+Export items must be from the same project.	导出项目必须来自同一工程。
+Hide Empty Tracks	隐藏空轨道
+Import Additional Tracks	导入附加轨道
+Import Files	导入文件
+Import OTIO	导入 OTIO
+Import Scene Graph	导入场景图
+Import Timeline	导入时间线
+Import Track	导入轨道
+Import finished.  Some media files could not be opened.	导入完成。部分媒体文件无法打开。
+Load Prim	加载图元
+Load Prim:	加载图元：
+Load error	加载错误
+Load events file	加载事件文件
+Match All Criteria	匹配所有条件
+Match Any Criteria	匹配任一条件
+Match Media	匹配媒体
+Move Clips	移动片段
+Move Item	移动项目
+Move Items to New Bin	将项目移至新素材箱
+Move Objects	移动对象
+Move Track Items	移动轨道项目
+Move TrackItems	移动轨道项目
+Move User Knob	移动用户控件
+Move destination	移动目标
+Move item	移动项目
+Open Color IO space:	OpenColorIO 空间：
+Open Error Console	打开错误控制台
+Open In > New Nuke Session launches Nuke X	“打开方式 > 新 Nuke 会话”启动 Nuke X
+Open QuickTime Atom Viewer	打开 QuickTime Atom 查看器
+Open Raw View	打开原始视图
+Open Spline	开放样条
+Open result	打开结果
+Open the file in a new Nuke session.	在新的 Nuke 会话中打开文件。
+Open this Sequence in a Contact Sheet. Shift+Q	在联系表中打开此序列。Shift+Q
+Paste Curve Attributes	粘贴曲线属性
+Paste Expression	粘贴表达式
+Paste Tracks	粘贴轨道
+Paste item	粘贴项目
+Paste key	粘贴关键帧
+Refresh Clips	刷新片段
+Remove Annotation Note	移除批注说明
+Remove Audio	移除音频
+Remove Clip Effect	移除片段效果
+Remove Clips	移除片段
+Remove Correspondence Point	移除对应点
+Remove Destination	移除目标
+Remove Edit	移除剪辑点
+Remove Expression	移除表达式
+Remove Feather	移除羽化
+Remove LiveOverride	移除实时覆盖
+Remove Node from Export Structure	从导出结构移除节点
+Remove Space	移除空隙
+Remove Track	移除轨道
+Remove User Knob	移除用户控件
+Remove Video	移除视频
+Remove an annotation from the sequence	从序列移除批注
+Remove attachment	移除附件
+Remove audio	移除音频
+Remove expression	移除表达式
+Remove link	移除链接
+Remove subtrack item	移除子轨道项目
+Remove the selected items in the CurveTreeList	移除曲线树列表中的所选项目
+Remove this attachment from the report.	从报告移除此附件。
+Remove transition	移除转场
+Remove video	移除视频
+Rename Clip	重命名片段
+Rename Curve	重命名曲线
+Rename Shot	重命名镜头
+Rename Track	重命名轨道
+Render All Comp Containers...	渲染所有合成容器...
+Render Comp	渲染合成
+Render Progress Tool	渲染进度工具
+Render Selected Comp Containers...	渲染所选合成容器...
+Render with:	渲染方式：
+Replace Clip...	替换片段...
+Replace Clone	替换克隆
+Replace Paste	替换粘贴
+Replace Workspace	替换工作区
+Replace with full file path string?	替换为完整文件路径字符串？
+Reset keys on all knobs	重置所有控件的关键帧
+Restore autosave file?	恢复自动保存文件？
+Save And Exit	保存并退出
+Save As Player Project...	另存为播放器工程...
+Save Report...	保存报告...
+Save all Local Presets to disk.	将所有本地预设保存到磁盘。
+Save changes to %s before closing?	关闭前保存对 %s 的更改？
+Save changes to '%1' before closing?	关闭前保存对“%1”的更改？
+Save events file	保存事件文件
+Save project	保存工程
+Save succeeded	保存成功
+Save to the selected file or folder.	保存到所选文件或文件夹。
+Save to the selected file.	保存到所选文件。
+Save to the selected folder.	保存到所选文件夹。
+Save window layout %d?	保存窗口布局 %d？
+Select All TrackItems within current sequence.	选择当前序列中的所有轨道项目。
+Select All Tracks Left	选择左侧所有轨道
+Select All Tracks Right	选择右侧所有轨道
+Select All in Track	选择轨道中的全部项目
+Select Feather Points	选择羽化点
+Select Keyword...	选择关键词...
+Select Linked:	选择关联项：
+Select Matching Name:	选择名称匹配项：
+Select Splines	选择样条
+Select Track to Left	选择左侧轨道
+Select Track to Right	选择右侧轨道
+Select all search items	选择所有搜索项目
+Select color channels to display.	选择要显示的颜色通道。
+Select file for exporting profiling results	选择用于导出性能分析结果的文件
+Select file that contains profiling results	选择包含性能分析结果的文件
+Select folder to save per-crash-report folders and data	选择保存各崩溃报告文件夹和数据的目录
+Select media colour transform.	选择媒体颜色变换。
+Select one or more paint strokes	选择一个或多个绘制笔划
+Select the frame rate at which this item should be played.	选择此项目的播放帧率。
+Select the framerate at which this item should be played.	选择此项目的播放帧率。
+Select viewer color transform.	选择查看器颜色变换。
+Select which types of tracks to visualise.	选择要显示的轨道类型。
+Set Annotation Comment Color	设置批注注释颜色
+Set Annotation Comment Created Time	设置批注注释创建时间
+Set Annotation Comment Image Path	设置批注注释图像路径
+Set Annotation Comment Modified Time	设置批注注释修改时间
+Set Annotation Range	设置批注范围
+Set Audio Track Channel	设置音频轨道通道
+Set Blend Mode	设置混合模式
+Set Blend Mode - %1	设置混合模式 - %1
+Set Clip	设置片段
+Set Color Transform	设置颜色变换
+Set Drop Frame	设置丢帧时间码
+Set Framerate	设置帧率
+Set Localization Policy	设置本地化策略
+Set Localization Priority	设置本地化优先级
+Set Media Colour Transform	设置媒体颜色变换
+Set Media Input Transform	设置媒体输入变换
+Set New ROI	设置新的关注区域
+Set Override Flag	设置覆盖标志
+Set Planar Surface to Image	将平面表面适配到图像
+Set Playback Speed	设置播放速度
+Set Prims Active	设置图元激活状态
+Set Prims Active:	设置图元激活状态：
+Set Prims Visible	设置图元可见性
+Set Prims Visible:	设置图元可见性：
+Set Reference Media	设置参考媒体
+Set Sequence Format	设置序列格式
+Set Soft Trims	设置软修剪
+Set Soft Trims Enabled	设置软修剪启用状态
+Set Soft Trims In Time	设置软修剪入点时间
+Set Soft Trims Out Time	设置软修剪出点时间
+Set Soft Trims on Clips	设置片段软修剪
+Set Soft Trims...	设置软修剪...
+Set Source	设置源
+Set Source In	设置源入点
+Set Source Out	设置源出点
+Set Tag Value	设置标签值
+Set Timecode Start	设置起始时间码
+Set Timeline In	设置时间线入点
+Set Timeline Out	设置时间线出点
+Set Times	设置时间
+Set Track View	设置轨道视图
+Set Track Volume	设置轨道音量
+Set Transition Alignment	设置转场对齐方式
+Set Transition Timeline In	设置转场时间线入点
+Set Transition Timeline Out	设置转场时间线出点
+Set Version	设置版本
+Set Volume	设置音量
+Set auto disk cache mode	设置自动磁盘缓存模式
+Set framerate	设置帧率
+Set key on all knobs	为所有控件设置关键帧
+Set knobs to default	将控件恢复默认值
+Set link	设置链接
+Set link from	设置链接来源
+Set project item name	设置工程项目名称
+Set shot Tag filters.	设置镜头标签筛选条件。
+Set the currently selected geometry	设置当前选择的几何体
+Set the layer to display.	设置要显示的图层。
+Set up view for mono	将视图设为单目
+Set volume	设置音量
+Show Background:	显示背景：
+Show Copyright Information	显示版权信息
+Show Defaults	显示默认值
+Show OpenGL info	显示 OpenGL 信息
+Show Targets	显示目标
+Show Timeline Editor	显示时间线编辑器
+Show a preview of the currently selected item.	显示当前所选项目的预览。
+Show frame end marker	显示结束帧标记
+Show manually selected shots.	显示手动选择的镜头。
+Show metadata	显示元数据
+Show or hide the HUD.	显示或隐藏屏幕信息。
+Show pointer on monitor	在监视器上显示指针
+Show shots filtered by tags.	显示按标签筛选的镜头。
+Show the color swatches.	显示色样。
+Show the color wheel.	显示色轮。
+Show the popup to customise the USD stage.	显示用于自定义 USD 场景的弹出窗口。
+Show transitions	显示转场
+Show viewer annotations	显示查看器批注
+Update Smooth	更新平滑
+Update database?	更新数据库？
+A preset with this name already exists. Overwrite?	已存在同名预设。是否覆盖？
+A workspace with the name "%1" already exists. Do you want to replace it?	已存在名为“%1”的工作区。是否替换？
+A built-in workspace with the name "%1" already exists. Do you want to override it? You can revert to the built-in workspace at any time by deleting this new workspace.	已存在名为“%1”的内置工作区。是否覆盖？删除这个新工作区即可随时恢复内置工作区。
+Absolute Timecode	绝对时间码
+Accept best timecode match if no rules match.	没有规则匹配时，接受最佳时间码匹配。
+Activate Selected Only	仅激活所选项
+Activate this option to accept the clip with the best timecode match if none of the rules match.	启用此选项后，若没有规则匹配，将接受时间码匹配最佳的片段。
+Activate this option to prevent matching on clips which do not have overlapping timecode.	启用此选项后，不匹配时间码没有重叠的片段。
+Activate this option to re-match shots that already have media connected.	启用此选项后，重新匹配已连接媒体的镜头。
+Additional uniform blur around shape	形状周围的附加均匀模糊

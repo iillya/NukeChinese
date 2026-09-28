@@ -1,0 +1,32 @@
+{
+  "labels": {
+    "total": 3083,
+    "translated": 2884,
+    "retained": 199,
+    "missing": []
+  },
+  "options": {
+    "total": 2228,
+    "translated": 1585,
+    "retained": 643,
+    "missing": []
+  },
+  "tooltips": {
+    "total": 3551,
+    "translated": 3550,
+    "retained": 1,
+    "missing": []
+  },
+  "menus_and_panels": {
+    "total": 16224,
+    "translated": 15041,
+    "retained": 1183,
+    "missing": []
+  },
+  "gizmo_display": {
+    "total": 298,
+    "translated": 292,
+    "retained": 6,
+    "missing": []
+  }
+}

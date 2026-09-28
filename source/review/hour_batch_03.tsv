@@ -1,0 +1,119 @@
+FOUNDRY LICENSE ERROR REPORT	Foundry 许可证错误报告
+Failed to Localize File	文件本地化失败
+Failed to build valid pattern image pyramid, track aborted.	无法构建有效的图案图像金字塔，跟踪已中止。
+Failed to build valid search image pyramid.	无法构建有效的搜索图像金字塔。
+Failed to build valid search mask image pyramid.	无法构建有效的搜索遮罩图像金字塔。
+Failed to create effect	创建效果失败
+Failed to create export Write node.	创建导出写入节点失败。
+Failed to create link node	创建链接节点失败
+Failed to decode audio...	音频解码失败...
+Failed to delete the file	删除文件失败
+Failed to find file '%%(FileName)%%'	找不到文件“%%(FileName)%%”
+Failed to find video sequence in AAF file	在 AAF 文件中找不到视频序列
+Failed to generate node tree for executing effect	无法生成用于执行效果的节点树
+Failed to get OCIO Colorspace: %s	获取 OCIO 色彩空间失败：%s
+Failed to get frame range:	获取帧范围失败：
+Failed to install one or more licenses	一个或多个许可证安装失败
+Failed to load from script.	从脚本加载失败。
+Failed to load from script: %s.	从脚本加载失败：%s。
+Failed to load group: %s - Infinite loop	加载分组失败：%s - 无限循环
+Failed to open database. Timeline disk caching will be disabled.	无法打开数据库，将禁用时间线磁盘缓存。
+Failed to open file '%1' for writing.	无法打开文件“%1”进行写入。
+Failed to open file for %%(FileOperation)%%, '%%(FileName)%%'	无法打开文件进行 %%(FileOperation)%% 操作：“%%(FileName)%%”
+Failed to open timeline disk cache database.	无法打开时间线磁盘缓存数据库。
+Failed to read file '%%(FileName)%%'	读取文件“%%(FileName)%%”失败
+Failed to save AAF file	保存 AAF 文件失败
+Failed to save crash report meta data to '%1'	无法将崩溃报告元数据保存到“%1”
+Failed to upload crash report, please try again	崩溃报告上传失败，请重试
+Failed to write file '%%(FileName)%%'	写入文件“%%(FileName)%%”失败
+Failed! Invalid item or duration.	失败！项目或时长无效。
+Failed! Not enough handles on track item for requested dissolve.	失败！轨道项目的预留帧不足以创建指定的溶解转场。
+Failed! Track item duration is too small for requested dissolve.	失败！轨道项目时长不足以创建指定的溶解转场。
+Failed! Track items must be adjacent.	失败！轨道项目必须相邻。
+Falloff factor for the blured outside of the shape	形状外部模糊区域的衰减系数
+Family or Style (%s:%s) not available in file %s.	字体系列或样式（%s:%s）在文件 %s 中不可用。
+Fast Start	快速启动
+Feather Point	羽化点
+File '%1' has an invalid extension	文件“%1”的扩展名无效
+File '%1' is not readable	文件“%1”无法读取
+File Header	文件头
+File Path:	文件路径：
+File access permissions are incorrect.	文件访问权限不正确。
+File could not be saved to path:	无法将文件保存到此路径：
+File has unknown format, '%%(FileName)%%'	文件格式未知：“%%(FileName)%%”
+File is not ready	文件尚未就绪
+File name contained a recursive expression	文件名包含递归表达式
+File not found or unsupported file format	文件不存在或格式不受支持
+File not recognized as supported	无法识别为受支持的文件
+Files which could not be opened:	无法打开的文件：
+Film Safe	胶片安全框
+Filter Toggle	切换筛选
+Firmware Version	固件版本
+First frame of sequence	序列第一帧
+First track only	仅第一条轨道
+Flip monitor output	垂直翻转监视器输出
+Flipbook Player	翻页预览播放器
+Float the current tab	浮动当前标签页
+Flop monitor output	水平翻转监视器输出
+Focus All	聚焦全部
+Focus Selection	聚焦所选项
+Focus distance is set in the Camera, in the Projection tab.	对焦距离在相机节点的“投影”标签页中设置。
+Fold Children	折叠子级
+Fold Children:	折叠子级：
+Fold Depth	折叠深度
+Fold Depth:	折叠深度：
+Fold Parents	折叠父级
+Fold Parents:	折叠父级：
+Fold Prims	折叠图元
+Fold Prims:	折叠图元：
+Font (%s:%s) not available.	字体（%s:%s）不可用。
+For a comprehensive list of shortcuts please refer to the documentation	完整快捷键列表请参阅文档
+For support, please contact support@foundry.com	如需支持，请联系 support@foundry.com
+Force the input to be calculated at full-resolution, not proxy scale.	强制以完整分辨率计算输入，而不使用代理缩放。
+Found invalid data in paste buffer	粘贴缓冲区中存在无效数据
+Found invalid or mixed data in paste buffer	粘贴缓冲区中存在无效或混合数据
+Found unknown clip structure - some clip metadata may be missing	发现未知片段结构，部分片段元数据可能缺失
+Found unknown data element in paste buffer	粘贴缓冲区中存在未知数据元素
+Foundry AAF Importer	Foundry AAF 导入器
+Foundry Application	Foundry 应用程序
+Foundry FCP XML Importer	Foundry FCP XML 导入器
+Foundry FFmpeg Audio Codec	Foundry FFmpeg 音频编解码器
+Foundry Licensing Error	Foundry 许可证错误
+Foundry Native Audio Codec (Linux)	Foundry 原生音频编解码器（Linux）
+Frame Control	帧控制
+Frame range failed to parser: "%s"	帧范围解析失败：“%s”
+Frame range not valid %s	帧范围无效：%s
+Frame range not valid.	帧范围无效。
+Frame range out of index: "%d"	帧范围索引越界：“%d”
+Frame rate to use if it can't be determined from the file.	无法从文件确定帧率时使用的帧率。
+Gamma correction applied after any monitor colorspace conversion, quantization, and dithering for display.	在监视器色彩空间转换、量化和显示抖动之后应用伽马校正。
+Generate team preferences.json	生成团队 preferences.json
+Generated Preferences JSON	生成的偏好设置 JSON
+Generates a team preferences.json file with your entitlement pool name and id.	生成包含授权池名称和 ID 的团队 preferences.json 文件。
+Generating Waveform...	正在生成波形...
+Given file does not exist	指定文件不存在
+Global settings for this script	此脚本的全局设置
+Go back one step in directory history.	返回目录历史中的上一步。
+Go forward one step in directory history.	前进到目录历史中的下一步。
+Go to next keyframe or edit, whichever is nearest. (Alt+Right)	跳至下一个关键帧或剪辑点，以较近者为准。（Alt+Right）
+Go to previous keyframe or edit, whichever is nearest. (Alt+Left)	跳至上一个关键帧或剪辑点，以较近者为准。（Alt+Left）
+Group Output	分组输出
+HSL Polar	HSL 极坐标
+HSL Polar Hexagon	HSL 六边形极坐标
+HSV Polar	HSV 极坐标
+HSV Polar Hexagon	HSV 六边形极坐标
+HUD Overlay	屏幕信息叠加
+HUD tool is not available	屏幕信息工具不可用
+Half waveforms	半波形
+Has Default View	包含默认视图
+Head Mounted Display Audio	头戴式显示设备音频
+Hidden options	隐藏选项
+Hiero encountered a fatal error.  This is most likely due to an unhandled exception.	Hiero 遇到致命错误，可能由未处理的异常引起。
+High frequency Viewer Dithering in screen space	在屏幕空间中对查看器应用高频抖动
+Higher levels provide better visual results but there's a higher performance cost.	级别越高，视觉效果越好，但性能开销也越大。
+Higher values produce sharper, more accurate shadows but use more memory.	值越高，阴影越清晰、准确，但占用更多内存。
+Highlight clones of selected clone(s)	高亮显示所选克隆节点的其他克隆
+Hold for N frames	保持 N 帧
+Holding down Shift will disable the "snap-to" behavior.	按住 Shift 可禁用吸附。
+How to composite this stroke into output image	此笔划合成到输出图像的方式
+How to round fractions to the nearest frame number	小数帧取整到最近帧编号的方式

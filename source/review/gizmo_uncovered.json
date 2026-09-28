@@ -1,0 +1,170 @@
+{
+  "Applies a text burn-in to the media.\n\nUp to 6 pieces of metadata or expressions can be added to the shot.\n\nFor each field the user can:<ul><li>Select one of the preset metadata keys</li><li>Type in another metadata key which is present in the source media</li><li>Type in free text which may contain tcl commands, for example 'Frame: [frame]' would show the current sequence frame number</li></ul>": [
+    "plugins\\BurnIn.gizmo:help"
+  ],
+  "Add random camera shake, including motion blur.": [
+    "plugins\\CameraShake.gizmo:help",
+    "plugins\\CameraShake2.gizmo:help",
+    "plugins\\CameraShake3.gizmo:help"
+  ],
+  "Degrains blue channel by amount specified in size": [
+    "plugins\\DegrainBlue.gizmo:help"
+  ],
+  "Converts an image with a depth pass and camera into a point cloud.": [
+    "plugins\\DepthToPoints.gizmo:help"
+  ],
+  "<b>DropShadow Gizmo</b>\n\nThis gizmo will create a drop shadow for any input image that has an alpha channel <br> with values greater than 0.\n\ninput - the input image to cast the shadow from\n\nbg - the background image the 'input' image and drop shadow will be merged over\n\nOptions include:\n\nenable drop shadow - enable, or disable the drop shadow effect\ninherit input color - shadow color will be the same color as the input image\ncolor - color of the shadow (ignored if 'inherit input color' is active)\nopacity - opacity of the shadow (relative to the 'input' alpha value)\nangle - direction of the shadow (0/360 = left direction)\ndistance - distance of shadow from the 'input' content position \nsoftness - amount the shadow is blurred by \nshrink/expand - erode(-)/dilate(+) the shadow\ninput [merge operation] bg - operation to combine the 'input' and 'bg' inputs:\n\n    'input' => the A input\n    'bg' => the B input": [
+    "plugins\\DropShadow.gizmo:help"
+  ],
+  "Adds synthetic grain. Push \"presets\" to get predefined types of grain, these are the correct size for 2K scans.\n\nYou can also adjust the sliders to match a sample piece of grain. Find a sample with a rather constant background, blur it to remove the grain, and use as input to this. View with a wipe in the viewer so you can make a match. It helps to view and match each of the red, green, blue separately.": [
+    "plugins\\Grain2.gizmo:help"
+  ],
+  "@b;Size": [
+    "plugins\\Grain2.gizmo:l"
+  ],
+  "@b;Irregularity": [
+    "plugins\\Grain2.gizmo:l"
+  ],
+  "@b;Intensity": [
+    "plugins\\Grain2.gizmo:l"
+  ],
+  "@b;Mask": [
+    "plugins\\Grain2.gizmo:l"
+  ],
+  "decouple": [
+    "plugins\\IBK2Gizmo.gizmo:implicit-label"
+  ],
+  "autolevels": [
+    "plugins\\IBK2Gizmo.gizmo:implicit-label"
+  ],
+  "Parameters": [
+    "plugins\\IBKColour.gizmo:implicit-label",
+    "plugins\\IBKColourV3.gizmo:l",
+    "plugins\\IBKEdge.gizmo:implicit-label",
+    "plugins\\IBKGizmo.gizmo:implicit-label",
+    "plugins\\IBKSFill.gizmo:implicit-label"
+  ],
+  "This node provides IBKGizmo a colour reference in which to base its keying algorithm on a per pixel basis.\nThe idea is to remove the foreground image and only leave the shades and hues of the original blue/greenscreen.\nAttach the output of this node to the 'c' input of a default IBKGizmo. Attach the input of this node along with the 'fg' input of the IBKGizmo to the original screen.\nPick which colour your screen type is in both nodes and then while viewing the alpha output from the IBKGizmo lower the darks.b (if a bluescreen - adjust darks.g if a greenscreen) in this node \nuntil you see a change in the garbage area of the matte. Once you see a change then you have gone too far -back off a step. If you are still left with discoloured edges you can use the other colours in the lights and darks to eliminate them. Remember the idea is \nto be left with the original shades of the screen and the foreground blacked out. While swapping between viewing the matte from the IBKGizmo and the rgb output of this IBKColour adjust the other colours \nuntil you see a change in the garbage area of the matte. Simple rule of thumb - if you have a light red discoloured area increase the lights.r - if you have a dark green discoloured area increase darks.g. If your screen does not have a very saturated hue you may still be left\n with areas of discolouration after the above process. The 'erode' slider can help with this - while viewing the rgb output adjust the erode until those areas disappear.\nThe 'patch black' slider allows you to fill in the black areas with screen colour. This is not always necessary but if you see blue squares in your composite increase this value and it'll fix it.\nThe above is the only real workflow for this node - working from the top parameter to the bottom parameter- going back to tweak darks/lights with 'erode' and 'patch black' activated isn't really gonna work.": [
+    "plugins\\IBKColourV3.gizmo:help"
+  ],
+  "range2": [
+    "plugins\\IBKGizmo.gizmo:implicit-label"
+  ],
+  "There are 2 basic approaches to pull a key with IBK. One is to use IBKColour and the C input and the other is to pick a colour which best represents the area you are trying to key.\n\nThe colour weights deal with the hardness of the matte. If you view the output (with screen subtraction ticked on) you will typically see areas where edges have a slight discolouration\ndue to the background not being fully removed from the original plate. This is not spill but a result of the matte being too strong. Lowering one of the weights will correct that particular edge. If it's\na red foreground image with an edge problem bring down the red weight - same idea for the other weight. This may affect other edges so the use of multiple IBKGizmo's with different weights split with KeyMixes is recommended.\n\nThe 'luminance match' feature adds a luminance factor to the keying algorithm which helps to capture transparent areas of the foreground which are brighter than the backing screen. It will also allow you to lessen some of the garbage area noise by bringing down the screen range - \npushing this control too far will also eat into some of your foreground blacks. 'Luminance level' allows you to make the overall effect stronger or weaker.\n\n'autolevels' will perform a colour correction before the image is pulled so that hard edges from a foreground subject with saturated colours are reduced. The same can be achieved with the weights but here only those saturated colours are affected whereas the use of weights will\naffect the entire image. When using this feature it's best to have this as a separate node which you can then split with other IBKGizmos as the weights will no longer work as expected. You can override some of the logic for when you actually have particular foreground colours you want to keep.\nFor example when you have a saturated red subject against bluescreen you'll get a magenta transition area. Autolevels will eliminate this but if you have a magenta foreground object then this control will make the magenta more red unless you check the magenta box to keep it.\n\n'screen subtraction' will remove the backing from the rgb via a subtraction process. Unchecking this will simply premultiply the original fg with the generated matte.\n\n'use bkg luminance' and 'use bkg chroma' allow you to affect the output rgb by the new bg. These controls are best used with the 'luminance match' sliders above. This feature can also sometimes really help with screens that exhibit some form of fringing artifact - usually a darkening or\nlightening of an edge on one of the colour channels on the screen. You can offset the effect by grading the bg input up or down with a grade node just before input. If it's just an area which needs help then just bezier that area and locally grade the\nbg input  up or down to remove the artifact.": [
+    "plugins\\IBKGizmoV3.gizmo:help"
+  ],
+  "IBK": [
+    "plugins\\IBKGizmoV3.gizmo:l"
+  ],
+  "size2": [
+    "plugins\\IBKSFill.gizmo:implicit-label"
+  ],
+  "@b;master": [
+    "plugins\\LightWrap.gizmo:l"
+  ],
+  "n": [
+    "plugins\\LightWrap.gizmo:implicit-label",
+    "plugins\\LightWrap.gizmo:implicit-label",
+    "plugins\\LightWrap.gizmo:implicit-label"
+  ],
+  "@b;shadows": [
+    "plugins\\LightWrap.gizmo:l"
+  ],
+  "@b;midtones": [
+    "plugins\\LightWrap.gizmo:l"
+  ],
+  "@b;highlights": [
+    "plugins\\LightWrap.gizmo:l"
+  ],
+  "min radius": [
+    "plugins\\ParticleAttractToSphere.gizmo:l"
+  ],
+  "@FolderIcon": [
+    "plugins\\ParticleColorByAge.gizmo:l",
+    "plugins\\ParticleConstrainToSphere.gizmo:l",
+    "plugins\\ParticleCylinderFlow.gizmo:l",
+    "plugins\\ParticleDirection.gizmo:l",
+    "plugins\\ParticleKill.gizmo:l"
+  ],
+  "@AxisIcon": [
+    "plugins\\ParticleColorByAge.gizmo:l",
+    "plugins\\ParticleConstrainToSphere.gizmo:l",
+    "plugins\\ParticleCylinderFlow.gizmo:l",
+    "plugins\\ParticleDirection.gizmo:l",
+    "plugins\\ParticleKill.gizmo:l"
+  ],
+  "Flow": [
+    "plugins\\ParticleCylinderFlow.gizmo:l",
+    "plugins\\ParticleHelixFlow.gizmo:l"
+  ],
+  "ShockWave": [
+    "plugins\\ParticleShockWave.gizmo:l"
+  ],
+  "Does a pixel-by-pixel merge operation on the two input images with similar blending modes to Adobe Photoshop.": [
+    "plugins\\PSDMerge.gizmo:help"
+  ],
+  "tracknode": [
+    "plugins\\StabTrack.gizmo:t"
+  ],
+  "knob operation $value": [
+    "plugins\\StabTrack.gizmo:implicit-label"
+  ],
+  "Emulation of the pre-Nuke4.5 Tracker so that scripts using it can be \nloaded. All this does is provide the knobs to hold the animation, \nit cannot be used for tracking. The modern tracker is Tracker3.": [
+    "plugins\\Tracker.gizmo:help",
+    "plugins\\Tracker4.gizmo:help"
+  ],
+  "VectorToMotion takes in input from a SmartVector node (or vectors rendered from a SmartVector node) and outputs a 'motion' layer that is compatible with nodes that require motion, e.g. VectorBlur. <p>This essentially gives you the same output as would get if you connected a VectorGenerator node to your input footage, but it's all pre-rendered.": [
+    "plugins\\VectorToMotion.gizmo:help"
+  ],
+  "RGB Options": [
+    "plugins\\VolumeRays.gizmo:implicit-label"
+  ],
+  "luma_tol": [
+    "plugins\\VolumeRays.gizmo:t"
+  ],
+  "Alpha Options": [
+    "plugins\\VolumeRays.gizmo:implicit-label"
+  ],
+  "Volume Options": [
+    "plugins\\VolumeRays.gizmo:implicit-label"
+  ],
+  "vol_pos": [
+    "plugins\\VolumeRays.gizmo:t"
+  ],
+  "comp_me": [
+    "plugins\\VolumeRays.gizmo:t"
+  ],
+  "Flicker Options": [
+    "plugins\\VolumeRays.gizmo:implicit-label"
+  ],
+  "chk_flicker": [
+    "plugins\\VolumeRays.gizmo:t"
+  ],
+  "flicker_speed": [
+    "plugins\\VolumeRays.gizmo:t"
+  ],
+  "flicker_size": [
+    "plugins\\VolumeRays.gizmo:t"
+  ],
+  "Color Options": [
+    "plugins\\VolumeRays.gizmo:implicit-label"
+  ],
+  "chk_desat": [
+    "plugins\\VolumeRays.gizmo:t"
+  ],
+  "CCorrect1_gamma": [
+    "plugins\\VolumeRays.gizmo:t"
+  ],
+  "CCorrect1_gain": [
+    "plugins\\VolumeRays.gizmo:t"
+  ],
+  "initcolor": [
+    "plugins\\VolumeRays.gizmo:t"
+  ],
+  "Mask Options": [
+    "plugins\\VolumeRays.gizmo:implicit-label"
+  ],
+  "NOTE:": [
+    "plugins\\VolumeRays.gizmo:implicit-label"
+  ]
+}

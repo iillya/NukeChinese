@@ -1,0 +1,82 @@
+<b>@b;Curve Controls</b>	<b>@b;曲线控制</b>
+<b>@b;Destination Curves</b>	<b>@b;目标曲线</b>
+<b>@b;Settings</b>	<b>@b;设置</b>
+<b>@b;Source Curves</b>	<b>@b;源曲线</b>
+<b>@b;Tracking</b>	<b>@b;跟踪</b>
+<b>BGBlur</b>	<b>背景模糊</b>
+<b>BMask</b>	<b>B 遮罩</b>
+<b>BlurLayer</b>	<b>模糊层</b>
+<b>Camera Body</b>	<b>相机机身</b>
+<b>CaraVR Options</b>	<b>CaraVR 选项</b>
+<b>FGBlur</b>	<b>前景模糊</b>
+<b>Fine Tuning</b>	<b>微调</b>
+<b>ForcePanelExpansion</b>	<b>强制展开面板</b>
+<b>HMask</b>	<b>H 遮罩</b>
+<b>Hybrid Matte</b>	<b>混合遮罩</b>
+<b>LgRainbow</b>	<b>大型彩虹</b>
+<b>Loss Components Graph</b>	<b>损失分量图</b>
+<b>LumaTolerance</b>	<b>亮度容差</b>
+<b>ManyBright</b>	<b>多重亮色</b>
+<b>MaxClampTo</b>	<b>上限钳制</b>
+<b>MinClampTo</b>	<b>下限钳制</b>
+<b>MultiPenta</b>	<b>多重五边形</b>
+<b>Noise Analysis</b>	<b>噪点分析</b>
+<b>Precache</b>	<b>预缓存</b>
+<b>SMask</b>	<b>S 遮罩</b>
+<b>Symmetry4</b>	<b>四重对称</b>
+<b>Temporal Processing</b>	<b>时域处理</b>
+<b>To Corners</b>	<b>至角点</b>
+<b>Tune Channels</b>	<b>调节通道</b>
+<b>Tune Frequencies</b>	<b>调节频率</b>
+<b>UseTarget</b>	<b>使用目标</b>
+<b>allowSelection</b>	<b>允许选择</b>
+<b>amtcolour</b>	<b>颜色量</b>
+<b>autocropdata</b>	<b>自动裁切数据</b>
+<b>autofit_bbox</b>	<b>自动适配边界框</b>
+<b>catadioptric</b>	<b>折反射</b>
+<b>centpos</b>	<b>中心位置</b>
+<b>columns</b>	<b>列</b>
+<b>delete_normals</b>	<b>删除法线</b>
+<b>dstcolor</b>	<b>目标颜色</b>
+<b>dstshape</b>	<b>目标形状</b>
+<b>edgechannels</b>	<b>边缘通道</b>
+<b>enable1</b>	<b>启用 1</b>
+<b>enable2</b>	<b>启用 2</b>
+<b>enable3</b>	<b>启用 3</b>
+<b>enable4</b>	<b>启用 4</b>
+<b>fileTypeColors</b>	<b>文件类型颜色</b>
+<b>flop</b>	<b>水平翻转</b>
+<b>intensitydata</b>	<b>强度数据</b>
+<b>knobEnabler</b>	<b>启用控件</b>
+<b>mask_metadata</b>	<b>遮罩元数据</b>
+<b>mouseReleaseCallBack</b>	<b>鼠标释放回调</b>
+<b>nonlinear</b>	<b>非线性</b>
+<b>onScriptClose</b>	<b>脚本关闭时</b>
+<b>onScriptLoad</b>	<b>脚本加载时</b>
+<b>onScriptSave</b>	<b>脚本保存时</b>
+<b>point3d</b>	<b>3 维点：双精度（point3d）</b>
+<b>previous_filter</b>	<b>先前滤镜</b>
+<b>refframe</b>	<b>参考帧</b>
+<b>reflection_color</b>	<b>反射颜色</b>
+<b>rerender</b>	<b>重新渲染</b>
+<b>rigViews</b>	<b>相机阵列视图</b>
+<b>selectedGPUDeviceName</b>	<b>所选 GPU 名称</b>
+<b>selectedGPUDeviceNum</b>	<b>所选 GPU 编号</b>
+<b>selected_tracks</b>	<b>所选轨迹</b>
+<b>shaderPath</b>	<b>着色器路径</b>
+<b>showMultiGPU</b>	<b>显示多 GPU</b>
+<b>srccolor</b>	<b>源颜色</b>
+<b>srcshape</b>	<b>源形状</b>
+<b>swizzle_w</b>	<b>W 分量重排</b>
+<b>swizzle_x</b>	<b>X 分量重排</b>
+<b>swizzle_y</b>	<b>Y 分量重排</b>
+<b>swizzle_z</b>	<b>Z 分量重排</b>
+<b>thumbnailHeight</b>	<b>缩略图高度</b>
+<b>thumbnailHover</b>	<b>缩略图悬停</b>
+<b>thumbnailScrollOffset</b>	<b>缩略图滚动偏移</b>
+<b>track1</b>	<b>跟踪点 1</b>
+<b>track2</b>	<b>跟踪点 2</b>
+<b>tracker3</b>	<b>跟踪器3</b>
+<b>tracker4</b>	<b>跟踪器4</b>
+<b>userClickedKeyFrame</b>	<b>用户点击的关键帧</b>
+<b>userClickedKeyframe</b>	<b>用户点击的关键帧</b>

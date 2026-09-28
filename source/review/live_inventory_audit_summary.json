@@ -1,0 +1,9 @@
+{
+  "captured": 12883,
+  "catalog_hit_render_unverified": 11153,
+  "node_instance_rule_render_unverified": 501,
+  "retained_review": 1130,
+  "missing_dictionary": 99,
+  "interpretation": "Catalog hits require display-path verification; missing terms include technical values requiring review.",
+  "source": "build/extraction/gui_full.json"
+}

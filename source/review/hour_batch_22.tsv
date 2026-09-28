@@ -1,0 +1,192 @@
+<b>AOV_Direct_Diffuse</b>	<b>AOV 直接漫反射</b>
+<b>AOV_Direct_Specular</b>	<b>AOV 直接镜面反射</b>
+<b>AOV_Emissive</b>	<b>AOV 自发光</b>
+<b>AOV_Motion</b>	<b>AOV 运动</b>
+<b>AOV_Normal</b>	<b>AOV 法线</b>
+<b>AOV_Point</b>	<b>AOV 点</b>
+<b>AOV_Reflection</b>	<b>AOV 反射</b>
+<b>AOV_Solid</b>	<b>AOV 实体</b>
+<b>ArrowColorDown</b>	<b>向下箭头颜色</b>
+<b>ArrowColorLeft</b>	<b>向左箭头颜色</b>
+<b>ArrowColorRight</b>	<b>向右箭头颜色</b>
+<b>ArrowColorUp</b>	<b>向上箭头颜色</b>
+<b>ArrowWidth</b>	<b>箭头宽度</b>
+<b>ArrowheadLength</b>	<b>箭头头部长度</b>
+<b>ArrowheadWidth</b>	<b>箭头头部宽度</b>
+<b>DraggableArrowHeads</b>	<b>可拖动箭头头部</b>
+<b>GridHeight</b>	<b>网格高度</b>
+<b>GridWidth</b>	<b>网格宽度</b>
+<b>InputArrowSize</b>	<b>输入箭头大小</b>
+<b>LabelFont</b>	<b>标签字体</b>
+<b>LabelSize</b>	<b>标签字号</b>
+<b>LeftInputArrowSize</b>	<b>左侧输入箭头大小</b>
+<b>OutputArrowSize</b>	<b>输出箭头大小</b>
+<b>ProgramGroup</b>	<b>程序组</b>
+<b>RestrictArrowHotspotToMidpoint</b>	<b>将箭头响应区域限制在中点</b>
+<b>ShowRunning</b>	<b>显示运行状态</b>
+<b>TextureSize</b>	<b>纹理尺寸</b>
+<b>TimelineDiskCachePath</b>	<b>时间线磁盘缓存路径</b>
+<b>TooltipsEnabled</b>	<b>启用工具提示</b>
+<b>UIAnimatedColor</b>	<b>界面动画参数颜色</b>
+<b>UIBackColor</b>	<b>界面背景颜色</b>
+<b>UIBaseColor</b>	<b>界面基础颜色</b>
+<b>UIButtonColor</b>	<b>界面按钮颜色</b>
+<b>UIFont</b>	<b>界面字体</b>
+<b>UIFontSize</b>	<b>界面字号</b>
+<b>UIHighlightColor</b>	<b>界面高亮颜色</b>
+<b>UIHighlightedTextColor</b>	<b>界面高亮文本颜色</b>
+<b>UIKeyframeColor</b>	<b>界面关键帧颜色</b>
+<b>UILabelColor</b>	<b>界面标签颜色</b>
+<b>Viewer3DControlEmulation</b>	<b>三维查看器控制模拟</b>
+<b>Viewer3DHotkeys</b>	<b>三维查看器快捷键</b>
+<b>Zchan</b>	<b>Z 通道</b>
+<b>_insideMask</b>	<b>内部遮罩</b>
+<b>_keys</b>	<b>关键帧</b>
+<b>_replace</b>	<b>替换</b>
+<b>_view</b>	<b>视图</b>
+<b>advancedUSDSettingsGroup</b>	<b>高级 USD 设置</b>
+<b>afterFrameRender</b>	<b>每帧渲染后</b>
+<b>afterRender</b>	<b>渲染后</b>
+<b>air_resistance</b>	<b>空气阻力</b>
+<b>ambient_occlusion</b>	<b>环境光遮蔽</b>
+<b>ao_amount</b>	<b>环境光遮蔽强度</b>
+<b>aovs_group</b>	<b>AOV 组</b>
+<b>apply_to_selection</b>	<b>应用到所选项</b>
+<b>asset_path_mode</b>	<b>资源路径模式</b>
+<b>attract_falloff</b>	<b>吸引力衰减</b>
+<b>attribute_name</b>	<b>属性名称</b>
+<b>attribute_type</b>	<b>属性类型</b>
+<b>autoBatchSize</b>	<b>自动批量大小</b>
+<b>auto_bounds</b>	<b>自动边界</b>
+<b>auto_step</b>	<b>自动步长</b>
+<b>average_value</b>	<b>平均值</b>
+<b>avgframes</b>	<b>平均帧数</b>
+<b>avoid</b>	<b>避让</b>
+<b>avoidDistance</b>	<b>避让距离</b>
+<b>bakeMenu</b>	<b>烘焙菜单</b>
+<b>barintensity</b>	<b>条纹强度</b>
+<b>basic_options</b>	<b>基本选项</b>
+<b>beforeFrameRender</b>	<b>每帧渲染前</b>
+<b>beforeRender</b>	<b>渲染前</b>
+<b>blueStars</b>	<b>蓝色星体</b>
+<b>blue_green_weight</b>	<b>蓝绿权重</b>
+<b>blue_size</b>	<b>蓝色尺寸</b>
+<b>blur_size</b>	<b>模糊尺寸</b>
+<b>blurquality</b>	<b>模糊质量</b>
+<b>blursize</b>	<b>模糊尺寸</b>
+<b>box_height</b>	<b>框高度</b>
+<b>box_pixel_aspect</b>	<b>框像素宽高比</b>
+<b>box_width</b>	<b>框宽度</b>
+<b>boxsize</b>	<b>框尺寸</b>
+<b>bumpsize</b>	<b>凹凸尺寸</b>
+<b>burnIn_font</b>	<b>烧录文字字体</b>
+<b>burnIn_textScale</b>	<b>烧录文字缩放</b>
+<b>calc_output</b>	<b>计算输出</b>
+<b>camRotate</b>	<b>相机旋转</b>
+<b>camTranslate</b>	<b>相机平移</b>
+<b>cameraMovType</b>	<b>相机运动类型</b>
+<b>camera_projection_group</b>	<b>相机投影</b>
+<b>card_geometry</b>	<b>卡片几何体</b>
+<b>cast_shadow</b>	<b>投射阴影</b>
+<b>centerSaturation</b>	<b>中心饱和度</b>
+<b>centerValue</b>	<b>中心值</b>
+<b>centeringRate</b>	<b>居中速率</b>
+<b>centerlinecolor</b>	<b>中心线颜色</b>
+<b>centerlinewidth</b>	<b>中心线宽度</b>
+<b>channel_selector</b>	<b>通道选择器</b>
+<b>chroma_shift</b>	<b>色度偏移</b>
+<b>chroma_spread</b>	<b>色度扩散</b>
+<b>clamp_black</b>	<b>钳制黑色</b>
+<b>clip_file</b>	<b>片段文件</b>
+<b>clip_generate_button</b>	<b>生成片段</b>
+<b>clip_primitive_path</b>	<b>片段图元路径</b>
+<b>clip_set</b>	<b>片段组</b>
+<b>clips_group</b>	<b>片段组</b>
+<b>clips_source_files</b>	<b>片段源文件</b>
+<b>clone_arrow_color</b>	<b>克隆箭头颜色</b>
+<b>clone_arrows</b>	<b>克隆箭头</b>
+<b>close_bottom</b>	<b>封闭底部</b>
+<b>close_top</b>	<b>封闭顶部</b>
+<b>coat_options</b>	<b>涂层选项</b>
+<b>collection_name</b>	<b>集合名称</b>
+<b>color_attributes_group</b>	<b>颜色属性</b>
+<b>color_saturation</b>	<b>颜色饱和度</b>
+<b>color_value</b>	<b>颜色值</b>
+<b>colors_group</b>	<b>颜色组</b>
+<b>constant_a</b>	<b>常量 A</b>
+<b>constant_b</b>	<b>常量 B</b>
+<b>constant_c</b>	<b>常量 C</b>
+<b>constantcolor</b>	<b>恒定颜色</b>
+<b>constrain_options</b>	<b>约束选项</b>
+<b>constraint_apply_rotate</b>	<b>应用旋转约束</b>
+<b>constraint_apply_scale</b>	<b>应用缩放约束</b>
+<b>constraint_apply_translate</b>	<b>应用平移约束</b>
+<b>constraint_maintain_offset_frame</b>	<b>保持偏移帧</b>
+<b>constraint_rotate_x</b>	<b>约束 X 轴旋转</b>
+<b>constraint_rotate_y</b>	<b>约束 Y 轴旋转</b>
+<b>constraint_rotate_z</b>	<b>约束 Z 轴旋转</b>
+<b>contactSheetDefaultMaximumColumnCount</b>	<b>接触表默认最大列数</b>
+<b>contactSheetDefaultMaximumRowCount</b>	<b>接触表默认最大行数</b>
+<b>contact_group</b>	<b>接触组</b>
+<b>convert_button</b>	<b>转换</b>
+<b>convert_group</b>	<b>转换组</b>
+<b>createConsoleVariable</b>	<b>创建控制台变量</b>
+<b>createCornerPin</b>	<b>创建角点定位</b>
+<b>createEndCommand</b>	<b>创建结束命令</b>
+<b>createPin</b>	<b>创建定位点</b>
+<b>createStartCommand</b>	<b>创建开始命令</b>
+<b>cube_size</b>	<b>立方体尺寸</b>
+<b>cursor_position</b>	<b>光标位置</b>
+<b>customOCIOConfigPath</b>	<b>自定义 OCIO 配置路径</b>
+<b>customPrefix</b>	<b>自定义前缀</b>
+<b>custom_bounds</b>	<b>自定义边界</b>
+<b>deep_arrow_color</b>	<b>深度图像箭头颜色</b>
+<b>deep_group</b>	<b>深度图像组</b>
+<b>deep_options_group</b>	<b>深度图像选项</b>
+<b>defaultFlipbook</b>	<b>默认序列播放器</b>
+<b>deleteConsoleVariables</b>	<b>删除控制台变量</b>
+<b>deleteEndCommands</b>	<b>删除结束命令</b>
+<b>deleteFace</b>	<b>删除面</b>
+<b>deleteStartCommands</b>	<b>删除开始命令</b>
+<b>deleteVertex</b>	<b>删除顶点</b>
+<b>depthChannel</b>	<b>深度通道</b>
+<b>depth_format</b>	<b>深度格式</b>
+<b>depth_of_field_group</b>	<b>景深</b>
+<b>displacementChannel</b>	<b>位移通道</b>
+<b>distortionScalingFormat</b>	<b>畸变缩放格式</b>
+<b>doUpdateSolve</b>	<b>更新解算</b>
+<b>doUpdateTrack</b>	<b>更新跟踪</b>
+<b>dof</b>	<b>景深</b>
+<b>dot_node_scale</b>	<b>点节点缩放</b>
+<b>draw_mode</b>	<b>绘制模式</b>
+<b>draw_mode_color</b>	<b>绘制模式颜色</b>
+<b>edgeSaturation</b>	<b>边缘饱和度</b>
+<b>edgeValue</b>	<b>边缘值</b>
+<b>edge_hardness</b>	<b>边缘硬度</b>
+<b>edgedetector</b>	<b>边缘检测器</b>
+<b>emission_options</b>	<b>发射选项</b>
+<b>erodesize</b>	<b>腐蚀尺寸</b>
+<b>export_as_gizmo</b>	<b>导出为 Gizmo</b>
+<b>export_extra_frames</b>	<b>导出额外帧</b>
+<b>export_menu</b>	<b>导出菜单</b>
+<b>expression_arrow_color</b>	<b>表达式箭头颜色</b>
+<b>expression_arrows</b>	<b>表达式箭头</b>
+<b>face_eyedropper</b>	<b>面取样器</b>
+<b>fadeIn</b>	<b>淡入</b>
+<b>fieldWidth</b>	<b>场宽度</b>
+<b>field_type</b>	<b>场类型</b>
+<b>file_menu</b>	<b>文件菜单</b>
+<b>file_name</b>	<b>文件名</b>
+<b>file_path</b>	<b>文件路径</b>
+<b>fillFormat</b>	<b>填充格式</b>
+<b>firstFrame</b>	<b>起始帧</b>
+<b>first_frame</b>	<b>起始帧</b>
+<b>frame_mode</b>	<b>帧模式</b>
+<b>frame_offset</b>	<b>帧偏移</b>
+<b>frame_range_first</b>	<b>帧范围起始帧</b>
+<b>frame_range_last</b>	<b>帧范围结束帧</b>
+<b>frustum_group</b>	<b>视锥</b>
+<b>fullGrain.first_frame</b>	<b>颗粒起始帧</b>
+<b>fullGrain.last_frame</b>	<b>颗粒结束帧</b>
+<b>full_frame</b>	<b>完整帧</b>
+<b>fuseDistance</b>	<b>融合距离</b>

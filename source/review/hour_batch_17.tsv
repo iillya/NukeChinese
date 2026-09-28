@@ -1,0 +1,148 @@
+A field of rotation vectors that look towards a point	朝向指定点的旋转向量场
+A mesh baked from the PointCloudGenerator.	从 PointCloudGenerator 烘焙生成的网格。
+A point cloud baked from the PointCloudGenerator.	从 PointCloudGenerator 烘焙生成的点云。
+A scene input is required	需要场景输入
+Add User Track	添加用户跟踪点
+Add user track	添加用户跟踪点
+Aligning Reference frames	正在对齐参考帧
+Allows you to vary some of the properties of the particle in particle time (age), not global time.	允许按粒子自身时间（年龄）而非全局时间改变粒子的部分属性。
+Analyse the motion of a camera rig from a Latlong video.	从经纬度全景视频分析相机组的运动。
+Analyse the overlap region between cameras to match the camera exposure.	分析相机之间的重叠区域，以匹配相机曝光。
+Auto-Populate Relationships	自动填充关系
+Available frames in sequence:	序列中的可用帧：
+Average reprojection error per frame	每帧平均重投影误差
+Average track length per frame	每帧平均跟踪长度
+Averaging tracks	正在求跟踪点平均值
+Bake Transform Operations	烘焙变换操作
+Blend input views to produce an output panorama using the alpha specified on each view.	使用各视图指定的 Alpha 混合输入视图，生成输出全景图。
+Blur a spherical or rectilinear image	模糊球面或直线投影图像
+Calculate the disparity vectors between a left, right image pair.	计算左右图像对之间的视差向量。
+Calibration failed with %d frames	使用 %d 帧进行标定失败
+Calibration failed, too many invalid points	标定失败，无效点过多
+Camera Matches	相机匹配
+Can't delete points from this type of prim (%s)	无法删除此类图元（%s）中的点
+Can't grade type of prim (%s)	无法对该类型图元（%s）调色
+Cancelling export	正在取消导出
+Cannot match different frames for a moving scene	无法为运动场景匹配不同帧
+Cannot open deep reader: %s.	无法打开深度图像读取器：%s。
+Cannot read frame %d!	无法读取第 %d 帧！
+Cannot read from source!	无法读取源数据！
+Cannot read mask!	无法读取遮罩！
+Cannot read view %d at frame %d!	无法读取视图 %d 的第 %d 帧！
+Cannot refine the solve, there are no keyframes defined	无法优化解算，尚未定义关键帧
+Cannot refine the solve, there is no root camera defined	无法优化解算，尚未定义根相机
+Channel Filter	通道过滤器
+Clear animation backward	清除当前帧之前的动画
+Clear animation forward	清除当前帧之后的动画
+Clear offsets	清除偏移
+Comparing stages	正在比较场景
+Computing Vectors	正在计算向量
+Connect and analyse input footage from a rig to define the camera metadata ready for stitching.	连接并分析相机组的输入素材，设置用于拼接的相机元数据。
+Constraints cannot be added in 'full output'	无法在“完整输出”中添加约束
+Converting file %d of %d...	正在转换文件 %d，共 %d 个...
+Converting files...	正在转换文件...
+Could not create %s prim.	无法创建 %s 图元。
+Could not create camera prim.	无法创建相机图元。
+Could not generate particle system	无法生成粒子系统
+Could not override camera prim.	无法覆盖相机图元。
+Could not override prim at %s.	无法覆盖 %s 处的图元。
+Couldn't delete elements from these attributes: %s	无法删除以下属性中的元素：%s
+Create instances of prototype prims at points.	在点的位置创建原型图元的实例。
+Create manual matches between sets or remove unwanted sets.	在组之间创建手动匹配，或删除不需要的组。
+Creates or edits USD disk light prims	创建或编辑 USD 圆盘灯光图元
+Creates or edits USD distant light prims	创建或编辑 USD 平行灯光图元
+Creates or edits USD dome light prims	创建或编辑 USD 穹顶灯光图元
+Creates or edits USD sphere light prims	创建或编辑 USD 球形灯光图元
+Creates or edits a USD RenderPass prim with schema attributes and relationships.	创建或编辑包含模式属性与关系的 USD RenderPass 图元。
+Creates or edits a USD RenderProduct prim with schema attributes and relationships.	创建或编辑包含模式属性与关系的 USD RenderProduct 图元。
+Creates or edits a USD RenderSettings prim with schema attributes and relationships.	创建或编辑包含模式属性与关系的 USD RenderSettings 图元。
+Creates or edits a USD RenderVar prim with schema attributes and custom properties.	创建或编辑包含模式属性与自定义属性的 USD RenderVar 图元。
+Creates or edits a USD render prim. Use the Type knob to choose between RenderSettings, RenderProduct, RenderVar, and RenderPass.	创建或编辑 USD 渲染图元。使用“类型”参数选择 RenderSettings、RenderProduct、RenderVar 或 RenderPass。
+Current frame is not an analysis key	当前帧不是分析关键帧
+Deep Opacity	深度图像不透明度
+Deform Axis	变形轴
+Delete Mode	删除模式
+Delete User Track	删除用户跟踪点
+Delete User Tracks	删除用户跟踪点
+Delete all tracks	删除所有跟踪点
+Depth Grading	深度调整
+Depths must be the same!	深度必须相同！
+Detecting features	正在检测特征
+Disable AOV	禁用 AOV
+Disable Extra Channels	禁用额外通道
+Discard Zero Alpha Samples	丢弃 Alpha 为零的采样
+Do Not Attach Prefix	不附加前缀
+Draw Boundary	绘制边界
+Duplicate or instance prims.	复制图元或创建图元实例。
+Edit Filter Masks	编辑过滤遮罩
+Emits particles from other particles.	从其他粒子发射粒子。
+Enable AOV	启用 AOV
+Enable this option to add black deep pixels outside the data window. This is to avoid edge pixels being repeated when converting to a 2d image.	启用此选项可在数据窗口外添加黑色深度像素，避免转换为二维图像时重复边缘像素。
+Enables the user to warp an input image via the use of spline lines in the form of a 2D grid.	允许用户使用构成二维网格的样条线扭曲输入图像。
+Enter a valid USD identifier, e.g. "default".	请输入有效的 USD 标识符，例如 "default"。
+Equator Convergence	赤道汇聚
+Equator Depth	赤道深度
+Error in regular expression(s): %s	正则表达式错误：%s
+Error reading LUT file. %s	读取 LUT 文件时出错。%s
+Export Hidden Objects	导出隐藏对象
+Extract User Track	提取用户跟踪点
+Failed to build the render stage	构建渲染场景失败
+Failed to find a keyframe pair to initialize the solve	找不到用于初始化解算的关键帧对
+Failed to find conversion module.	找不到转换模块。
+Failed to import tracks from file	从文件导入跟踪点失败
+Failed to initialise render interface	初始化渲染接口失败
+Failed to load edit action from script	从脚本加载编辑操作失败
+Failed to save edit action to script	将编辑操作保存到脚本失败
+Failed to write volume	写入体积失败
+File already exists. Overwrite?	文件已存在。是否覆盖？
+Filter Masks	过滤遮罩
+Finalizing export	正在完成导出
+Finished Editing Filters	完成过滤器编辑
+For particle sources, the point positions come from the input particles.	对于粒子源，点的位置来自输入粒子。
+For single frame solves, 6 or more known 3D survey points must be defined.	单帧解算需要定义至少 6 个已知三维测量点。
+For two frame solves, 6 or more known 3D survey points must be defined.	双帧解算需要定义至少 6 个已知三维测量点。
+Frames connected to the thumbnail will show up with an orange outline.	与缩略图关联的帧将显示橙色边框。
+Generate clip failed: %s	生成片段失败：%s
+Generates CaraVR metadata from a set of input cameras and images.	根据一组输入相机和图像生成 CaraVR 元数据。
+Generates a force attracting towards the surface of a signed distance field.	生成吸引至有符号距离场表面的力。
+Generates a force field which attracts towards a point.	生成吸引至指定点的力场。
+Generates an alpha channel for solving and stitching.	生成用于解算和拼接的 Alpha 通道。
+Generating USD ValueClip...	正在生成 USD ValueClip...
+GeoPointsToMesh only works in NukeX.	GeoPointsToMesh 仅适用于 NukeX。
+Geometry constructed using the ModelBuilder node.	使用 ModelBuilder 节点构建的几何体。
+Grades a point cloud.	对点云调色。
+Hot key: C	快捷键：C
+Hot key: Esc	快捷键：Esc
+Hot key: Shift+C	快捷键：Shift+C
+Hot key: Shift+V	快捷键：Shift+V
+Hot key: V	快捷键：V
+Hot key: X	快捷键：X
+Hot key: Z	快捷键：Z
+Image sizes must be the same!	图像尺寸必须相同！
+Image widths and heights must be the same	图像宽度与高度必须相同
+Import USD layers from an external file.	从外部文件导入 USD 图层。
+In auto mode, the field type will determine whether absolute or relative mode is used.	在自动模式下，场类型决定使用绝对模式还是相对模式。
+In order - particles are emitted from the vertices of the geometry input in ascending order.	按顺序——按升序从输入几何体的顶点发射粒子。
+Initializing lens distortion...	正在初始化镜头畸变...
+Insert Mode	插入模式
+Kernel has been edited. Do you wish to continue?	计算内核已被编辑。是否继续？
+Key User Track	为用户跟踪点设置关键帧
+Layer path empty	图层路径为空
+Left and right images must have the same size.	左右图像的尺寸必须相同。
+Left and right masks must have the same size.	左右遮罩的尺寸必须相同。
+Maximum reprojection error per frame	每帧最大重投影误差
+Maximum track length per frame	每帧最大跟踪长度
+Maximum track reprojection error per frame	每帧最大跟踪点重投影误差
+Merge - input existing particle streams.	合并——输入现有粒子流。
+Minimum reprojection error per frame	每帧最小重投影误差
+Minimum track length per frame	每帧最小跟踪长度
+Missing camera input	缺少相机输入
+Missing frames: [%s]%s	缺失帧：[%s]%s
+Missing geo input	缺少几何体输入
+Missing image input	缺少图像输入
+Move User Track	移动用户跟踪点
+Move track	移动跟踪点
+Multiply Color by Alpha	颜色乘以 Alpha
+No keyframe set	未设置关键帧
+No keyframes set	未设置关键帧
+No matching files found in:	在以下位置未找到匹配文件：

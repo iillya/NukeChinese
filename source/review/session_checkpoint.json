@@ -1,0 +1,36 @@
+{
+  "task": "Nuke UI dictionary completion",
+  "version": "1.0.0",
+  "pause_at": "2026-09-27 20:08:00 Asia/Shanghai",
+  "scheduled_shutdown_at": "2026-09-27 20:09:23 Asia/Shanghai",
+  "coverage": {
+    "ui_entries": 20487,
+    "qt_entries": 1876,
+    "candidate_strings": 149180,
+    "priority_strings": 17684,
+    "uncovered_priority": 0,
+    "raw_uncovered_candidates": 128838,
+    "retained_priority": 3128
+  },
+  "installer": "dist/NukeChineseInstaller.exe",
+  "installer_sha256": "517d55067134234ed161ff539f8bd3506df3bb7dfa438bba879257e0d6be516c",
+  "installed": true,
+  "test_results": [
+    "dictionary validation PASS",
+    "Qt 6.5.3 SDK runtime 91 PASS",
+    "Nuke Qt 6.5.3 runtime 91 PASS",
+    "Qt 6.8.3 runtime 91 PASS",
+    "20 installed GUI language toggles PASS",
+    "original 11 host hashes unchanged"
+  ],
+  "coverage_limit": "Only extracted catalog. Third-party plugins and arbitrary dynamic content not guaranteed.",
+  "cleanup_blocked": [
+    "NukeDictionaryWork/models",
+    "NukeDictionaryWork/node_modules"
+  ],
+  "cleanup_reason": "Recursive removal rejected by automatic policy review; directories retained",
+  "user_compositions_opened": false,
+  "review_provenance": "source/review and NukeDictionaryWork manual batch manifests",
+  "status": "paused_by_user_schedule",
+  "saved_at": "2026-09-28T04:06:15.1386364+08:00"
+}

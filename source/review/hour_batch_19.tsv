@@ -1,0 +1,142 @@
+UV Image dimensions:	UV 图像尺寸：
+Unable to fetch Blink image for image plane.	无法获取图像平面的 Blink 图像。
+Unable to find the correct Roto(Paint) node to update. Has the PlanarTracker node been disconnected from its original Roto(Paint) node?	找不到应更新的 Roto(Paint) 节点。PlanarTracker 节点是否已断开与原 Roto(Paint) 节点的连接？
+Unknown camera model, please set the film-back.	相机型号未知，请设置底片尺寸。
+Unknown camera type requested!	请求的相机类型未知！
+Unknown distortion type requested!	请求的畸变类型未知！
+Unknown interpolation mode	未知插值模式
+Unknown projection type requested!	请求的投影类型未知！
+Unsupported version number for a Jaunt ONE import.	不支持导入该版本的 Jaunt ONE 数据。
+Update User Track	更新用户跟踪点
+Use the Channel Filter controls on reader to reduce the new channel count.	使用读取器上的通道过滤控件减少新增通道数量。
+Value %1% can not be represented in the target integer type.	值 %1% 无法用目标整数类型表示。
+Values around 0.005 give more realistic results.	约为 0.005 的值可产生更真实的结果。
+Values around 0.28 give more realistic results.	约为 0.28 的值可产生更真实的结果。
+Values between 0 and 1 speed the animation and values higher than 1 slow it.	0 到 1 之间的值会加快动画，大于 1 的值会减慢动画。
+Values greater than 1 can be used to further soften the gradation. The effect of this option is visible from ScanlineRender and not the 3D viewer.	大于 1 的值可进一步柔化渐变。此选项的效果可通过 ScanlineRender 查看，在三维查看器中不可见。
+Vectorfield: Out of GPU texture units.	Vectorfield：GPU 纹理单元不足。
+Warning: failed to remove temporary export directory	警告：删除临时导出目录失败
+Warning: failed to remove temporary export file	警告：删除临时导出文件失败
+Warning: no matched paths	警告：没有匹配的路径
+Warning: not enough memory on GPU, switching to CPU.	警告：GPU 内存不足，正在切换到 CPU。
+Warping and Blending Images	正在扭曲并混合图像
+Widths and heights must be the same	宽度与高度必须相同
+Within this region, the convergence depth will be smoothly interpolated between the north convergence value, and the value at the equator.	在此区域中，汇聚深度将在北部汇聚值与赤道汇聚值之间平滑插值。
+Within this region, the convergence depth will be smoothly interpolated between the south convergence value, and the value at the equator.	在此区域中，汇聚深度将在南部汇聚值与赤道汇聚值之间平滑插值。
+Writes a field to a VDB file.	将场写入 VDB 文件。
+Writing stage to %s	正在将场景写入 %s
+You are about to link a locked grid. Do you wish to proceed?	即将链接已锁定的网格。是否继续？
+You are about to paste a grid with a different resolution. This will reset the grids in this node. Do you wish to proceed?	即将粘贴分辨率不同的网格，这将重置此节点中的网格。是否继续？
+You are about to track a locked grid. Are you sure you want to continue?	即将跟踪已锁定的网格。是否继续？
+You are trying to track a hidden grid. Are you sure you want to continue?	正在尝试跟踪隐藏的网格。是否继续？
+You can see the frame connections by turning on the Thumbnail display and hovering over a thumbnail.	开启缩略图显示并将鼠标悬停在缩略图上，即可查看帧之间的连接。
+You can use an animated or still axis expression-linked to the position value, or a value you have chosen to enter in manually.	可以使用通过表达式链接到位置值的动态或静态 Axis 节点，也可以手动输入数值。
+You can use this to make mattes by setting gain for alpha to zero and setting the offset for alpha to 1 in the range you want a matte for.	要生成蒙版，可在所需范围内将 Alpha 增益设为 0、Alpha 偏移设为 1。
+You must specify a cache file path	必须指定缓存文件路径
+You must specify a sequence file path	必须指定序列文件路径
+You must specify a source file sequence	必须指定源文件序列
+You must specify an output file path	必须指定输出文件路径
+Zero or negative size for Reformat	Reformat 的尺寸为零或负数
+add expressions...	添加表达式...
+add jitter: Transform the input image by the high-frequency components of the track, to increase the shake or to add it to another image.	添加抖动：使用跟踪数据的高频分量变换输入图像，以增强抖动或将抖动添加到另一幅图像。
+adjust tracker	调整跟踪器
+after frame	帧之后
+age only valid in particle context.	age 仅在粒子上下文中有效。
+align velocity to direction of motion	将速度与运动方向对齐
+all metadata	所有元数据
+alpha image dimensions:	Alpha 图像尺寸：
+avg track	平均跟踪
+before frame	帧之前
+calculating displacement	正在计算位移
+calculating pointcloud	正在计算点云
+camera body mount	相机机身卡口
+camera body sensor	相机机身传感器
+camera body shutter	相机机身快门
+camera rendering	相机渲染
+can only link base grids	只能链接基础网格
+cannot open %s	无法打开 %s
+cannot remove adjustment grid on 'From' tree.	无法删除“来源”树中的调整网格。
+color only valid in particle context.	color 仅在粒子上下文中有效。
+copy keys	复制关键帧
+corrupt file	文件损坏
+could not generate particle system	无法生成粒子系统
+default metadata	默认元数据
+delete keyframe	删除关键帧
+delete: removes the named attribute from all geometry groups.	删除：从所有几何体组中移除指定名称的属性。
+delete: removes the named normal attribute from all geometry groups.	删除：从所有几何体组中移除指定名称的法线属性。
+do not attach prefix	不附加前缀
+error (%d) opening file	打开文件时出错（%d）
+error (%d) opening file: %s	打开文件时出错（%d）：%s
+error, unable to open file.	错误：无法打开文件。
+exponent must be scalar	指数必须为标量
+export cancelled by user	用户已取消导出
+file export failed	文件导出失败
+frame only valid in particle context.	frame 仅在粒子上下文中有效。
+free motion	自由运动
+id only valid in particle context.	id 仅在粒子上下文中有效。
+image sizes must be the same	图像尺寸必须相同
+include: the source prims are included as the first 'instance' (this causes one less instance to be made)	包含：将源图元作为第一个“实例”（因此新建实例的数量会少一个）
+inherit color	继承颜色
+input bit depth	输入位深
+instanceable reference: use a instanceable reference to the source prims. This is cheaper but the results cannot be edited.	可实例化引用：使用对源图元的可实例化引用。此方式开销较低，但结果不可编辑。
+is missing alpha. Add alpha to the input or set the Mask settings in the Cameras tab to generate it.	缺少 Alpha。请为输入添加 Alpha，或在“相机”标签页中设置遮罩以生成 Alpha。
+key track	为跟踪点设置关键帧
+life only valid in particle context.	life 仅在粒子上下文中有效。
+loading frame	正在加载帧
+mass only valid in particle context.	mass 仅在粒子上下文中有效。
+missing file: %s	缺少文件：%s
+missing reader for %s	缺少 %s 的读取器
+move tracker	移动跟踪器
+must have two (different) inputs	必须有两个不同的输入
+new only valid in particle context.	new 仅在粒子上下文中有效。
+no deep data found in file	文件中未找到深度数据
+no filename specified	未指定文件名
+no geomOp connected	未连接几何体操作节点
+no geometry engine found	未找到几何体引擎
+nodal pan	节点式摇摄
+normalize output	归一化输出
+nothing configured to export - this may be due to layer break placement in the node graph	未配置任何导出内容，可能与节点图中图层分隔的位置有关
+num tracks	跟踪点数量
+opacity only valid in particle context.	opacity 仅在粒子上下文中有效。
+output bit depth (.3dl)	输出位深（.3dl）
+parent frame: %d view: %d	父级帧：%d，视图：%d
+paste positions	粘贴位置
+paste selected animations	粘贴所选动画
+paste selected values	粘贴所选数值
+point move	移动点
+pos only valid in particle context.	pos 仅在粒子上下文中有效。
+property list	属性列表
+raw values	原始数值
+reader not found	未找到读取器
+remove expressions...	移除表达式...
+remove from group	从组中移除
+remove grid	移除网格
+reset tracker	重置跟踪器
+search left the image bounding box	搜索超出图像边界框
+size only valid in particle context.	size 仅在粒子上下文中有效。
+stitch export failed	拼接导出失败
+survey points	测量点
+track bkwd	向后跟踪
+track fwd	向前跟踪
+track len - avg	跟踪长度——平均
+track len - max	跟踪长度——最大
+track len - min	跟踪长度——最小
+track mask alpha	跟踪遮罩 Alpha
+track mask inverted alpha	跟踪遮罩反向 Alpha
+track mask inverted luminance	跟踪遮罩反向亮度
+track mask luminance	跟踪遮罩亮度
+unable to find clamp property	找不到钳制属性
+unable to find input bitdepth to write	找不到要写入的输入位深
+unable to find output bitdepth to write	找不到要写入的输出位深
+unable to generate flattened layer	无法生成合并后的图层
+unable to open exported frame file:	无法打开已导出的帧文件：
+unable to open file for writing	无法打开文件进行写入
+unable to write: cube size may be at most 65	无法写入：立方体尺寸最多为 65
+unable to write: cube size must be at least 2	无法写入：立方体尺寸至少为 2
+unable to write: cube size must be identical in r, g and b	无法写入：R、G、B 的立方体尺寸必须相同
+unable to write: expecting pre-LUT data	无法写入：需要预 LUT 数据
+unable to write: must have the same dimension in r, g and b	无法写入：R、G、B 的维度必须相同
+unknown exception during export	导出过程中出现未知异常
+vel only valid in particle context.	vel 仅在粒子上下文中有效。
+writer not found	未找到写入器
+z image dimensions:	Z 图像尺寸：

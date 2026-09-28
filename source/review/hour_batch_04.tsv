@@ -1,0 +1,100 @@
+If checked, only the first frame asked for is used, rather than each different integer.	勾选后，仅使用最初请求的帧，而不是每个不同的整数帧。
+If disabled the scopes will only display data for the current area requestied by the viewer, rather than the whole image.	禁用后，示波器只显示查看器当前请求区域的数据，而不是整幅图像的数据。
+If it doesn't exist, or if Frame Number is chosen, the frame number from the file name will be used.	若该信息不存在，或选择了“帧编号”，则使用文件名中的帧编号。
+If the OCIO environment variable is set on your system, that config takes priority and this preference will be ignored.	若系统已设置 OCIO 环境变量，其配置优先，此偏好设置将被忽略。
+If the OCIO environment variable is set on your system, that config takes priority and this setting will be ignored.	若系统已设置 OCIO 环境变量，其配置优先，此设置将被忽略。
+If the link does not open automatically, please copy and paste the link below into your browser.	若链接未自动打开，请将下方链接复制到浏览器中打开。
+If the link has not opened automatically, please copy and paste the link below into your browser.	若链接未自动打开，请将下方链接复制到浏览器中打开。
+Ignore clips with non-overlapping timecode.	忽略时间码不重叠的片段。
+Image formats are mistmatched.	图像格式不匹配。
+Import File(s)...	导入文件...
+Import Folder(s)...	导入文件夹...
+Importer did not return Sequence	导入器未返回序列
+Importing chosen file is not supported.	不支持导入所选文件。
+Importing multi-view clip(s) into a single view project. Do you want to continue?	正在向单视图工程导入多视图片段。是否继续？
+Importing one or all of the chosen files is not supported.	部分或全部所选文件不支持导入。
+Importing the chosen file is not supported	不支持导入所选文件
+Importing the chosens files is not supported	不支持导入所选文件
+In cases where memory pressure is a high concern, or where progressive rendering is required, classic mode should be used.	内存压力较大或需要渐进渲染时，应使用经典模式。
+Include Annotations	包含批注
+Include Metadata	包含元数据
+Include patterns:	包含模式：
+Include user data	包含用户数据
+Incomplete file data	文件数据不完整
+Increase if light passing through multiple semi-transparent objects looks wrong.	若光线穿过多个半透明对象时效果不正确，请增大此值。
+Increase if the front face of a solid object is incorrectly darkened by its own shadow.	若实体对象的正面被自身阴影错误地变暗，请增大此值。
+Increase if you see dark speckles on surfaces facing the light.	若朝向光源的表面出现暗斑，请增大此值。
+Increase the value if using heavy motion blur and you get 'ParticleCache data not found' errors.	使用较强运动模糊时，若出现“ParticleCache data not found”错误，请增大此值。
+Increase this if you see banding or stepping artefacts in shadows.	若阴影出现条带或阶梯状瑕疵，请增大此值。
+Individual Entitlement Loading Failed	个人授权加载失败
+Individual Login *	个人登录 *
+Info Tool	信息工具
+Input Colour Transform	输入颜色变换
+Input file not found	找不到输入文件
+Input is not connected.	输入未连接。
+Insert Keyword	插入关键词
+Inspect the metadata on the input.	检查输入的元数据。
+Install an RLM Nodelocked License or connect to a License Server	安装 RLM 节点锁定许可证，或连接许可证服务器
+Installation Warning	安装警告
+Instance proxy %s cannot be modified	无法修改实例代理 %s
+Insufficient privileges for this operation.	权限不足，无法执行此操作。
+Internal Error	内部错误
+Internal error:	内部错误：
+Invalid Colorspace settings	色彩空间设置无效
+Invalid GPU index selected! using first GPU device	所选 GPU 索引无效！将使用第一台 GPU 设备
+Invalid Include Annotations settings	“包含批注”设置无效
+Invalid LUT	LUT 无效
+Invalid LUT selected :	所选 LUT 无效：
+Invalid Reformat settings	格式调整设置无效
+Invalid Sequence	序列无效
+Invalid Views settings	视图设置无效
+Invalid codec settings.	编解码器设置无效。
+Invalid date	日期无效
+Invalid expression!	表达式无效！
+Invalid file format. Only '.lic' files are accepted.	文件格式无效。仅接受“.lic”文件。
+Invalid frame range	帧范围无效
+Invalid input channel count	输入通道数无效
+Invalid input images	输入图像无效
+Invalid keycode prefix '%s'	边缘码前缀“%s”无效
+Invalid mode selected.	所选模式无效。
+Invalid number of channels	通道数无效
+Invalid object illumination mask: %s	对象照明遮罩无效：%s
+Invalid object receive shadow mask: %s	对象接收阴影遮罩无效：%s
+Invalid output channel count	输出通道数无效
+Invalid output image	输出图像无效
+Invalid path expression for knob %s: %s	控件 %s 的路径表达式无效：%s
+Invalid project file	工程文件无效
+Invalid sample rate	采样率无效
+Invalid setting for colorspace	色彩空间设置无效
+Invalid start time code	起始时间码无效
+Invalid time range	时间范围无效
+Invalid value for property	属性值无效
+Invert And Add	反相并相加
+It should also be noted that export presets created in NUKE STUDIO 10.5 will not work in previous versions.	在 NUKE STUDIO 10.5 中创建的导出预设无法在更早的版本中使用。
+It supports two types of luma-chroma signals, called YCbCr (Non Constant) and YcCbcCrc (Constant Luminance).	支持两种亮度色差信号：YCbCr（非恒定亮度）和 YcCbcCrc（恒定亮度）。
+Item Behavior	项目行为
+Item Colors	项目颜色
+Item Labels	项目标签
+Item States	项目状态
+Items cannot be dragged into clips.	无法将项目拖入片段。
+Join Tool	连接工具
+JoinViews inputs to make a stereo output.	将 JoinViews 输入合成为立体输出。
+Keep frame numbers	保留帧编号
+Keep source duration	保留源时长
+Keep the source folder structure when pasting between projects	在工程间粘贴时保留源文件夹结构
+Keep timecodes	保留时间码
+Keep timeline duration	保留时间线时长
+Keep timeline duration and ensure that current frame is preserved after retime	保留时间线时长，并确保变速后当前帧保持不变
+Key Interpolation: Cubic	关键帧插值：三次
+Key Interpolation: Linear	关键帧插值：线性
+Key Interpolation: Step	关键帧插值：阶梯
+Key Interpolation: Undefine	关键帧插值：未定义
+Key Interpolation: Unknown	关键帧插值：未知
+Key Left Tangent:	关键帧左切线：
+Key Press	按键
+Key Time:	关键帧时间：
+Key interval to be used on the curve generation.	生成曲线时使用的关键帧间隔。
+LFE Speakers	低频效果扬声器
+Layer %s already exists	图层 %s 已存在
+Left level on this current frame.	当前帧的左声道电平。
+Left surround	左环绕声

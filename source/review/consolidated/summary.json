@@ -1,0 +1,25 @@
+{
+  "ui_catalog_entries": 25148,
+  "qt_catalog_entries": 1876,
+  "identified_ui": 20935,
+  "identified_translated": 18699,
+  "identified_node_instance_rule": 501,
+  "retained_for_review": 1561,
+  "identified_missing": 0,
+  "outside_priority_untranslated_resource_candidates": 122916,
+  "readable_resource_candidates": 22655,
+  "core_readable_candidates": 7300,
+  "category_counts": {
+    "labels": 3083,
+    "options": 2228,
+    "tooltips": 3551,
+    "menus_and_panels": 16224,
+    "gizmo_display": 298
+  },
+  "limits": [
+    "Catalog coverage is not visual verification.",
+    "Resources include diagnostics, libraries, metadata and non-UI strings.",
+    "Retained groups record prior decisions, not proof that every term should remain English.",
+    "Conditional dialogs and third-party plugin UI are not exhaustively exercised."
+  ]
+}

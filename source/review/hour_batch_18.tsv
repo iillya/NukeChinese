@@ -1,0 +1,145 @@
+No output AOVs are mapped to channels. Assign at least one AOV to an output layer in the Outputs tab.	没有输出 AOV 映射到通道。请在“输出”标签页中将至少一个 AOV 分配到输出图层。
+No overlapping cameras detected	未检测到重叠相机
+No particle system	没有粒子系统
+No points found in %s	在 %s 中未找到点
+No points found to delete in %s	在 %s 中未找到可删除的点
+No reader found for extension "%s".	未找到扩展名为 "%s" 的读取器。
+No renderer selected	未选择渲染器
+No suitable points to instance at	没有适合创建实例的点
+No tracks selected.	未选择跟踪点。
+No valid camera found	未找到有效相机
+No writer found for extension "%s".	未找到扩展名为 "%s" 的写入器。
+Normally any pixels outside the output format are clipped off, as this matches what will be written to most image files. Turn this on to preserve them.	通常会裁掉输出格式范围之外的像素，以符合大多数图像文件的写入方式。开启此选项可保留这些像素。
+North Convergence	北部汇聚
+North Depth	北部深度
+North Falloff	北部衰减
+North Zone	北部区域
+Note that the dot on each side of the ### is required.	注意：### 两侧的点号都不可省略。
+Note: if the tracker messes up you need to push "clear fwd" before continuing the track or it will follow the same erroneous path.	注意：跟踪出错后，需要先点击“清除后续”再继续跟踪，否则会沿用相同的错误路径。
+Number of tracks per frame	每帧跟踪点数量
+Offset track	偏移跟踪点
+One or more source objects are not transformable	一个或多个源对象无法变换
+Overall error for the solve	解算总体误差
+Parent frame:	父级帧：
+Performs various maths operation on the inputs.	对输入执行各种数学运算。
+Planar tracking failed. This is likely due to bad tracks, or not having enough correct feature matches. Adjusting the Feature detection and tracking parameters and try again.	平面跟踪失败。可能是跟踪点质量较差，或正确的特征匹配不足。请调整特征检测和跟踪参数后重试。
+Please select the grid to be cleared.	请选择要清除的网格。
+Point outside image boundaries	点位于图像边界之外
+Post-Tracking Backwards	向后跟踪后处理
+Post-Tracking Forwards	向前跟踪后处理
+Pre-Error If Channel Limit Exceeded	通道数超限时提前报错
+Pre-Tracking Backwards	向后跟踪预处理
+Premultiply values from file (if off, then it assumes they are already premultiplied)	对文件中的数值执行预乘（关闭时假定数值已经预乘）
+Preparing stage for export	正在准备导出场景
+Prim has changed.	图元已更改。
+Prim specified is not a camera prim.	指定图元不是相机图元。
+Prim was added.	已添加图元。
+Prim was removed.	已移除图元。
+Proceeding will delete all camera keyframes and retain only the first rig definition. Are you sure?	继续将删除所有相机关键帧，仅保留第一个相机组定义。是否继续？
+Proceeding will delete all camera matches and reset the solve. Are you sure?	继续将删除所有相机匹配并重置解算。是否继续？
+Proceeding will delete all existing constraints. Are you sure?	继续将删除所有现有约束。是否继续？
+Proceeding will delete all the automatic feature tracks. Are you sure?	继续将删除所有自动特征跟踪点。是否继续？
+Proceeding will delete existing camera matches and the solve will need to be updated. Are you sure?	继续将删除现有相机匹配，解算需要更新。是否继续？
+Proceeding will delete existing grades. Are you sure?	继续将删除现有调色设置。是否继续？
+Proceeding will overwrite the current solve. Are you sure?	继续将覆盖当前解算。是否继续？
+Proceeding will reset any manual changes to cameras. Are you sure?	继续将重置所有手动相机调整。是否继续？
+Proceeding will reset existing cameras. Are you sure?	继续将重置现有相机。是否继续？
+Proceeding will reset existing warp. Are you sure?	继续将重置现有扭曲。是否继续？
+Proceeding will reset the existing camera matches. Are you sure?	继续将重置现有相机匹配。是否继续？
+Quad View	四视图
+RMS Error:	均方根误差：
+Read the samples exactly 'as is' without processing.	按原样读取采样，不作处理。
+Reading keyframe previews...	正在读取关键帧预览...
+Realigning Reference frames	正在重新对齐参考帧
+Reference: Make instances using references. This is cheaper, but has different behaviour as the source prim is still 'live' and downstream changes to it will affect the instances.	引用：使用引用创建实例。此方式开销较低，但源图元仍保持关联，因此下游对源图元的修改也会影响实例。
+Reject outliers	剔除异常值
+Render interface is not available for the selected renderer	所选渲染器没有可用的渲染接口
+Render interface is not initialized	渲染接口尚未初始化
+Render interface is not initialized!	渲染接口尚未初始化！
+RenderProduct prim path is invalid:	RenderProduct 图元路径无效：
+RenderSettings prim path is invalid:	RenderSettings 图元路径无效：
+Renderer knob not found	未找到渲染器参数
+Requested input is missing alpha	所需输入缺少 Alpha
+Requires a camera input	需要相机输入
+Reset tracks	重置跟踪点
+Resize track	调整跟踪点大小
+Returns a constant value over all 3D space. This is often useful in conjuction with FieldMath.	在整个三维空间内返回恒定值，通常可与 FieldMath 配合使用。
+Returns the input point unchanged. This is often useful in conjuction with FieldMath.	原样返回输入点，通常可与 FieldMath 配合使用。
+Select edge loops	选择循环边
+Selected frame range outside of input range	所选帧范围超出输入范围
+Selected renderer not supported on current hardware.	当前硬件不支持所选渲染器。
+Set AOV Channel	设置 AOV 通道
+Set User Track 3D Position	设置用户跟踪点的三维位置
+Set the channel to use for masking.	设置用于遮罩的通道。
+Set the channel to use for matting.	设置用于生成蒙版的通道。
+Set the left and right views to use.	设置要使用的左右视图。
+Set the rig type.	设置相机组类型。
+Sets the center angle from the XZ plane.	设置相对于 XZ 平面的中心角度。
+Sets the extent to which the input image wraps around the object vertically without extrapolating from the image edges.	设置输入图像在垂直方向包裹物体的范围，不从图像边缘向外推算。
+Sets the sweep angle from the XZ plane.	设置相对于 XZ 平面的扫掠角度。
+Settings for stereo stitching.	立体拼接设置。
+Settings for the convergence depth grading.	汇聚深度调整设置。
+Settings for vector generation.	向量生成设置。
+Six or more 3D positions are required to align the solve.	对齐解算需要至少六个三维位置。
+Size of the points.	点的大小。
+Solve error!	解算错误！
+Solve error: Invalid camera dimensions!	解算错误：相机尺寸无效！
+South Convergence	南部汇聚
+South Depth	南部深度
+South Falloff	南部衰减
+South Zone	南部区域
+Spherical Harmonics	球谐函数
+Stage comparison failed	场景比较失败
+Stitch camera images to produce a seamless panorama.	拼接相机图像，生成无缝全景图。
+Swizzles components from one of more inputs fields.	重排一个或多个输入场的分量。
+The bounds calculated is an empty box.	计算得到的边界框为空。
+The camera solve failed.	相机解算失败。
+The convergence depth value (in metres) to use for the equator region (the middle of the lat-long image).	赤道区域（经纬度图像中部）使用的汇聚深度值，单位为米。
+The convergence depth value (in metres) to use for the north region (the top of the lat-long image).	北部区域（经纬度图像顶部）使用的汇聚深度值，单位为米。
+The convergence depth value (in metres) to use for the south region (the bottom of the lat-long image).	南部区域（经纬度图像底部）使用的汇聚深度值，单位为米。
+The direction and magnitude of the vector are applied. The position of the vector has no effect.	应用向量的方向和大小，向量的位置不起作用。
+The following frame sets are not connected:	以下帧组未连接：
+The index attribute '%s' contains no integer values	索引属性 '%s' 不包含整数值
+The index attribute '%s' does not exist	索引属性 '%s' 不存在
+The light will be cone shaped at smaller angles and behave more like a spot light.	角度较小时，灯光呈锥形，更接近聚光灯。
+The north convergence value will be used for the spherical projection at latitudes above this value.	高于此纬度的球面投影将使用北部汇聚值。
+The projector is not valid. Please set it up correctly.	投影器无效。请正确设置。
+The root camera is undefined, cannot solve keyframes	根相机未定义，无法解算关键帧
+The scale, rotation and translation of the noise field is set by the transform controls.	噪波场的缩放、旋转和平移由变换控件设置。
+The selected group is empty. Use 'Vertex Selection' in the 3D viewer to select points and the right-click context menu to create groups or add points to existing groups.	所选组为空。请在三维查看器中使用“顶点选择”选取点，再通过右键菜单创建组或将点添加到现有组。
+The size of each particle. If the 'particle' input is geometry, the instance of that geometry at each particle will be affected by this value.	每个粒子的大小。如果“粒子”输入为几何体，此值将影响各粒子位置上的几何体实例。
+The source and targets cannot be the same objects	源对象与目标对象不能相同
+The south convergence value will be used for the spherical projection at latitudes below this value.	低于此纬度的球面投影将使用南部汇聚值。
+The target object is not transformable	目标对象无法变换
+The target point is vertex or face but the target object is not a point-based prim	目标点为顶点或面，但目标对象不是基于点的图元
+The views are undefined for the stereo pair.	尚未为立体图像对定义视图。
+The views are undefined for the stereo pair. Please set 'Views to Use'.	尚未为立体图像对定义视图。请设置“使用的视图”。
+The voxel size must be a number greater than 0.	体素大小必须大于 0。
+The y-axis points in the direction the particles were initially emitted, unless a ParticleMotionAlign node is used to align them along their current direction of motion.	Y 轴指向粒子最初的发射方向；若使用 ParticleMotionAlign 节点，则沿粒子的当前运动方向对齐。
+There are insufficient frames to solve the camera motion.	帧数不足，无法解算相机运动。
+There are no cameras to solve.	没有可解算的相机。
+There are no solved cameras to refine.	没有可优化的已解算相机。
+There are no valid points to use to refine the solve.	没有可用于优化解算的有效点。
+This PlanarTracker node cannot be used for tracking. The current planar tracking workflows require that PlanarTracker nodes be created through a Roto or RotoPaint node.	此 PlanarTracker 节点无法用于跟踪。当前平面跟踪流程要求通过 Roto 或 RotoPaint 节点创建 PlanarTracker 节点。
+This can be used to reduce memory usage when exporting large animated scenes at the cost of longer export times. This will produce the same results as a non-stitched export.	此选项可在导出大型动画场景时减少内存用量，但会增加导出时间。结果与未拼接导出相同。
+This is an optional node: the ParticleEmitter is able to move particles on its own.	此节点为可选节点：ParticleEmitter 自身即可移动粒子。
+This is currently limited to the primitive shapes present in Nuke (sphere, cylinder, plane), or a custom geometry input.	目前仅支持 Nuke 内置基本形状（球体、圆柱体、平面）或自定义几何体输入。
+This is equivalent to placing a GeoBreakLayer immediately after this node.	这相当于在此节点后紧接一个 GeoBreakLayer 节点。
+This is useful if you know the pattern has changed and you want to force the tracker to use the current pattern without setting a keyframe.	当图案已经改变，需要强制跟踪器使用当前图案而不设置关键帧时，可使用此选项。
+This track operation will clear existing track data	此跟踪操作将清除现有跟踪数据
+This type is not supported yet	尚不支持此类型
+This will be ignored if you're using geometry as the particle representation.	使用几何体表示粒子时，将忽略此设置。
+Three or more 3D positions are required to align the solve.	对齐解算需要至少三个三维位置。
+Threshold on minimum track length	最小跟踪长度阈值
+Threshold on the maximum reprojection error	最大重投影误差阈值
+Threshold on the maximum track error	最大跟踪误差阈值
+To connect these sets, create and key several user tracks between frames in each set.	要连接这些组，请在各组的帧之间创建多个用户跟踪点并设置关键帧。
+Track Length:	跟踪长度：
+Track range	跟踪范围
+Track user tracks	跟踪用户跟踪点
+Tracking Backwards	正在向后跟踪
+Tracking Forwards	正在向前跟踪
+Tracking failure for view %d at frame %d!	视图 %d 在第 %d 帧跟踪失败！
+Tracking failure!	跟踪失败！
+Tracking frame: %d	正在跟踪第 %d 帧
+Treat the file as discrete samples with the front and back being the same.  This is only relevant for deep opacity files, color deep compositing files are always discrete.	将文件视为前后深度相同的离散采样。此选项仅适用于深度不透明度文件，彩色深度合成文件始终使用离散采样。

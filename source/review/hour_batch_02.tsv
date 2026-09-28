@@ -1,0 +1,72 @@
+Edge Timecode	边缘时间码
+Effect '%s' not found	找不到效果“%s”
+Effect failed to license	效果许可证验证失败
+Effect has no project	效果没有所属工程
+Effect has no sequence	效果没有所属序列
+Effect has no track	效果没有所属轨道
+Effect is bad, cannot render.	效果无效，无法渲染。
+Effect must be on the same track as a TrackItem	效果必须与轨道项目位于同一轨道
+Effect raised an error during render.	效果在渲染时发生错误。
+Effects Render Process	效果渲染进程
+Effects Selector	效果选择器
+Elapsed time (ms):	已用时间（毫秒）：
+Empty Node Name Detected	检测到空节点名称
+Empty directory path	目录路径为空
+Empty frame range	帧范围为空
+Enable this option to asssume drop frame if it can't be determined from the file.	启用此选项后，如果无法从文件确定时间码类型，将按丢帧时间码处理。
+Enable to display image sequences as a single line item in the file list.	启用后，图像序列将在文件列表中显示为单个项目。
+Enabling this preference will cause the unselectedclones of selected clones to be highlighted.	启用此偏好后，所选克隆节点对应的未选中克隆节点也会高亮显示。
+Enter the number of days to roam for:	输入许可证漫游天数：
+Eraser Tool	橡皮擦工具
+Error Code :	错误代码：
+Error Console.1	错误控制台.1
+Error creating Clip from MediaSource	从媒体源创建片段时出错
+Error creating clip from MediaSource	从媒体源创建片段时出错
+Error creating clip from path	从路径创建片段时出错
+Error creating sequence with name	创建指定名称的序列时出错
+Error creating thumbnail	创建缩略图时出错
+Error creating thumbnail or thumbnails are currently disabled	创建缩略图时出错，或当前已禁用缩略图
+Error fetching image.	获取图像时出错。
+Error in Python code	Python 代码错误
+Error in conforming pixel types	匹配像素类型时出错
+Error in gathering pending crash reports	收集待处理崩溃报告时出错
+Error initialising "About" screen.	初始化“关于”页面时出错。
+Error loading file %s.  %s doesn't allow rendering to an external frameserver.	加载文件 %s 时出错。%s 不允许使用外部帧服务器渲染。
+Error loading monitor out plugin:	加载监视器输出插件时出错：
+Error parsing AAF file.	解析 AAF 文件时出错。
+Error reading animation cubic curve: Invalid token found. Curve data may be corrupt.	读取动画三次曲线时出错：发现无效标记，曲线数据可能已损坏。
+Error reading animation curve: missing keys. Curve data may be corrupt.	读取动画曲线时出错：缺少关键帧，曲线数据可能已损坏。
+Error reading from %s; error: %s	读取 %s 时出错；错误：%s
+Error reading image info.	读取图像信息时出错。
+Error renaming temporary file to final: %s	将临时文件重命名为最终文件时出错：%s
+Error setting up the PlanarTracker's knobs for Roto tracking.	为遮罩跟踪设置平面跟踪器控件时出错。
+Error while loading	加载时出错
+Error while saving a project	保存工程时出错
+Error writing	写入错误
+Error writing: %s	写入错误：%s
+Error(s) found while importing this timeline	导入此时间线时发现错误
+Error: (%1) not found	错误：找不到（%1）
+Event data saved to '%1'	事件数据已保存到“%1”
+Event hit test mode:	事件命中测试模式：
+Every new line creates a new item in the enumeration pulldown.	每一行都会在枚举下拉列表中创建一个项目。
+Every new line creates a new item in the list pulldown.	每一行都会在下拉列表中创建一个项目。
+Example formats are DPXs and some QuickTimes.	示例格式包括 DPX 和部分 QuickTime 格式。
+Example formats are JPEGs and some QuickTimes.	示例格式包括 JPEG 和部分 QuickTime 格式。
+Example formats are typical EXRs.	示例格式包括常见的 EXR 格式。
+Exclude patterns:	排除模式：
+Execute is not currently permitted on this knob	当前不允许执行此控件
+Execute is not permitted on this knob in Nuke Assist	Nuke Assist 不允许执行此控件
+Exit Nuke.	退出 Nuke。
+Expand Tracks	展开轨道
+Expire Date	到期日期
+Expire Date: %s	到期日期：%s
+Expire date	到期日期
+Exporting sequence	正在导出序列
+Expression Editor	表达式编辑器
+External Media Track Name:	外部媒体轨道名称：
+External frameserver rendering is not allowed in %s.	%s 不允许使用外部帧服务器渲染。
+Extra Translate X:	附加 X 平移：
+Extra Translate Y:	附加 Y 平移：
+Extra Translate Z:	附加 Z 平移：
+Extra Translate:	附加平移：
+Extra frames may be rendered to allow interpolation between frames.	可能会渲染额外帧，以便在帧间进行插值。

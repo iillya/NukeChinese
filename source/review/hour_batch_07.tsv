@@ -1,0 +1,100 @@
+Pen pressure changes the size of the brush.	笔压改变笔刷尺寸。
+Percentage Used	已用百分比
+Percentage Used:	已用百分比：
+Performance timing is not enabled.	尚未启用性能计时。
+Personal Microphone	个人麦克风
+Pick Knobs to Add	选择要添加的控件
+Pick metadata key	选择元数据键
+Picture-in-picture: Content placed on 2 tracks	画中画：内容位于两条轨道上
+Pin Tool	图钉工具
+Pivot Point X:	轴心 X：
+Pivot Point Y:	轴心 Y：
+Pivot Point Z:	轴心 Z：
+Pivot Point:	轴心：
+Pixel Analyzer.1	像素分析器.1
+Pixel list is empty, nothing to track.	像素列表为空，没有可跟踪的内容。
+Pixel list is invalid.	像素列表无效。
+Planar Track	平面跟踪
+Planar Track Apparent Motion	平面跟踪表观运动
+Playback cache	播放缓存
+Playhead in time has not been set	未设置播放头入点时间
+Playhead out time has not been set	未设置播放头出点时间
+Please add clips to a track before adding to the Contact Sheet.	添加到联系表前，请先将片段添加到轨道。
+Please cancel execution before closing the script.	关闭脚本前，请先取消执行。
+Please choose one of the following nodes to use as the group's output:	请选择下列节点之一作为分组输出：
+Please ensure the .nk script contains a valid Write node and does not contain any nodes in an error state.	请确保 .nk 脚本包含有效的写入节点，且没有处于错误状态的节点。
+Please ensure the .nk scripts contain a valid Write node and do not contain any nodes in an error state.	请确保这些 .nk 脚本包含有效的写入节点，且没有处于错误状态的节点。
+Please fix the error and reload.	请修复错误后重新加载。
+Please give your format a name	请为格式命名
+Please modify the value of DiskCachePath in the preferences	请在偏好设置中修改 DiskCachePath 的值
+Please position the playhead over a valid clip before performing the cloning operation.	执行克隆操作前，请将播放头移至有效片段上。
+Please provide a valid email address or leave the field blank.	请输入有效的电子邮箱地址，或将此字段留空。
+Please provide a valid hostname or IP address.	请输入有效的主机名或 IP 地址。
+Please see the User Guide for details.	详情请参阅用户指南。
+Please see the user guide for details.	详情请参阅用户指南。
+Please select a clip or a track to paste the soft effect(s).	请选择片段或轨道以粘贴软效果。
+Please use a newer version of Hiero to open this file.	请使用更新版本的 Hiero 打开此文件。
+Plots the incoming image on a histogram and allows linear and gamma corrections.	以直方图绘制输入图像，并允许进行线性和伽马校正。
+Poster Frame Layer	封面帧图层
+Precomp Error	预合成错误
+Preferred transfer is not available in the current config.	当前配置中没有可用的首选传递函数。
+Press this to write the particle simulation to the location specified above	点击此按钮，将粒子模拟写入上方指定的位置
+Pressure Affects Hardness	笔压影响硬度
+Pressure Affects Opacity	笔压影响不透明度
+Pressure Affects Width	笔压影响宽度
+Previous Input (A Side)	上一个输入（A 侧）
+Previous Input (B Side)	上一个输入（B 侧）
+Prim specified is not a light prim.	指定的图元不是灯光图元。
+Primary timecode not found in AAF file	在 AAF 文件中找不到主时间码
+Pro Audio	专业音频
+Problem closing file.	关闭文件时出现问题。
+Problem finding video track. May be caused by AAF filess containing only audio data.	查找视频轨道时出现问题。AAF 文件可能仅包含音频数据。
+Problem initialising AAF toolkit - try reinstallation to standard paths.	初始化 AAF 工具包时出现问题，请尝试重新安装到标准路径。
+Problem obtaining sequence timecode.	获取序列时间码时出现问题。
+Problem reading file - corrupt or outside of specification.	读取文件时出现问题，文件可能已损坏或不符合格式规范。
+Problems reading %%(FileName)%%.	读取 %%(FileName)%% 时出现问题。
+Processing Microphone Array	处理麦克风阵列
+Profiling cannot be executed due to one or more nodes in error	一个或多个节点处于错误状态，无法执行性能分析
+Progress Bars	进度条
+Progress Task.	进度任务。
+Project %1 is a %2 project. Player cannot overwrite that project. Please select a different name for the project.	工程 %1 是一个 %2 工程。播放器无法覆盖该工程，请为工程选择其他名称。
+Project %1 is the original %2 project. Player cannot overwrite that project. Please select a different name for the project.	工程 %1 是原始 %2 工程。播放器无法覆盖该工程，请为工程选择其他名称。
+Project Defaults	工程默认值
+Project Fps	工程帧率
+Project Items	工程项目
+Project View	工程视图
+Project View (Comp Render)	工程视图（合成渲染）
+Project already open	工程已打开
+Project auto-saving failed!	工程自动保存失败！
+Project bin content detail view.	工程素材箱内容详细视图。
+Project bin content list view.	工程素材箱内容列表视图。
+Project bin content thumbnail view.	工程素材箱内容缩略图视图。
+Project is already open.	工程已打开。
+Project loading has been cancelled.	工程加载已取消。
+Properties Bin	属性素材箱
+Properties View	属性视图
+Provide a set of user-editable lookup curves.	提供一组可由用户编辑的查找曲线。
+Publish Live Group	发布实时分组
+Publish the contents of this LiveGroup to a nuke script.	将此 LiveGroup 的内容发布为 Nuke 脚本。
+Python Custom Knob	Python 自定义控件
+Python Dev Guide	Python 开发指南
+Python Rules:	Python 规则：
+Python files (*.py)	Python 文件（*.py）
+Python version mismatch: module was compiled for Python %s, but the interpreter version is incompatible: %s.	Python 版本不匹配：模块针对 Python %s 编译，但解释器版本不兼容：%s。
+Quad Link - SqDv	四链路 - SqDv
+Quad Link - TSI	四链路 - TSI
+Quad Stereo	四路立体声
+Quantizer Max	量化器最大值
+Quantizer Min	量化器最小值
+Query Clear	清空查询
+Quick Export only supports exporting a sequence	快速导出仅支持导出序列
+Quick Export only supports exporting one sequence at a time	快速导出一次仅支持导出一个序列
+QuickTime Atom Viewer:	QuickTime Atom 查看器：
+Quicktime MOV parse failed	QuickTime MOV 解析失败
+R3D file timecode	R3D 文件时间码
+Raw Project View:	原始工程视图：
+Raw Timeline View:	原始时间线视图：
+Razor All	切开全部
+Razor All Many	多点切开全部
+Razor Many	多点切开
+Razor Selected	切开所选项

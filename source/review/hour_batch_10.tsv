@@ -1,0 +1,75 @@
+Start in Indie mode	以 Indie 模式启动
+Start keeping track of accumulated time on the performance timers, and display the accumulated time in the DAG.	开始累计性能计时，并在节点图中显示累计时间。
+Start keeping track of events in the event graph.	开始在事件图中记录事件。
+Start new line	开始新行
+Start standard Nuke	启动标准 Nuke
+Static Text	静态文字
+Static frame - use a fixed frame, as specified on the Node tab for each node, for the postage stamp.	静态帧：节点缩略图使用各节点“节点”标签页指定的固定帧。
+Stereo Left View	立体左眼视图
+Stereo Modes	立体模式
+Stereo Right View	立体右眼视图
+Stop Export Job	停止导出任务
+Stop keeping track of accumulated time on the performance timers, and cease displaying the accumulated time in the DAG.	停止累计性能计时，并停止在节点图中显示累计时间。
+Stop keeping track of events in the event graph.	停止在事件图中记录事件。
+Successfully saved crash report information to '%1'	崩溃报告信息已保存到“%1”
+Superimposed onto next track	叠加到下一条轨道
+Supplied path doesn't exist or is not executable.	指定路径不存在，或无法执行。
+Suppresses the confirmation dialog when importing new data	导入新数据时不显示确认对话框
+Swaps the current grid state between the normal grid and a stack view grid.	在普通网格与堆叠视图网格之间切换当前网格状态。
+Switch to use the cached particle simulation if found.	若存在粒子模拟缓存，则切换为使用该缓存。
+Sync project item name	同步工程项目名称
+Tag Frame	标记帧
+Tag Sequence	标记序列
+Tag clip	标记片段
+Tag found in include and exclude lists	同一标签同时出现在包含与排除列表中
+Tag this frame	标记此帧
+Tag track item	标记轨道项目
+Target fps:	目标帧率：
+Target interval:	目标间隔：
+Task '%1' reported errors:	任务“%1”报告了错误：
+Task '%1' reported warnings:	任务“%1”报告了警告：
+Team Login *	团队登录 *
+Team Login Roaming *	团队登录漫游 *
+Text Tool	文字工具
+The Time Edits Behaviours settings allow you to choose the effect of editing each time field.	“时间编辑行为”设置允许选择编辑各时间字段时产生的效果。
+The available AOVs depend on the active Hydra render delegate.	可用的 AOV 取决于当前启用的 Hydra 渲染委托。
+The background render suffered an unknown error.	后台渲染发生未知错误。
+The background rendered crashed for some reason.	后台渲染器因未知原因崩溃。
+The background renderer timed out.	后台渲染器超时。
+The bounding box exceeds the maximum resolution allowed in Non-commercial mode	边界框超过非商业模式允许的最大分辨率
+The clips and sequence have different frame rates. You may:	片段与序列的帧率不同。可以选择：
+The content written into the structure is defined by the export task selected here.	写入此结构的内容由此处选择的导出任务决定。
+The file "%1" is not a valid project.	文件“%1”不是有效的工程。
+The file is not a Foundry panel layout version 1.0 file.	此文件不是 Foundry 面板布局 1.0 版文件。
+The folder "%1" does not exist.	文件夹“%1”不存在。
+The folder "%1" is not writable. Check that you have permissions to write the file.	文件夹“%1”无法写入，请检查是否拥有文件写入权限。
+The font filename or faceIndex is out of sync. Please reselect the font from the combobox.	字体文件名或字形索引不同步，请在下拉列表中重新选择字体。
+The image folder "%1" does not exist, is unreadable or not a folder.	图像文件夹“%1”不存在、无法读取，或不是文件夹。
+The label that will be used for the variable in the global panel.	在全局面板中用于此变量的标签。
+The localization storage limit has been reached.	已达到本地化存储上限。
+The login code has now expired.  Please click back and then try again to get a new code and activate your device.	登录代码已过期。请点击返回后重试，以获取新代码并激活设备。
+The matched objects here will be illuminated by this light.	此处匹配的对象将受到此灯光照明。
+The matched objects here will receive shadowing from this light.	此处匹配的对象将接收此灯光产生的阴影。
+The maximum amount of RAM to use for storing audio waveforms.	用于存储音频波形的最大内存量。
+The media could not be conformed	媒体无法完成套片
+The media is loading	媒体正在加载
+The media was successfully conformed and its timecode is correct	媒体已成功套片，且时间码正确
+The media was successfully conformed, but the timecode is currently incorrect	媒体已成功套片，但当前时间码不正确
+The minidump file at '%1' does not exist	小型转储文件“%1”不存在
+The name is the same as an existing format.	此名称与已有格式相同。
+The name must contain at least one alphanumeric character.	名称必须至少包含一个字母或数字。
+The non-selected behavior will happen when the button is ctrl-clicked.	按住 Ctrl 点击按钮时，将执行未选中的行为。
+The number of threads to allow OpenEXR to use. Set to 0 to manage automatically	允许 OpenEXR 使用的线程数。设为 0 可自动管理
+The project could not be autosaved.	工程无法自动保存。
+The project could not be opened.	工程无法打开。
+The project could not be saved.	工程无法保存。
+The project is currently open in %1. Do you wish to discard the changes and load it again?	工程当前已在 %1 中打开。是否放弃更改并重新加载？
+The report is deleted afterwards.	报告随后将被删除。
+The root node's position is undefined.	根节点的位置未定义。
+The sample rate of this audio read.	此音频读取的采样率。
+The scene contains no tracking information.	场景中没有跟踪信息。
+The selected codec	所选编解码器
+The selected personal bundle licenses could not be installed.	无法安装所选个人捆绑许可证。
+The selected personal licenses could not be installed.	无法安装所选个人许可证。
+The selected track(s) contained clips.	所选轨道包含片段。
+The source for the sample rate.	采样率来源。

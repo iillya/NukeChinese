@@ -1,0 +1,15 @@
+{
+  "id": "NukeChinese",
+  "payload": {
+    "nuke.ico": "icon/nuke.ico",
+    "NukeChineseHook.dll": "build/out/NukeChineseHook.dll",
+    "qt5/NukeChineseHook.dll": "build/compat/qt5.15.2/NukeChineseHook.dll",
+    "NukeChineseLauncher.exe": "build/out/NukeChineseLauncher.exe",
+    "NukeXChineseLauncher.exe": "build/out/NukeXChineseLauncher.exe",
+    "NukeStudioChineseLauncher.exe": "build/out/NukeStudioChineseLauncher.exe",
+    "translations/dictionary_ui_zh.json": "source/translations/dictionary_ui_zh.json",
+    "translations/dictionary_qm_zh.json": "source/translations/dictionary_qm_zh.json",
+    "qt5/translations/dictionary_ui_zh.json": "source/translations/dictionary_ui_zh.json",
+    "qt5/translations/dictionary_qm_zh.json": "build/compat/qt5.15.2/dictionary_qm_zh.json"
+  }
+}

@@ -1,0 +1,103 @@
+Saturation correction applied after any monitor colorspace conversion, quantization, and dithering for display.	在监视器色彩空间转换、量化和显示抖动之后应用饱和度校正。
+Save Project (%1)	保存工程（%1）
+Save Project As (%1)...	工程另存为（%1）...
+Saving Document	正在保存文档
+Saving project	正在保存工程
+Scrub Tool	拖动预览工具
+Search image does not have correct dimensions.	搜索图像尺寸不正确。
+Search image pyramid contains an invalid mask channel index.	搜索图像金字塔包含无效的遮罩通道索引。
+Search mask image does not have correct dimensions.	搜索遮罩图像尺寸不正确。
+Search mask pyramids have different dimensions.	搜索遮罩金字塔的尺寸不同。
+Searching for Media	正在搜索媒体
+Searching for clip matches...	正在搜索匹配片段...
+See Error Console for more details	详情请查看错误控制台
+Select all Knobs that will be copied into the User tab. Select multiple items with Ctrl-click. Crossed out Knobs can not be copied.	选择要复制到“用户”标签页的控件。按住 Ctrl 点击可多选。带删除线的控件无法复制。
+Selected curve	所选曲线
+Selected preset is not valid for use with Create Comp.  It must contain a Nuke Project File with a Write node.	所选预设不能用于“创建合成”。预设必须包含带写入节点的 Nuke 工程文件。
+Selected time is wrong. Negative times and overlapping track items are not supported. Please select different time	所选时间无效。不支持负时间或重叠的轨道项目，请选择其他时间
+Selecting "No" will delete %3.	选择“否”将删除 %3。
+Selection contained only audio tracks or clips.	所选内容仅包含音频轨道或片段。
+Selection contained only transitions.	所选内容仅包含转场。
+Selector Mode	选择器模式
+Send Failed - Invalid email	发送失败 - 邮箱地址无效
+Send Report	发送报告
+Sequence Properties	序列属性
+Sequence does not belong to a project	序列不属于任何工程
+Sequence must belong to a project	序列必须属于某个工程
+Sequences cannot be added to other sequences.	无法将序列添加到其他序列中。
+Sequential Clone	顺序克隆
+Sequential Paste	顺序粘贴
+Sequential Replace Clone	顺序替换克隆
+Sequential Replace Paste	顺序替换粘贴
+Serial Number:	序列号：
+Serial Number: %s	序列号：%s
+Server Connection Added	已添加服务器连接
+Set Secondary Input to	将次要输入设为
+Sets how meshes are rendered in the viewer based on different subdivision models:	设置查看器根据不同细分模型渲染网格的方式：
+Sets the default caching mode on all newly created sequences	设置所有新建序列的默认缓存模式
+Sets the number of columns on a Contact Sheet Page.	设置联系表页面的列数。
+Sets the number of rows on a Contact Sheet Page.	设置联系表页面的行数。
+Sets whether to use the value set for General > Project Directory or a custom path as the root directory for exports.	设置导出根目录使用“常规 > 工程目录”的值，还是自定义路径。
+Setting the OCIO Roles behavior from within the application is disabled.	已禁用应用程序内部的 OCIO 角色行为设置。
+Shift+H to cycle mode.	按 Shift+H 循环切换模式。
+Shifts convergence so that tracked point appears at screen-depth.	调整会聚，使跟踪点位于屏幕深度。
+Shoot Time	拍摄时间
+Shorter focal lengths increase the field of view angle, capturing more of a given scene.	焦距越短，视角越大，能够拍摄更多场景内容。
+Shot Name	镜头名称
+Shot Preset:	镜头预设：
+Should translation be rounded to integer.	是否将平移值取整。
+Shows current page and number of available pages.	显示当前页和可用页数。
+Shows when Nuke has made a request to the server to obtain a licence or release a licence	显示 Nuke 向服务器请求获取或释放许可证的时间
+Simulating particles, frame %f	正在模拟粒子，帧 %f
+Single Link	单链路
+Single Link - TSI	单链路 - TSI
+Single shot	单个镜头
+Skip duplicates	跳过重复项
+Skipped cloning of %1 %2 effect%3.	已跳过 %1 %2 效果%3的克隆。
+Slide Clip	滑动片段
+Slip Clip	滑移片段
+Slip Clips	滑移片段
+Slip source	滑移源
+Snapshots are only supported for BinItems holding Sequences	只有包含序列的素材箱项目支持快照
+Soft Effects	软效果
+Soft trimed	已软修剪
+Soft trims are disabled.	已禁用软修剪。
+Soft trims are disabled. Use enableSoftTrims.	已禁用软修剪。请使用 enableSoftTrims 启用。
+Some clips cannot be pasted as they have been deleted from the project.	部分片段已从工程中删除，无法粘贴。
+Some hardware does not currently support this option.	部分硬件目前不支持此选项。
+Some html is accepted.	支持部分 HTML。
+Some media files could not be opened.	部分媒体文件无法打开。
+Some or all of the selected layers or shapes already belong to a tracking layer.	部分或全部所选图层或形状已属于某个跟踪图层。
+Sort Menu	排序菜单
+Sort Menu Options	排序菜单选项
+Sound Reel	声音卷号
+Source Duration	源时长
+Source Media	源媒体
+Source Out	源出点
+Source UMID	源 UMID
+Source duration will change according to new speed	源时长将根据新速度变化
+Source file changed:	源文件已更改：
+Source image for this stroke	此笔划的源图像
+Space separated list of patterns, files that match any of the patterns will be excluded from the conform process.	以空格分隔的模式列表。匹配任一模式的文件将被排除在套片过程之外。
+Space separated list of patterns, files that match any of the patterns will not be imported.	以空格分隔的模式列表。匹配任一模式的文件不会被导入。
+SplineWarp Join	样条变形连接
+SplineWarp Reverse	样条变形反向
+SplineWarp Unjoin	样条变形取消连接
+Split Views to Tracks	将视图拆分到轨道
+Split all knobs	拆分所有控件
+Split input not set-up for tracking.	拆分输入尚未设置为可跟踪。
+Split off	拆分
+Split sequences.	拆分序列。
+SplitWipe Tool	分割划像工具
+Spreadsheet View	表格视图
+Src Atop	源置顶
+Src Duration	源时长
+Src Out	源出点
+Src Reel	源卷号
+Src Timecode	源时间码
+Stack histograms vertically	垂直堆叠直方图
+Stage invalid	场景无效
+Standard Subtrack	标准子轨道
+Start Date: %s	开始日期：%s
+Start NukeX	启动 NukeX
+Start Sample	起始样本

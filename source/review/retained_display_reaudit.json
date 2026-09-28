@@ -1,0 +1,3318 @@
+{
+  "-depth": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ZBlur.math:enum",
+    "ZDefocus2.math:enum"
+  ],
+  "-direct": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ZDefocus2.math:enum"
+  ],
+  ".blut": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GenerateLUT.file_type:enum"
+  ],
+  ".cube": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GenerateLUT.file_type:enum"
+  ],
+  "@AutoKey": [
+    "GridWarp3.toolbar_autokey:label"
+  ],
+  "@AxisIcon": [
+    "plugins\\ParticleColorByAge.gizmo:l",
+    "plugins\\ParticleConstrainToSphere.gizmo:l",
+    "plugins\\ParticleCylinderFlow.gizmo:l",
+    "plugins\\ParticleDirection.gizmo:l",
+    "plugins\\ParticleKill.gizmo:l",
+    "Axis2.snap_menu:label",
+    "Axis3.snap_menu:label",
+    "Axis4.snap_menu:label",
+    "BakedPointCloud.snap_menu:label",
+    "BakedPointCloudMesh.snap_menu:label",
+    "C_CameraIngest2_1.snap_menu:label",
+    "C_CameraSolver2_1.snap_menu:label",
+    "Camera2.snap_menu:label",
+    "Camera3.snap_menu:label",
+    "Camera4.snap_menu:label",
+    "CameraTracker.snap_menu:label",
+    "Card.snap_menu:label",
+    "Card2.snap_menu:label",
+    "Card3D.snap_menu:label",
+    "Cube.snap_menu:label",
+    "Cylinder.snap_menu:label",
+    "DirectLight.snap_menu:label",
+    "DirectLight1.snap_menu:label",
+    "EditGeo.transform_snap_menu:label",
+    "EditGeo.snap_menu:label",
+    "Environment.snap_menu:label",
+    "EnvironmentLight.snap_menu:label",
+    "FieldDeform.snap_menu:label",
+    "FieldShape.snap_menu:label",
+    "FieldTransform.snap_menu:label",
+    "FieldVortex.snap_menu:label",
+    "FieldVortexRing.snap_menu:label",
+    "FishEye.snap_menu:label",
+    "GeoBakedMesh.snap_menu:label",
+    "GeoBakedPointCloud.snap_menu:label",
+    "GeoBakedPointCloudMesh.snap_menu:label",
+    "GeoBakedPoints.snap_menu:label",
+    "GeoCamera.snap_menu:label",
+    "GeoCard.snap_menu:label",
+    "GeoConstrain.snap_menu:label",
+    "GeoCube.snap_menu:label",
+    "GeoCylinder.snap_menu:label",
+    "GeoEditLight.snap_menu:label",
+    "GeoInstance.snap_menu:label",
+    "GeoNoise.snap_menu:label",
+    "GeoPoints.snap_menu:label",
+    "GeoTransform.snap_menu:label",
+    "GeoTriangle.snap_menu:label",
+    "GeoXform.snap_menu:label",
+    "ImageField.snap_menu:label",
+    "Light2.snap_menu:label",
+    "Light3.snap_menu:label",
+    "Light4.snap_menu:label",
+    "ModelBuilderGeo.snap_menu:label",
+    "Modeler.snap_menu:label",
+    "ModifyRIB.snap_menu:label",
+    "ParticleBlinkScript.snap_menu:label",
+    "ParticleBounce.bounceaxis_snap_menu:label",
+    "ParticleBounce.snap_menu:label",
+    "ParticleColorByAge.snap_menu:label",
+    "ParticleConstrainToSphere.snap_menu:label",
+    "ParticleCurve.snap_menu:label",
+    "ParticleCylinderFlow.snap_menu:label",
+    "ParticleDirection.snap_menu:label",
+    "ParticleDirectionalForce.snap_menu:label",
+    "ParticleDrag.snap_menu:label",
+    "ParticleDrag2.snap_menu:label",
+    "ParticleEmitter.snap_menu:label",
+    "ParticleExpression.snap_menu:label",
+    "ParticleGravity.snap_menu:label",
+    "ParticleKill.snap_menu:label",
+    "ParticleLookAt.snap_menu:label",
+    "ParticleMotionAlign.snap_menu:label",
+    "ParticlePointForce.snap_menu:label",
+    "ParticleSpeedLimit.snap_menu:label",
+    "ParticleTurbulence.snap_menu:label",
+    "ParticleVortex.snap_menu:label",
+    "ParticleWind.snap_menu:label",
+    "PointLight.snap_menu:label",
+    "ReadGeo2.snap_menu:label",
+    "SimpleAxis.snap_menu:label",
+    "Sphere.snap_menu:label",
+    "SpotLight1.snap_menu:label",
+    "Spotlight.snap_menu:label",
+    "Transform3D.snap_menu:label"
+  ],
+  "@BuildUp": [
+    "Roto.toolbar_buildup:label",
+    "RotoPaint.toolbar_buildup:label"
+  ],
+  "@Camera": [
+    "C_GlobalWarp2_1.rectilinearProjection:label"
+  ],
+  "@CameraLight": [
+    "Viewer.gl_lighting:label"
+  ],
+  "@Cube": [
+    "Viewer.display_geometry:label"
+  ],
+  "@Eyedropper": [
+    "GeoConstrain.vertex_eyedropper:label",
+    "GeoConstrain.face_eyedropper:label"
+  ],
+  "@FolderIcon": [
+    "plugins\\ParticleColorByAge.gizmo:l",
+    "plugins\\ParticleConstrainToSphere.gizmo:l",
+    "plugins\\ParticleCylinderFlow.gizmo:l",
+    "plugins\\ParticleDirection.gizmo:l",
+    "plugins\\ParticleKill.gizmo:l",
+    "Axis2.file_menu:label",
+    "Axis3.file_menu:label",
+    "Axis4.file_menu:label",
+    "BakedPointCloud.file_menu:label",
+    "BakedPointCloudMesh.file_menu:label",
+    "C_CameraIngest2_1.file_menu:label",
+    "C_CameraSolver2_1.file_menu:label",
+    "Camera2.file_menu:label",
+    "Camera3.file_menu:label",
+    "Camera4.file_menu:label",
+    "CameraTracker.file_menu:label",
+    "Card.file_menu:label",
+    "Card2.file_menu:label",
+    "Card3D.file_menu:label",
+    "Cube.file_menu:label",
+    "Cylinder.file_menu:label",
+    "DirectLight.file_menu:label",
+    "DirectLight1.file_menu:label",
+    "EditGeo.transform_file_menu:label",
+    "EditGeo.file_menu:label",
+    "Environment.file_menu:label",
+    "EnvironmentLight.file_menu:label",
+    "FieldDeform.file_menu:label",
+    "FieldShape.file_menu:label",
+    "FieldTransform.file_menu:label",
+    "FieldVortex.file_menu:label",
+    "FieldVortexRing.file_menu:label",
+    "FishEye.file_menu:label",
+    "GeoBakedMesh.file_menu:label",
+    "GeoBakedPointCloud.file_menu:label",
+    "GeoBakedPointCloudMesh.file_menu:label",
+    "GeoBakedPoints.file_menu:label",
+    "GeoCamera.file_menu:label",
+    "GeoCard.file_menu:label",
+    "GeoConstrain.file_menu:label",
+    "GeoCube.file_menu:label",
+    "GeoCylinder.file_menu:label",
+    "GeoEditLight.file_menu:label",
+    "GeoInstance.file_menu:label",
+    "GeoNoise.file_menu:label",
+    "GeoPoints.file_menu:label",
+    "GeoTransform.file_menu:label",
+    "GeoTriangle.file_menu:label",
+    "GeoXform.file_menu:label",
+    "ImageField.file_menu:label",
+    "Light2.file_menu:label",
+    "Light3.file_menu:label",
+    "Light4.file_menu:label",
+    "ModelBuilderGeo.file_menu:label",
+    "Modeler.file_menu:label",
+    "ModifyRIB.file_menu:label",
+    "ParticleBlinkScript.file_menu:label",
+    "ParticleBounce.bounceaxis_file_menu:label",
+    "ParticleBounce.file_menu:label",
+    "ParticleColorByAge.file_menu:label",
+    "ParticleConstrainToSphere.file_menu:label",
+    "ParticleCurve.file_menu:label",
+    "ParticleCylinderFlow.file_menu:label",
+    "ParticleDirection.file_menu:label",
+    "ParticleDirectionalForce.file_menu:label",
+    "ParticleDrag.file_menu:label",
+    "ParticleDrag2.file_menu:label",
+    "ParticleEmitter.file_menu:label",
+    "ParticleExpression.file_menu:label",
+    "ParticleGravity.file_menu:label",
+    "ParticleKill.file_menu:label",
+    "ParticleLookAt.file_menu:label",
+    "ParticleMotionAlign.file_menu:label",
+    "ParticlePointForce.file_menu:label",
+    "ParticleSpeedLimit.file_menu:label",
+    "ParticleTurbulence.file_menu:label",
+    "ParticleVortex.file_menu:label",
+    "ParticleWind.file_menu:label",
+    "PointLight.file_menu:label",
+    "ReadGeo2.file_menu:label",
+    "SimpleAxis.file_menu:label",
+    "Sphere.file_menu:label",
+    "SpotLight1.file_menu:label",
+    "Spotlight.file_menu:label",
+    "Transform3D.file_menu:label"
+  ],
+  "@FrameRangeLock": [
+    "Viewer.frame_range_lock:label"
+  ],
+  "@Grid": [
+    "Viewer.grid_display:label"
+  ],
+  "@GridBoth": [
+    "C_GlobalWarp2_1.showCameras:label"
+  ],
+  "@GridWarper/show_destination_grid": [
+    "GridWarp3.toolbar_visibility_dst:label"
+  ],
+  "@GridWarper/show_source_grid": [
+    "GridWarp3.toolbar_visibility_src:label"
+  ],
+  "@KeyMinus": [
+    "EditGeo.remove_key:label",
+    "MatchGrade.deleteSourceRefFrame:label",
+    "MatchGrade.deleteTargetRefFrame:label",
+    "Tracker4.delete_key_frame:label"
+  ],
+  "@KeyMinus;": [
+    "CameraTracker.toolbarDeleteReferenceFrame:label",
+    "CameraTracker.deleteReferenceFrame:label"
+  ],
+  "@KeyPlus": [
+    "EditGeo.set_key:label",
+    "MatchGrade.addSourceRefFrame:label",
+    "MatchGrade.addTargetRefFrame:label",
+    "Tracker4.set_key_frame:label"
+  ],
+  "@KeyPlus;": [
+    "CameraTracker.toolbarAddReferenceFrame:label",
+    "CameraTracker.addReferenceFrame:label"
+  ],
+  "@Lights": [
+    "Viewer.use_scene_lights:label"
+  ],
+  "@Materials": [
+    "Viewer.enable_scene_materials:label"
+  ],
+  "@PlanarTracker/ClearAll": [
+    "Roto.clear_all_track_data:label",
+    "RotoPaint.clear_all_track_data:label"
+  ],
+  "@PlanarTracker/ClearBkwd": [
+    "Roto.clear_track_data_bkwd:label",
+    "RotoPaint.clear_track_data_bkwd:label"
+  ],
+  "@PlanarTracker/ClearFwd": [
+    "Roto.clear_track_data_fwd:label",
+    "RotoPaint.clear_track_data_fwd:label"
+  ],
+  "@PlanarTracker/DisplayFeatures": [
+    "Roto.display_tracks:label",
+    "RotoPaint.display_tracks:label"
+  ],
+  "@PlanarTracker/MotionPerspective": [
+    "Roto.track_motion_perspective:label",
+    "RotoPaint.track_motion_perspective:label"
+  ],
+  "@PlanarTracker/MotionRotate": [
+    "Roto.track_motion_rotate:label",
+    "RotoPaint.track_motion_rotate:label"
+  ],
+  "@PlanarTracker/MotionScale": [
+    "Roto.track_motion_scale:label",
+    "RotoPaint.track_motion_scale:label"
+  ],
+  "@PlanarTracker/MotionShear": [
+    "Roto.track_motion_shear:label",
+    "RotoPaint.track_motion_shear:label"
+  ],
+  "@PlanarTracker/MotionTranslate": [
+    "Roto.track_motion_translate:label",
+    "RotoPaint.track_motion_translate:label"
+  ],
+  "@PlanarTracker/TrackNextFrame": [
+    "Roto.track_next:label",
+    "RotoPaint.track_next:label"
+  ],
+  "@PlanarTracker/TrackPrevFrame": [
+    "Roto.track_prev:label",
+    "RotoPaint.track_prev:label"
+  ],
+  "@PlanarTracker/TrackRangeBackward": [
+    "Roto.track_to_start_range:label",
+    "RotoPaint.track_to_start_range:label"
+  ],
+  "@PlanarTracker/TrackRangeForward": [
+    "Roto.track_to_end_range:label",
+    "RotoPaint.track_to_end_range:label"
+  ],
+  "@PlanarTracker/TrackStop": [
+    "Roto.track_stop:label",
+    "RotoPaint.track_stop:label"
+  ],
+  "@PlanarTracker/TrackToEnd": [
+    "Roto.track_to_end:label",
+    "RotoPaint.track_to_end:label"
+  ],
+  "@PlanarTracker/TrackToStart": [
+    "Roto.track_to_start:label",
+    "RotoPaint.track_to_start:label"
+  ],
+  "@PlanarTracker/center_planar_surface": [
+    "Roto.center_planar_surface:label",
+    "RotoPaint.center_planar_surface:label"
+  ],
+  "@PlanarTracker/correct_planar_surface": [
+    "Roto.correct_plane:label",
+    "RotoPaint.correct_plane:label"
+  ],
+  "@PlanarTracker/display_planar_grid": [
+    "Roto.display_grid_lines:label",
+    "RotoPaint.display_grid_lines:label"
+  ],
+  "@PlanarTracker/go_to_reference_frame": [
+    "Roto.goto_reference_frame:label",
+    "RotoPaint.goto_reference_frame:label"
+  ],
+  "@PlanarTracker/set_current_frame_to_reference_frame": [
+    "Roto.set_current_frame_to_referenceFrame:label",
+    "RotoPaint.set_current_frame_to_referenceFrame:label"
+  ],
+  "@PlanarTracker/set_planar_surface_to_image_size": [
+    "Roto.set_image_sized_planar_surface:label",
+    "RotoPaint.set_image_sized_planar_surface:label"
+  ],
+  "@PlanarTracker/show_planar_surface": [
+    "Roto.display_planar_surface:label",
+    "RotoPaint.display_planar_surface:label"
+  ],
+  "@Roto/AddPointsTool": [
+    "LensDistortion2.lineDrawingModeAddFeatures:label"
+  ],
+  "@Roto/AllowPaintSelection": [
+    "Roto.toolbar_show_paint_selection:label",
+    "RotoPaint.toolbar_show_paint_selection:label"
+  ],
+  "@Roto/AutoKey": [
+    "GridWarpTracker.toolbar_autokey:label",
+    "Roto.toolbar_autokey:label",
+    "RotoPaint.toolbar_autokey:label",
+    "SplineWarp3.toolbar_autokey:label"
+  ],
+  "@Roto/BezierCuspedTool": [
+    "LensDistortion2.lineDrawingModeAddLines:label"
+  ],
+  "@Roto/CloneToolbar": [
+    "Roto.toolbar_show_clone_settings:label",
+    "RotoPaint.toolbar_show_clone_settings:label"
+  ],
+  "@Roto/ConstantSelection": [
+    "Roto.toolbar_constant_selection:label",
+    "RotoPaint.toolbar_constant_selection:label",
+    "SplineWarp3.toolbar_constant_selection:label"
+  ],
+  "@Roto/FeatherLink": [
+    "Roto.toolbar_feather_link:label",
+    "RotoPaint.toolbar_feather_link:label"
+  ],
+  "@Roto/HideCurve": [
+    "Roto.toolbar_hide_curve_lines_type:label",
+    "RotoPaint.toolbar_hide_curve_lines_type:label",
+    "SplineWarp3.toolbar_hide_curve_lines_type:label"
+  ],
+  "@Roto/HidePoints": [
+    "Roto.toolbar_hide_points_type:label",
+    "RotoPaint.toolbar_hide_points_type:label",
+    "SplineWarp3.toolbar_hide_points_type:label"
+  ],
+  "@Roto/HideTransformHandles": [
+    "Roto.toolbar_hide_transform_type:label",
+    "RotoPaint.toolbar_hide_transform_type:label",
+    "SplineWarp3.toolbar_hide_transform_type:label"
+  ],
+  "@Roto/HideTransformHandlesOnMove": [
+    "Roto.toolbar_hide_transform_on_move_type:label",
+    "RotoPaint.toolbar_hide_transform_on_move_type:label",
+    "SplineWarp3.toolbar_hide_transform_on_move_type:label"
+  ],
+  "@Roto/LabelPoints": [
+    "GridWarpTracker.toolbar_label_points:label",
+    "Roto.toolbar_label_points:label",
+    "RotoPaint.toolbar_label_points:label",
+    "SplineWarp3.toolbar_label_points:label"
+  ],
+  "@Roto/RemovePointsTool": [
+    "LensDistortion2.lineDrawingModeRemoveFeatures:label"
+  ],
+  "@Roto/RippleEdit": [
+    "GridWarp3.toolbar_ripple_enabled:label",
+    "GridWarpTracker.toolbar_ripple_enabled:label",
+    "Roto.toolbar_ripple:label",
+    "RotoPaint.toolbar_ripple:label",
+    "SplineWarp3.toolbar_ripple:label"
+  ],
+  "@Roto/RotoLock;": [
+    "SplineWarp3.toolbar_locked:label"
+  ],
+  "@Roto/SelectAllTool": [
+    "LensDistortion2.lineDrawingModeSelectAll:label"
+  ],
+  "@Roto/SelectCurvesTool": [
+    "LensDistortion2.lineDrawingModeSelectLines:label"
+  ],
+  "@Roto/SelectPointsTool": [
+    "LensDistortion2.lineDrawingModeSelectFeatures:label"
+  ],
+  "@Roto/ToolbarGridInfo": [
+    "GridWarpTracker.hovering:label"
+  ],
+  "@Roto/UnlimitedLife": [
+    "C_GlobalWarp2_1.constraintFrameRangeInput:label"
+  ],
+  "@Roto/Visible;": [
+    "SplineWarp3.toolbar_visibility:label"
+  ],
+  "@Roto/VisibleCurrentFrame": [
+    "C_GlobalWarp2_1.constraintFrameRangeCurrent:label"
+  ],
+  "@Roto/VisibleFromNowOn": [
+    "C_GlobalWarp2_1.constraintFrameRangeFromCurrent:label"
+  ],
+  "@Roto/VisibleUpTillNow": [
+    "C_GlobalWarp2_1.constraintFrameRangeToCurrent:label"
+  ],
+  "@SplineWarp/A": [
+    "SplineWarp3.toolbar_output_a:label"
+  ],
+  "@SplineWarp/AB": [
+    "SplineWarp3.toolbar_output_ab:label"
+  ],
+  "@SplineWarp/A_warped": [
+    "SplineWarp3.toolbar_output_a_warped:label"
+  ],
+  "@SplineWarp/B": [
+    "SplineWarp3.toolbar_output_b:label"
+  ],
+  "@SplineWarp/B_warped": [
+    "SplineWarp3.toolbar_output_b_warped:label"
+  ],
+  "@SplineWarp/Boundary;": [
+    "SplineWarp3.toolbar_visibility_boundary:label"
+  ],
+  "@SplineWarp/Correspondence;": [
+    "SplineWarp3.toolbar_visibility_correspondence:label"
+  ],
+  "@SplineWarp/hard_boundary": [
+    "SplineWarp3.toolbar_visibility_hardboundary:label"
+  ],
+  "@SplineWarp/persistent_preview": [
+    "GridWarp3.persistent_preview:label",
+    "GridWarpTracker.persistent_preview:label"
+  ],
+  "@SplineWarp/set_as_boundary;": [
+    "SplineWarp3.toolbar_boundary:label"
+  ],
+  "@SplineWarp/show_dest;": [
+    "SplineWarp3.toolbar_visibility_dst:label"
+  ],
+  "@SplineWarp/show_source;": [
+    "SplineWarp3.toolbar_visibility_src:label"
+  ],
+  "@Tracker/AddKeyOnMove": [
+    "Tracker4.create_key_on_move_link:label"
+  ],
+  "@Tracker/AddTrackOff;@Tracker/AddTrackOn": [
+    "C_GlobalWarp2_1.addPoint:label"
+  ],
+  "@Tracker/AddTrackOff;@Tracker/AddTrackOn;": [
+    "C_Tracker2_1.addTracks:label",
+    "CameraTracker.addUserTracks:label",
+    "Tracker4.add_tracks:label"
+  ],
+  "@Tracker/CenterViewer": [
+    "C_GlobalWarp2_1.centerOutputView:label",
+    "Tracker4.center_viewer:label"
+  ],
+  "@Tracker/ClearActionsRemoveKeyframes": [
+    "Tracker4.clear_actions_remove_keyframes:label"
+  ],
+  "@Tracker/ClearAll": [
+    "C_Tracker2_1.clearAll:label",
+    "GridWarpTracker.clear:label",
+    "Tracker4.clear_all:label"
+  ],
+  "@Tracker/ClearBkwd": [
+    "C_Tracker2_1.clearBkwd:label",
+    "GridWarpTracker.clearBwd:label",
+    "Tracker4.clear_bkwd:label"
+  ],
+  "@Tracker/ClearFwd": [
+    "C_Tracker2_1.clearFwd:label",
+    "GridWarpTracker.clearFwd:label",
+    "Tracker4.clear_fwd:label"
+  ],
+  "@Tracker/ClearOffset": [
+    "C_Tracker2_1.clearOffset:label",
+    "Tracker4.clear_offset:label"
+  ],
+  "@Tracker/GrabPattern": [
+    "Tracker4.grab_pattern:label"
+  ],
+  "@Tracker/KeyTrackAll": [
+    "Tracker4.key_track_all:label"
+  ],
+  "@Tracker/KeyTrackCurrent": [
+    "Tracker4.key_track_current:label"
+  ],
+  "@Tracker/OnlineDeletesKeyFrames": [
+    "Tracker4.autotracks_delete_keyframes_link:label"
+  ],
+  "@Tracker/ResetTracker": [
+    "C_GlobalWarp2_1.resetRotation:label",
+    "C_Tracker2_1.trackReset:label",
+    "Tracker4.track_reset:label"
+  ],
+  "@Tracker/RetrackOnMove": [
+    "Tracker4.retrack_on_move_link:label"
+  ],
+  "@Tracker/ShowErrorOn": [
+    "C_Tracker2_1.showErrorOnTrack:label",
+    "Tracker4.show_error_on_track:label"
+  ],
+  "@Tracker/TrackNextFrame": [
+    "C_Tracker2_1.trackNext:label",
+    "GridWarpTracker.executeTrackNext:label",
+    "Tracker4.track_next:label"
+  ],
+  "@Tracker/TrackPrevFrame": [
+    "C_Tracker2_1.trackPrev:label",
+    "GridWarpTracker.executeTrackPrev:label",
+    "Tracker4.track_prev:label"
+  ],
+  "@Tracker/TrackRangeBackward": [
+    "C_Tracker2_1.trackBkwdRange:label",
+    "GridWarpTracker.executeTrackToStartRange:label",
+    "Tracker4.track_bkwd_range:label"
+  ],
+  "@Tracker/TrackRangeForward": [
+    "C_Tracker2_1.trackFwdRange:label",
+    "GridWarpTracker.executeTrackToEndRange:label",
+    "Tracker4.track_fwd_range:label"
+  ],
+  "@Tracker/TrackStop": [
+    "C_Tracker2_1.trackStop:label",
+    "GridWarpTracker.executeTrackStop:label",
+    "Tracker4.track_stop:label"
+  ],
+  "@Tracker/TrackToEnd": [
+    "C_GlobalWarp2_1.nextView:label",
+    "C_Tracker2_1.trackToEnd:label",
+    "GridWarpTracker.executeTrackToEnd:label",
+    "Tracker4.track_to_end:label"
+  ],
+  "@Tracker/TrackToStart": [
+    "C_GlobalWarp2_1.previousView:label",
+    "C_Tracker2_1.trackToStart:label",
+    "GridWarpTracker.executeTrackToStart:label",
+    "Tracker4.track_to_start:label"
+  ],
+  "@Tracker/UpdateViewer": [
+    "Tracker4.update_viewer:label"
+  ],
+  "@TxHandle": [
+    "GridWarp3.toolbar_show_transform_handle:label",
+    "GridWarpTracker.toolbar_show_transform_handle:label"
+  ],
+  "@UsePressure": [
+    "Roto.toolbar_dynamic_transparency:label",
+    "Roto.toolbar_dynamic_size:label",
+    "Roto.toolbar_dynamic_hardness:label",
+    "RotoPaint.toolbar_dynamic_transparency:label",
+    "RotoPaint.toolbar_dynamic_size:label",
+    "RotoPaint.toolbar_dynamic_hardness:label"
+  ],
+  "@Warning": [
+    "FieldShape.warning:label",
+    "FieldTransform.warning:label"
+  ],
+  "@auto_display": [
+    "GridWarp3.toolbar_visibility_auto:label"
+  ],
+  "@custom_icon": [
+    "Axis4.geosnap_action_custom:label",
+    "Camera4.geosnap_action_custom:label",
+    "DirectLight1.geosnap_action_custom:label",
+    "EnvironmentLight.geosnap_action_custom:label",
+    "GeoBakedMesh.geosnap_action_custom:label",
+    "GeoBakedPoints.geosnap_action_custom:label",
+    "GeoCamera.geosnap_action_custom:label",
+    "GeoCard.geosnap_action_custom:label",
+    "GeoConstrain.geosnap_action_custom:label",
+    "GeoCube.geosnap_action_custom:label",
+    "GeoCylinder.geosnap_action_custom:label",
+    "GeoEditLight.geosnap_action_custom:label",
+    "GeoInstance.geosnap_action_custom:label",
+    "GeoNoise.geosnap_action_custom:label",
+    "GeoPoints.geosnap_action_custom:label",
+    "GeoTransform.geosnap_action_custom:label",
+    "GeoXform.geosnap_action_custom:label",
+    "Light4.geosnap_action_custom:label",
+    "PointLight.geosnap_action_custom:label",
+    "SpotLight1.geosnap_action_custom:label"
+  ],
+  "@geo_to_selection": [
+    "Axis4.geosnap_action_geo_to_sel:label",
+    "Camera4.geosnap_action_geo_to_sel:label",
+    "DirectLight1.geosnap_action_geo_to_sel:label",
+    "EnvironmentLight.geosnap_action_geo_to_sel:label",
+    "GeoBakedMesh.geosnap_action_geo_to_sel:label",
+    "GeoBakedPoints.geosnap_action_geo_to_sel:label",
+    "GeoCamera.geosnap_action_geo_to_sel:label",
+    "GeoCard.geosnap_action_geo_to_sel:label",
+    "GeoConstrain.geosnap_action_geo_to_sel:label",
+    "GeoCube.geosnap_action_geo_to_sel:label",
+    "GeoCylinder.geosnap_action_geo_to_sel:label",
+    "GeoEditLight.geosnap_action_geo_to_sel:label",
+    "GeoInstance.geosnap_action_geo_to_sel:label",
+    "GeoNoise.geosnap_action_geo_to_sel:label",
+    "GeoPoints.geosnap_action_geo_to_sel:label",
+    "GeoTransform.geosnap_action_geo_to_sel:label",
+    "GeoXform.geosnap_action_geo_to_sel:label",
+    "Light4.geosnap_action_geo_to_sel:label",
+    "PointLight.geosnap_action_geo_to_sel:label",
+    "SpotLight1.geosnap_action_geo_to_sel:label"
+  ],
+  "@geo_to_selection_ani": [
+    "Axis4.geosnap_action_geo_to_sel_anim:label",
+    "Camera4.geosnap_action_geo_to_sel_anim:label",
+    "DirectLight1.geosnap_action_geo_to_sel_anim:label",
+    "EnvironmentLight.geosnap_action_geo_to_sel_anim:label",
+    "GeoBakedMesh.geosnap_action_geo_to_sel_anim:label",
+    "GeoBakedPoints.geosnap_action_geo_to_sel_anim:label",
+    "GeoCamera.geosnap_action_geo_to_sel_anim:label",
+    "GeoCard.geosnap_action_geo_to_sel_anim:label",
+    "GeoConstrain.geosnap_action_geo_to_sel_anim:label",
+    "GeoCube.geosnap_action_geo_to_sel_anim:label",
+    "GeoCylinder.geosnap_action_geo_to_sel_anim:label",
+    "GeoEditLight.geosnap_action_geo_to_sel_anim:label",
+    "GeoInstance.geosnap_action_geo_to_sel_anim:label",
+    "GeoNoise.geosnap_action_geo_to_sel_anim:label",
+    "GeoPoints.geosnap_action_geo_to_sel_anim:label",
+    "GeoTransform.geosnap_action_geo_to_sel_anim:label",
+    "GeoXform.geosnap_action_geo_to_sel_anim:label",
+    "Light4.geosnap_action_geo_to_sel_anim:label",
+    "PointLight.geosnap_action_geo_to_sel_anim:label",
+    "SpotLight1.geosnap_action_geo_to_sel_anim:label"
+  ],
+  "@object_selection_depth_tested": [
+    "Viewer.object_selection_depth_tested:label"
+  ],
+  "@pivot_to_bounding_box": [
+    "Axis4.geosnap_action_pivot_to_bounding_box:label",
+    "Camera4.geosnap_action_pivot_to_bounding_box:label",
+    "DirectLight1.geosnap_action_pivot_to_bounding_box:label",
+    "EnvironmentLight.geosnap_action_pivot_to_bounding_box:label",
+    "GeoBakedMesh.geosnap_action_pivot_to_bounding_box:label",
+    "GeoBakedPoints.geosnap_action_pivot_to_bounding_box:label",
+    "GeoCamera.geosnap_action_pivot_to_bounding_box:label",
+    "GeoCard.geosnap_action_pivot_to_bounding_box:label",
+    "GeoConstrain.geosnap_action_pivot_to_bounding_box:label",
+    "GeoCube.geosnap_action_pivot_to_bounding_box:label",
+    "GeoCylinder.geosnap_action_pivot_to_bounding_box:label",
+    "GeoEditLight.geosnap_action_pivot_to_bounding_box:label",
+    "GeoInstance.geosnap_action_pivot_to_bounding_box:label",
+    "GeoNoise.geosnap_action_pivot_to_bounding_box:label",
+    "GeoPoints.geosnap_action_pivot_to_bounding_box:label",
+    "GeoTransform.geosnap_action_pivot_to_bounding_box:label",
+    "GeoXform.geosnap_action_pivot_to_bounding_box:label",
+    "Light4.geosnap_action_pivot_to_bounding_box:label",
+    "PointLight.geosnap_action_pivot_to_bounding_box:label",
+    "SpotLight1.geosnap_action_pivot_to_bounding_box:label"
+  ],
+  "@pivot_to_selection": [
+    "Axis4.geosnap_action_pivot_to_sel:label",
+    "Camera4.geosnap_action_pivot_to_sel:label",
+    "DirectLight1.geosnap_action_pivot_to_sel:label",
+    "EnvironmentLight.geosnap_action_pivot_to_sel:label",
+    "GeoBakedMesh.geosnap_action_pivot_to_sel:label",
+    "GeoBakedPoints.geosnap_action_pivot_to_sel:label",
+    "GeoCamera.geosnap_action_pivot_to_sel:label",
+    "GeoCard.geosnap_action_pivot_to_sel:label",
+    "GeoConstrain.geosnap_action_pivot_to_sel:label",
+    "GeoCube.geosnap_action_pivot_to_sel:label",
+    "GeoCylinder.geosnap_action_pivot_to_sel:label",
+    "GeoEditLight.geosnap_action_pivot_to_sel:label",
+    "GeoInstance.geosnap_action_pivot_to_sel:label",
+    "GeoNoise.geosnap_action_pivot_to_sel:label",
+    "GeoPoints.geosnap_action_pivot_to_sel:label",
+    "GeoTransform.geosnap_action_pivot_to_sel:label",
+    "GeoXform.geosnap_action_pivot_to_sel:label",
+    "Light4.geosnap_action_pivot_to_sel:label",
+    "PointLight.geosnap_action_pivot_to_sel:label",
+    "SpotLight1.geosnap_action_pivot_to_sel:label"
+  ],
+  "@pivot_to_selection_ani": [
+    "Axis4.geosnap_action_pivot_to_sel_anim:label",
+    "Camera4.geosnap_action_pivot_to_sel_anim:label",
+    "DirectLight1.geosnap_action_pivot_to_sel_anim:label",
+    "EnvironmentLight.geosnap_action_pivot_to_sel_anim:label",
+    "GeoBakedMesh.geosnap_action_pivot_to_sel_anim:label",
+    "GeoBakedPoints.geosnap_action_pivot_to_sel_anim:label",
+    "GeoCamera.geosnap_action_pivot_to_sel_anim:label",
+    "GeoCard.geosnap_action_pivot_to_sel_anim:label",
+    "GeoConstrain.geosnap_action_pivot_to_sel_anim:label",
+    "GeoCube.geosnap_action_pivot_to_sel_anim:label",
+    "GeoCylinder.geosnap_action_pivot_to_sel_anim:label",
+    "GeoEditLight.geosnap_action_pivot_to_sel_anim:label",
+    "GeoInstance.geosnap_action_pivot_to_sel_anim:label",
+    "GeoNoise.geosnap_action_pivot_to_sel_anim:label",
+    "GeoPoints.geosnap_action_pivot_to_sel_anim:label",
+    "GeoTransform.geosnap_action_pivot_to_sel_anim:label",
+    "GeoXform.geosnap_action_pivot_to_sel_anim:label",
+    "Light4.geosnap_action_pivot_to_sel_anim:label",
+    "PointLight.geosnap_action_pivot_to_sel_anim:label",
+    "SpotLight1.geosnap_action_pivot_to_sel_anim:label"
+  ],
+  "@show_point_info": [
+    "Viewer.show_point_info:label"
+  ],
+  "@show_point_normals": [
+    "Viewer.show_point_normals:label"
+  ],
+  "@show_point_num": [
+    "Viewer.show_point_num:label"
+  ],
+  "@show_point_uvs": [
+    "Viewer.show_point_uvs:label"
+  ],
+  "@show_points": [
+    "Viewer.show_points:label"
+  ],
+  "@show_prim_bbox": [
+    "Viewer.show_prim_bbox:label"
+  ],
+  "@show_prim_normals": [
+    "Viewer.show_prim_normals:label"
+  ],
+  "@show_prim_num": [
+    "Viewer.show_prim_num:label"
+  ],
+  "@show_vertex_normals": [
+    "Viewer.show_vertex_normals:label"
+  ],
+  "@show_vertex_num": [
+    "Viewer.show_vertex_num:label"
+  ],
+  "@show_vertex_uvs": [
+    "Viewer.show_vertex_uvs:label"
+  ],
+  "ACES": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Colorspace.illuminant_in:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.illuminant_out:enum",
+    "Colorspace.primary_out:enum"
+  ],
+  "ACEScg": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "APSC": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Bokeh.filmFormat:enum"
+  ],
+  "Academy": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Bokeh.filmFormat:enum"
+  ],
+  "Apple": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.primary_out:enum"
+  ],
+  "Arial Narrow": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Arnold": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "VectorBlur2.mv_presets:enum"
+  ],
+  "Arri": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "AutoPano (.pano)": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "C_CameraSolver2_1.rigPreset:enum"
+  ],
+  "Bahnschrift Condensed": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bahnschrift Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bahnschrift Light Condensed": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bahnschrift Light SemiCondensed": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bahnschrift SemiBold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bahnschrift SemiBold Condensed": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bahnschrift SemiBold SemiConden": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bahnschrift SemiCondensed": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bahnschrift SemiLight": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bahnschrift SemiLight Condensed": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bahnschrift SemiLight SemiConde": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Best RGB": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.primary_out:enum"
+  ],
+  "Beta RGB": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.primary_out:enum"
+  ],
+  "Bitstream Charter": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "Black Magic": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Book Antiqua": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bookman Old Style": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bradford matrix": [
+    "AnimatedCheckButton:text",
+    "Colorspace.bradford_matrix:label"
+  ],
+  "Bradley Hand ITC": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Bruce RGB": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.primary_out:enum"
+  ],
+  "C-blue": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "IBKGizmoV3.st:enum"
+  ],
+  "C-green": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "IBKGizmoV3.st:enum"
+  ],
+  "CG_beauty": [
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "{'class': 'Foundry::UI::Menu', 'translation': ''}"
+  ],
+  "CLog": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ApplyLUT.colorspace:enum",
+    "Colorspace.colorspace_in:enum",
+    "Colorspace.colorspace_out:enum",
+    "Read.colorspace:enum",
+    "Vectorfield.colorspaceIn:enum",
+    "Vectorfield.colorspaceOut:enum",
+    "Write.colorspace:enum",
+    "Root.monitorLut:enum"
+  ],
+  "Cambria": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cambria Math": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Canon": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Cascadia Code": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cascadia Code ExtraLight": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cascadia Code Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cascadia Code SemiBold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cascadia Code SemiLight": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cascadia Mono": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cascadia Mono ExtraLight": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cascadia Mono Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cascadia Mono SemiBold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cascadia Mono SemiLight": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cattery": [
+    "NukeToolButton::text",
+    "NukeToolButton::toolTip",
+    "NukeToolButton::action:text",
+    "NukeToolButton::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "NukeToolButton::text",
+    "NukeToolButton::toolTip",
+    "NukeToolButton::action:text",
+    "NukeToolButton::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "NukeToolButton::text",
+    "NukeToolButton::toolTip",
+    "NukeToolButton::action:text",
+    "NukeToolButton::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "NukeToolButton::text",
+    "NukeToolButton::toolTip",
+    "NukeToolButton::action:text",
+    "NukeToolButton::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "NukeToolButton::text",
+    "NukeToolButton::toolTip",
+    "NukeToolButton::action:text",
+    "NukeToolButton::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "NukeToolButton:toolTip",
+    "NukeToolButton:text",
+    "NukeToolButton:action:text",
+    "NukeToolButton:action:toolTip",
+    "NukeToolButton:toolTip",
+    "NukeToolButton:text",
+    "NukeToolButton:action:text",
+    "NukeToolButton:action:toolTip",
+    "{'class': 'NukeToolButton', 'translation': ''}"
+  ],
+  "Century": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Century Gothic": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Cineon": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ApplyLUT.colorspace:enum",
+    "Colorspace.colorspace_in:enum",
+    "Colorspace.colorspace_out:enum",
+    "EXPTool.colorspace:enum",
+    "EXPTool.mode:enum",
+    "Read.colorspace:enum",
+    "Vectorfield.colorspaceIn:enum",
+    "Vectorfield.colorspaceOut:enum",
+    "Write.colorspace:enum",
+    "Root.monitorLut:enum"
+  ],
+  "ColorMatch": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.primary_out:enum"
+  ],
+  "Courier": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "DSLR": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "DWAA": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "UnrealReader.compression:enum"
+  ],
+  "DWAB": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "UnrealReader.compression:enum"
+  ],
+  "DengXian": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Dubai": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Dubai Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Dubai Medium": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Epic Dragon": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "FZShuTi": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "FZYaoTi": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "Facebook Surround": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "C_CameraSolver2_1.rigPreset:enum"
+  ],
+  "Fixedsys": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "ForcePanelExpansion": [
+    "QLabel:text"
+  ],
+  "Freestyle Script": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "French Script MT": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Garamond": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Google Jump": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "C_CameraSolver2_1.rigPreset:enum"
+  ],
+  "HSVL": [
+    "QComboBox:enum",
+    "{'class': 'QComboBox', 'translation': ''}"
+  ],
+  "Haettenschweiler": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Houdini": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.Viewer3DControlEmulation:enum",
+    "Preferences.Viewer3DControlEmulation:enum",
+    "preferences.Viewer3DControlEmulation:enum"
+  ],
+  "Hybrid Log Gamma": [
+    "Viewer.monitorOutEOTFHDRMetadata:enum"
+  ],
+  "HybridLogGamma": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ApplyLUT.colorspace:enum",
+    "Colorspace.colorspace_in:enum",
+    "Colorspace.colorspace_out:enum",
+    "Read.colorspace:enum",
+    "Vectorfield.colorspaceIn:enum",
+    "Vectorfield.colorspaceOut:enum",
+    "Write.colorspace:enum",
+    "Root.monitorLut:enum"
+  ],
+  "Jaunt ONE": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "C_CameraSolver2_1.rigPreset:enum"
+  ],
+  "JetBrains Mono": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "JetBrains Mono NL": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Juice ITC": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Kristen ITC": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "LL-Cross": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "SphericalTransform2.cubemapPackingInput:enum",
+    "SphericalTransform2.cubemapPackingOutput:enum"
+  ],
+  "Leelawadee": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "LiSu": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "Lightwave": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.Viewer3DControlEmulation:enum",
+    "Preferences.Viewer3DControlEmulation:enum",
+    "preferences.Viewer3DControlEmulation:enum"
+  ],
+  "Lucida Handwriting": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MS Gothic": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MS Outlook": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MS PGothic": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MS Reference Sans Serif": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MS Reference Specialty": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MS Sans Serif": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MS Serif": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MS UI Gothic": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Marlett": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Maya": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.Viewer3DControlEmulation:enum",
+    "Preferences.Viewer3DControlEmulation:enum",
+    "preferences.Viewer3DControlEmulation:enum"
+  ],
+  "MentalRay": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "VectorBlur2.mv_presets:enum"
+  ],
+  "Microsoft JhengHei": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Microsoft JhengHei Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Microsoft JhengHei UI": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Microsoft JhengHei UI Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Microsoft Uighur": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Microsoft YaHei": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Microsoft YaHei UI": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Microsoft YaHei UI Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MingLiU-ExtB": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MingLiU_HKSCS-ExtB": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MingLiU_MSCS-ExtB": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Mistral": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Mitchell": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "C_STMap2_1.filter:enum",
+    "CameraTracker.filter:enum",
+    "Card3D.filter:enum",
+    "CornerPin2D.filter:enum",
+    "DirectLight.filter:enum",
+    "DisplaceGeo.filter:enum",
+    "Displacement.filter:enum",
+    "Environment.filter:enum",
+    "GeoDisplace.filter:enum",
+    "GridWarp.filter:enum",
+    "GridWarp2.filter:enum",
+    "GridWarp3.filter:enum",
+    "GridWarpTracker.filter:enum",
+    "IDistort.filter:enum",
+    "LensDistortion.filter:enum",
+    "LensDistortion2.filter:enum",
+    "Light2.filter:enum",
+    "Light3.filter:enum",
+    "MakeLatLongMap.filter:enum",
+    "PerspDistort.filter:enum",
+    "ProjectionSolver.filter:enum",
+    "RayRender.filter:enum",
+    "Reconcile3D.filter:enum",
+    "Reformat.filter:enum",
+    "Roto.toolbar_source_filter:enum",
+    "Roto.source_filter:enum",
+    "RotoPaint.toolbar_source_filter:enum",
+    "RotoPaint.source_filter:enum",
+    "STMap.filter:enum",
+    "ScanlineRender.filter:enum",
+    "ScanlineRender2.texture_filter:enum",
+    "SphereToLatLongMap.filter:enum",
+    "SphericalTransform.filter:enum",
+    "SphericalTransform2.resampleType:enum",
+    "SplineWarp3.filter:enum",
+    "Spotlight.filter:enum",
+    "Stabilize2D.filter:enum",
+    "Tile.filter:enum",
+    "Tracker3.filter:enum",
+    "Tracker4.filter:enum",
+    "Transform.filter:enum",
+    "Transform3D.filter:enum",
+    "Twist.filter:enum",
+    "Unwrap.filter:enum",
+    "VectorCornerPin.vector_filter:enum",
+    "VectorCornerPin.imageFilter:enum",
+    "VectorDistort.vector_filter:enum",
+    "VectorDistort.imageFilter:enum",
+    "ZDefocus2.image_filter:enum",
+    "{'class': 'Enumeration_Widget', 'translation': ''}"
+  ],
+  "Modo": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.Viewer3DControlEmulation:enum",
+    "VectorBlur2.mv_presets:enum",
+    "Preferences.Viewer3DControlEmulation:enum",
+    "preferences.Viewer3DControlEmulation:enum"
+  ],
+  "Monotype Corsiva": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "MotionFwd": [
+    "Foundry::UI::Button:text"
+  ],
+  "Neye": [
+    "QLabel:text"
+  ],
+  "Nikon": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Nirmala Text": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Nirmala Text Semilight": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Nirmala UI": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Nirmala UI Semilight": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Nokia OZO": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "C_CameraSolver2_1.rigPreset:enum"
+  ],
+  "Noto Sans SC Black": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Noto Sans SC DemiLight": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Noto Sans SC Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Noto Sans SC Medium": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Noto Sans SC Thin": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Noto Serif SC Black": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Noto Serif SC ExtraLight": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Noto Serif SC Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Noto Serif SC Medium": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Noto Serif SC SemiBold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Nuke": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMessageBox:windowTitle",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "QMessageBox:windowTitle",
+    "Preferences.Viewer3DControlEmulation:enum",
+    "Root.colorManagement:enum",
+    "Preferences.Viewer3DControlEmulation:enum",
+    "preferences.Viewer3DControlEmulation:enum"
+  ],
+  "Nuke ScanlineRender": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "VectorBlur2.mv_presets:enum"
+  ],
+  "Nukepedia": [
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "{'class': 'Foundry::UI::Menu', 'translation': ''}"
+  ],
+  "OCIO": [
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "QTabWidget:tab",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "QTabWidget:tab",
+    "Root.colorManagement:enum",
+    "{'class': 'Foundry::UI::Menu', 'translation': ''}"
+  ],
+  "PAL/SECAM": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.primary_out:enum"
+  ],
+  "PMingLiU-ExtB": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "PRMan": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "VectorBlur2.mv_presets:enum"
+  ],
+  "PSNR": [
+    "QLabel:text",
+    "Compare.psnr_results:label"
+  ],
+  "PTGui (.pts)": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "C_CameraSolver2_1.rigPreset:enum"
+  ],
+  "Panalog": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ApplyLUT.colorspace:enum",
+    "Colorspace.colorspace_in:enum",
+    "Colorspace.colorspace_out:enum",
+    "Read.colorspace:enum",
+    "Vectorfield.colorspaceIn:enum",
+    "Vectorfield.colorspaceOut:enum",
+    "Write.colorspace:enum",
+    "Root.monitorLut:enum"
+  ],
+  "Papyrus": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Parzen": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "C_STMap2_1.filter:enum",
+    "CameraTracker.filter:enum",
+    "Card3D.filter:enum",
+    "CornerPin2D.filter:enum",
+    "DirectLight.filter:enum",
+    "DisplaceGeo.filter:enum",
+    "Displacement.filter:enum",
+    "Environment.filter:enum",
+    "GeoDisplace.filter:enum",
+    "GridWarp.filter:enum",
+    "GridWarp2.filter:enum",
+    "GridWarp3.filter:enum",
+    "GridWarpTracker.filter:enum",
+    "IDistort.filter:enum",
+    "LensDistortion.filter:enum",
+    "LensDistortion2.filter:enum",
+    "Light2.filter:enum",
+    "Light3.filter:enum",
+    "MakeLatLongMap.filter:enum",
+    "PerspDistort.filter:enum",
+    "ProjectionSolver.filter:enum",
+    "RayRender.filter:enum",
+    "Reconcile3D.filter:enum",
+    "Reformat.filter:enum",
+    "Roto.toolbar_source_filter:enum",
+    "Roto.source_filter:enum",
+    "RotoPaint.toolbar_source_filter:enum",
+    "RotoPaint.source_filter:enum",
+    "STMap.filter:enum",
+    "ScanlineRender.filter:enum",
+    "ScanlineRender2.texture_filter:enum",
+    "SphereToLatLongMap.filter:enum",
+    "SphericalTransform.filter:enum",
+    "SphericalTransform2.resampleType:enum",
+    "SplineWarp3.filter:enum",
+    "Spotlight.filter:enum",
+    "Stabilize2D.filter:enum",
+    "Tile.filter:enum",
+    "Tracker3.filter:enum",
+    "Tracker4.filter:enum",
+    "Transform.filter:enum",
+    "Transform3D.filter:enum",
+    "Twist.filter:enum",
+    "Unwrap.filter:enum",
+    "VectorCornerPin.vector_filter:enum",
+    "VectorCornerPin.imageFilter:enum",
+    "VectorDistort.vector_filter:enum",
+    "VectorDistort.imageFilter:enum",
+    "ZDefocus2.image_filter:enum",
+    "{'class': 'Enumeration_Widget', 'translation': ''}"
+  ],
+  "Perceptual Quantizer": [
+    "Viewer.monitorOutEOTFHDRMetadata:enum"
+  ],
+  "Pocket Cinema Camera": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Primatte RT": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Primatte.algorithm:enum"
+  ],
+  "Primatte RT+": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Primatte.algorithm:enum"
+  ],
+  "Pristina": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "ProPhoto": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.primary_out:enum"
+  ],
+  "Protune": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ApplyLUT.colorspace:enum",
+    "Colorspace.colorspace_in:enum",
+    "Colorspace.colorspace_out:enum",
+    "Read.colorspace:enum",
+    "Vectorfield.colorspaceIn:enum",
+    "Vectorfield.colorspaceOut:enum",
+    "Write.colorspace:enum",
+    "Root.monitorLut:enum"
+  ],
+  "Python": [
+    "QTabWidget:tab",
+    "QTabWidget:tab"
+  ],
+  "QWER (Katana/Maya)": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "REDLog": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ApplyLUT.colorspace:enum",
+    "Colorspace.colorspace_in:enum",
+    "Colorspace.colorspace_out:enum",
+    "Read.colorspace:enum",
+    "Vectorfield.colorspaceIn:enum",
+    "Vectorfield.colorspaceOut:enum",
+    "Write.colorspace:enum",
+    "Root.monitorLut:enum"
+  ],
+  "REDSpace": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "ROG Fonts": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "RenderMan": [
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::title",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "{'class': 'Foundry::UI::Menu', 'translation': ''}"
+  ],
+  "Rifman": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "C_STMap2_1.filter:enum",
+    "CameraTracker.filter:enum",
+    "Card3D.filter:enum",
+    "CornerPin2D.filter:enum",
+    "DirectLight.filter:enum",
+    "DisplaceGeo.filter:enum",
+    "Displacement.filter:enum",
+    "Environment.filter:enum",
+    "GeoDisplace.filter:enum",
+    "GridWarp.filter:enum",
+    "GridWarp2.filter:enum",
+    "GridWarp3.filter:enum",
+    "GridWarpTracker.filter:enum",
+    "IDistort.filter:enum",
+    "LensDistortion.filter:enum",
+    "LensDistortion2.filter:enum",
+    "Light2.filter:enum",
+    "Light3.filter:enum",
+    "MakeLatLongMap.filter:enum",
+    "PerspDistort.filter:enum",
+    "ProjectionSolver.filter:enum",
+    "RayRender.filter:enum",
+    "Reconcile3D.filter:enum",
+    "Reformat.filter:enum",
+    "Roto.toolbar_source_filter:enum",
+    "Roto.source_filter:enum",
+    "RotoPaint.toolbar_source_filter:enum",
+    "RotoPaint.source_filter:enum",
+    "STMap.filter:enum",
+    "ScanlineRender.filter:enum",
+    "ScanlineRender2.texture_filter:enum",
+    "SphereToLatLongMap.filter:enum",
+    "SphericalTransform.filter:enum",
+    "SphericalTransform2.resampleType:enum",
+    "SplineWarp3.filter:enum",
+    "Spotlight.filter:enum",
+    "Stabilize2D.filter:enum",
+    "Tile.filter:enum",
+    "Tracker3.filter:enum",
+    "Tracker4.filter:enum",
+    "Transform.filter:enum",
+    "Transform3D.filter:enum",
+    "Twist.filter:enum",
+    "Unwrap.filter:enum",
+    "VectorCornerPin.vector_filter:enum",
+    "VectorCornerPin.imageFilter:enum",
+    "VectorDistort.vector_filter:enum",
+    "VectorDistort.imageFilter:enum",
+    "ZDefocus2.image_filter:enum",
+    "{'class': 'Enumeration_Widget', 'translation': ''}"
+  ],
+  "SLog": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ApplyLUT.colorspace:enum",
+    "Colorspace.colorspace_in:enum",
+    "Colorspace.colorspace_out:enum",
+    "Read.colorspace:enum",
+    "Vectorfield.colorspaceIn:enum",
+    "Vectorfield.colorspaceOut:enum",
+    "Write.colorspace:enum",
+    "Root.monitorLut:enum"
+  ],
+  "SMPTE-C": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.primary_out:enum"
+  ],
+  "STCaiyun": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "STFangsong": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "STHupo": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "STKaiti": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "STLiti": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "STMap": [
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu::action:text",
+    "Foundry::UI::Menu::action:toolTip",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "QTabWidget:tab",
+    "LensDistortion2.output:enum",
+    "{'class': 'Foundry::UI::Menu', 'translation': ''}"
+  ],
+  "STRE (Houdini/Flame)": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "STSong": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "STXihei": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "STXingkai": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "STXinwei": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "STZhongsong": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "Scene+": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Segoe UI Variable Display": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Display Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Display Semib": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Display Semil": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Small": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Small Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Small Semibol": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Small Semilig": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Text": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Text Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Text Semibold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Segoe UI Variable Text Semiligh": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Simon": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "C_STMap2_1.filter:enum",
+    "CameraTracker.filter:enum",
+    "Card3D.filter:enum",
+    "CornerPin2D.filter:enum",
+    "DirectLight.filter:enum",
+    "DisplaceGeo.filter:enum",
+    "Displacement.filter:enum",
+    "Environment.filter:enum",
+    "GeoDisplace.filter:enum",
+    "GridWarp.filter:enum",
+    "GridWarp2.filter:enum",
+    "GridWarp3.filter:enum",
+    "GridWarpTracker.filter:enum",
+    "IDistort.filter:enum",
+    "LensDistortion.filter:enum",
+    "LensDistortion2.filter:enum",
+    "Light2.filter:enum",
+    "Light3.filter:enum",
+    "MakeLatLongMap.filter:enum",
+    "PerspDistort.filter:enum",
+    "ProjectionSolver.filter:enum",
+    "RayRender.filter:enum",
+    "Reconcile3D.filter:enum",
+    "Reformat.filter:enum",
+    "Roto.toolbar_source_filter:enum",
+    "Roto.source_filter:enum",
+    "RotoPaint.toolbar_source_filter:enum",
+    "RotoPaint.source_filter:enum",
+    "STMap.filter:enum",
+    "ScanlineRender.filter:enum",
+    "ScanlineRender2.texture_filter:enum",
+    "SphereToLatLongMap.filter:enum",
+    "SphericalTransform.filter:enum",
+    "SphericalTransform2.resampleType:enum",
+    "SplineWarp3.filter:enum",
+    "Spotlight.filter:enum",
+    "Stabilize2D.filter:enum",
+    "Tile.filter:enum",
+    "Tracker3.filter:enum",
+    "Tracker4.filter:enum",
+    "Transform.filter:enum",
+    "Transform3D.filter:enum",
+    "Twist.filter:enum",
+    "Unwrap.filter:enum",
+    "VectorCornerPin.vector_filter:enum",
+    "VectorCornerPin.imageFilter:enum",
+    "VectorDistort.vector_filter:enum",
+    "VectorDistort.imageFilter:enum",
+    "ZDefocus2.image_filter:enum",
+    "{'class': 'Enumeration_Widget', 'translation': ''}"
+  ],
+  "Sitka": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Banner": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Banner Semibold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Display": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Display Semibold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Heading": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Heading Semibold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Small": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Small Semibold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Subheading": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Subheading Semibold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sitka Text Semibold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Small Fonts": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Sony": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Sony S-Gamut": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.primary_out:enum"
+  ],
+  "Source Han Serif SC": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Source Han Serif SC Heavy": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Tempus Sans ITC": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Utopia": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "ViperLog": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ApplyLUT.colorspace:enum",
+    "Colorspace.colorspace_in:enum",
+    "Colorspace.colorspace_out:enum",
+    "Read.colorspace:enum",
+    "Vectorfield.colorspaceIn:enum",
+    "Vectorfield.colorspaceOut:enum",
+    "Write.colorspace:enum",
+    "Root.monitorLut:enum"
+  ],
+  "Vista Vision": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Bokeh.filmFormat:enum"
+  ],
+  "WGRS (Blender)": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Webdings": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Wingdings": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "YCbCr": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Colorspace.colorspace_in:enum",
+    "Colorspace.colorspace_out:enum"
+  ],
+  "YPbPr": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Colorspace.colorspace_in:enum",
+    "Colorspace.colorspace_out:enum"
+  ],
+  "YouYuan": [
+    "QComboBox:enum",
+    "QComboBox:enum"
+  ],
+  "Yu Gothic": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Yu Gothic Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Yu Gothic Medium": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Yu Gothic UI": [
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "QFontComboBox:enum",
+    "QComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Yu Gothic UI Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Yu Gothic UI Semibold": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Yu Gothic UI Semilight": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum",
+    "{'class': 'QFontComboBox', 'translation': ''}"
+  ],
+  "Zlinear": [
+    "Foundry::UI::Button:text"
+  ],
+  "abcScene": [
+    "Read.file_type:enum"
+  ],
+  "alpha_extra": [
+    "QComboBox:enum"
+  ],
+  "amtcolour": [
+    "QLabel:text"
+  ],
+  "angularVelocities": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "animation_layers": [
+    "Text2.animation_layers:label"
+  ],
+  "arri": [
+    "Read.file_type:enum"
+  ],
+  "autocolor": [
+    "AnimatedCheckButton:text",
+    "AnimatedCheckButton:text"
+  ],
+  "autocropdata": [
+    "QLabel:text"
+  ],
+  "autofit_bbox": [
+    "AnimatedCheckButton:text",
+    "AnimatedCheckButton:text"
+  ],
+  "baseline_values": [
+    "Text2.baseline_values:label"
+  ],
+  "blut": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Vectorfield.file_type:enum"
+  ],
+  "braw": [
+    "Read.file_type:enum"
+  ],
+  "catmullClark": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "GeoCard.subdivision_scheme:enum",
+    "GeoCube.subdivision_scheme:enum",
+    "GeoFieldMesh.subdivision_scheme:enum"
+  ],
+  "cccid": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "centpos": [
+    "QLabel:text"
+  ],
+  "computedVectorFlag": [
+    "Kronos.computedVectorFlag:label",
+    "MotionBlur.computedVectorFlag:label",
+    "OFlow2.computedVectorFlag:label",
+    "SmartVector.computedVectorFlag:label",
+    "VectorGenerator.computedVectorFlag:label"
+  ],
+  "contactSheetDefaultResolution": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "contactSheetHUDExpressionBottomLeft": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "contactSheetHUDExpressionBottomRight": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "contactSheetHUDExpressionTopLeft": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "contactSheetHUDExpressionTopRight": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "contactSheetHUDFontScale": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "cursor_initialised": [
+    "AnimatedCheckButton:text",
+    "AnimatedCheckButton:text"
+  ],
+  "dstcolor": [
+    "QLabel:text"
+  ],
+  "dstshape": [
+    "QLabel:text"
+  ],
+  "dummy_end_undo_knob": [
+    "KnobScriptButton:text",
+    "KnobScriptButton:text"
+  ],
+  "edgechannels": [
+    "QLabel:text"
+  ],
+  "fbxScene": [
+    "Read.file_type:enum"
+  ],
+  "fileTypeColors": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "font_height_values": [
+    "Text2.font_height_values:label"
+  ],
+  "font_size_values": [
+    "Text2.font_size_values:label"
+  ],
+  "font_width_values": [
+    "Text2.font_width_values:label"
+  ],
+  "foundry": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Preferences.documentationServer:enum",
+    "Preferences.documentationServer:enum",
+    "preferences.documentationServer:enum"
+  ],
+  "gpuEngine": [
+    "QLabel:text"
+  ],
+  "hero": [
+    "QLabel:text",
+    "QLabel:text",
+    "Preferences.hero_view:label",
+    "Root.hero_view:label",
+    "Preferences.hero_view:label",
+    "preferences.hero_view:label"
+  ],
+  "hiero/clip": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "preferences.contactSheetHUDExpressionTopLeft:enum",
+    "preferences.contactSheetHUDExpressionTopRight:enum",
+    "preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "preferences.contactSheetHUDExpressionBottomRight:enum"
+  ],
+  "hiero/project": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "preferences.contactSheetHUDExpressionTopLeft:enum",
+    "preferences.contactSheetHUDExpressionTopRight:enum",
+    "preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "preferences.contactSheetHUDExpressionBottomRight:enum"
+  ],
+  "hiero/reel": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum"
+  ],
+  "hiero/sequence": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "preferences.contactSheetHUDExpressionTopLeft:enum",
+    "preferences.contactSheetHUDExpressionTopRight:enum",
+    "preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "preferences.contactSheetHUDExpressionBottomRight:enum"
+  ],
+  "hiero/sequence/frame_rate": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum"
+  ],
+  "hiero/sequence/timecode": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum"
+  ],
+  "hiero/shot": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "preferences.contactSheetHUDExpressionTopLeft:enum",
+    "preferences.contactSheetHUDExpressionTopRight:enum",
+    "preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "preferences.contactSheetHUDExpressionBottomRight:enum"
+  ],
+  "hiero/track": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "preferences.contactSheetHUDExpressionTopLeft:enum",
+    "preferences.contactSheetHUDExpressionTopRight:enum",
+    "preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "preferences.contactSheetHUDExpressionBottomRight:enum"
+  ],
+  "hsvl": [
+    "QLabel::text",
+    "QLabel::text",
+    "QLabel::text",
+    "QLabel::text",
+    "QLabel::text",
+    "QLabel:text",
+    "QLabel:text",
+    "{'class': 'QLabel', 'translation': ''}"
+  ],
+  "initial_cursor_position": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "input/filename": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum"
+  ],
+  "input/frame": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "preferences.contactSheetHUDExpressionTopLeft:enum",
+    "preferences.contactSheetHUDExpressionTopRight:enum",
+    "preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "preferences.contactSheetHUDExpressionBottomRight:enum"
+  ],
+  "input/frame_rate": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum"
+  ],
+  "input/timecode": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "BurnIn.burnIn_topLeft:enum",
+    "BurnIn.burnIn_topMiddle:enum",
+    "BurnIn.burnIn_topRight:enum",
+    "BurnIn.burnIn_bottomLeft:enum",
+    "BurnIn.burnIn_bottomMiddle:enum",
+    "BurnIn.burnIn_bottomRight:enum",
+    "Preferences.contactSheetHUDExpressionTopLeft:enum",
+    "Preferences.contactSheetHUDExpressionTopRight:enum",
+    "Preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "Preferences.contactSheetHUDExpressionBottomRight:enum",
+    "preferences.contactSheetHUDExpressionTopLeft:enum",
+    "preferences.contactSheetHUDExpressionTopRight:enum",
+    "preferences.contactSheetHUDExpressionBottomLeft:enum",
+    "preferences.contactSheetHUDExpressionBottomRight:enum"
+  ],
+  "intensitydata": [
+    "QLabel:text"
+  ],
+  "jpeg": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Read.file_type:enum",
+    "Write.file_type:enum"
+  ],
+  "kern_values": [
+    "Text2.kern_values:label"
+  ],
+  "knobs this {label other}": [
+    "Grain2.presets:enum"
+  ],
+  "knobsChangedInDoPreValidate": [
+    "VectorCornerPin.knobsChangedInDoPreValidate:label"
+  ],
+  "low_clip": [
+    "QLabel:text"
+  ],
+  "lucanarity": [
+    "QLabel:text"
+  ],
+  "maskFlag": [
+    "Kronos.maskFlag:label",
+    "MotionBlur.maskFlag:label",
+    "SmartVector.maskFlag:label",
+    "VectorGenerator.maskFlag:label"
+  ],
+  "mask_occlusion": [
+    "QComboBox:enum"
+  ],
+  "mask_planartrack": [
+    "QComboBox:enum",
+    "{'class': 'QComboBox', 'translation': ''}"
+  ],
+  "mask_splinewarp": [
+    "QComboBox:enum",
+    "{'class': 'QComboBox', 'translation': ''}"
+  ],
+  "mask_splinewarp.a": [
+    "Foundry::UI::Button:text",
+    "Foundry::UI::Button:text"
+  ],
+  "max_error": [
+    "QLabel:text",
+    "QLabel:text",
+    "Tracker3.max_error:label",
+    "Tracker4.max_error:label"
+  ],
+  "mouseReleaseCallBack": [
+    "QLabel:text",
+    "QLabel:text",
+    "Tracker4.mouseReleaseCallBack:label"
+  ],
+  "nuke": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "UnrealReader.sceneUnits:enum"
+  ],
+  "nuke-default": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Root.OCIO_config:enum"
+  ],
+  "nuke.thisNode().knob(\"create_pin_absolute\").execute()": [
+    "Roto.create_pin_options:enum",
+    "RotoPaint.create_pin_options:enum"
+  ],
+  "nuke.thisNode().knob(\"create_pin_absolute_baked\").execute()": [
+    "Roto.create_pin_options:enum",
+    "RotoPaint.create_pin_options:enum"
+  ],
+  "nuke.thisNode().knob(\"create_pin_relative\").execute()": [
+    "Roto.create_pin_options:enum",
+    "RotoPaint.create_pin_options:enum"
+  ],
+  "nuke.thisNode().knob(\"create_pin_relative_baked\").execute()": [
+    "Roto.create_pin_options:enum",
+    "RotoPaint.create_pin_options:enum"
+  ],
+  "nuke.thisNode().knob(\"create_pin_stabilize\").execute()": [
+    "Roto.create_pin_options:enum",
+    "RotoPaint.create_pin_options:enum"
+  ],
+  "nuke.thisNode().knob(\"create_pin_stabilize_baked\").execute()": [
+    "Roto.create_pin_options:enum",
+    "RotoPaint.create_pin_options:enum"
+  ],
+  "nuke.thisNode().knob(\"create_tracker\").execute()": [
+    "Roto.create_pin_options:enum",
+    "RotoPaint.create_pin_options:enum"
+  ],
+  "nuke.thisNode().knob(\"create_tracker_baked\").execute()": [
+    "Roto.create_pin_options:enum",
+    "RotoPaint.create_pin_options:enum"
+  ],
+  "nuke.thisNode().knob('addAllValidReferenceFrames').execute()": [
+    "CameraTracker.addReferenceFramesMenu:enum"
+  ],
+  "nuke.thisNode().knob('addReferenceFrameRange').execute()": [
+    "CameraTracker.addReferenceFramesMenu:enum"
+  ],
+  "nuke.thisNode().knob('deleteAllReferenceFrames').execute()": [
+    "CameraTracker.deleteReferenceFramesMenu:enum"
+  ],
+  "nuke.thisNode().knob('deleteReferenceFrameRange').execute()": [
+    "CameraTracker.deleteReferenceFramesMenu:enum"
+  ],
+  "old_expression_markers": [
+    "Text2.old_expression_markers:label"
+  ],
+  "old_message": [
+    "Text2.old_message:label"
+  ],
+  "opacitiesh": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "orientationsf": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "orientationsh": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "positionsf": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "positionsh": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "ppass": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "C_GenerateMap2_1.map:enum",
+    "C_STMap2_1.map:enum"
+  ],
+  "ppass_map": [
+    "Foundry::UI::Button:text",
+    "QComboBox:enum"
+  ],
+  "previousOutput": [
+    "VectorCornerPin.last_output_mode:label",
+    "VectorDistort.last_output_mode:label"
+  ],
+  "previous_filter": [
+    "QLabel:text",
+    "QLabel:text",
+    "Tracker4.previous_filter:label"
+  ],
+  "prewitt": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "EdgeDetect.edgedetector:enum",
+    "EdgeDetectWrapper.edgedetector:enum",
+    "Emboss.edgedetector:enum"
+  ],
+  "primvars:normal": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "primvars:st": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "primvars:widths": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "projection_mode_conversion": [
+    "RayRender.projection_mode_conversion:label"
+  ],
+  "quatd": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute_type:enum"
+  ],
+  "quatf": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute_type:enum"
+  ],
+  "quath": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute_type:enum"
+  ],
+  "radiance:sphericalHarmonicsCoefficients": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "radiance:sphericalHarmonicsCoefficientsh": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "refframe": [
+    "QLabel:text"
+  ],
+  "reflection_color": [
+    "QLabel:text"
+  ],
+  "rigViews": [
+    "QLabel:text"
+  ],
+  "rotopaint_mask": [
+    "QComboBox:enum",
+    "{'class': 'QComboBox', 'translation': ''}"
+  ],
+  "sRGB": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ViewerProcessKnobWidget:text",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "EnumerationKnobToolbarWidget:text",
+    "ApplyLUT.colorspace:enum",
+    "Colorspace.primary_in:enum",
+    "Colorspace.primary_out:enum",
+    "OCIODisplay.view:enum",
+    "Read.colorspace:enum",
+    "Vectorfield.colorspaceIn:enum",
+    "Vectorfield.colorspaceOut:enum",
+    "Viewer.viewerProcess:enum",
+    "Viewer.monitorOutOutputTransform:enum",
+    "Write.colorspace:enum",
+    "Write.view:enum",
+    "Root.monitorLut:enum",
+    "Root.monitorOutLUT:enum",
+    "{'class': 'EnumerationKnobToolbarWidget', 'translation': ''}"
+  ],
+  "scalesf": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "scalesh": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute:enum"
+  ],
+  "selectedGPUDeviceName": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "selectedGPUDeviceNum": [
+    "QLabel:text",
+    "QLabel:text"
+  ],
+  "selected_tracks": [
+    "QLabel:text",
+    "QLabel:text",
+    "Tracker4.selected_tracks:label"
+  ],
+  "shaderPath": [
+    "QLabel:text"
+  ],
+  "showMultiGPU": [
+    "AnimatedCheckButton:text",
+    "AnimatedCheckButton:text"
+  ],
+  "slrUsdPrimvar": [
+    "Read.file_type:enum"
+  ],
+  "speedup": [
+    "QLabel:text"
+  ],
+  "srccolor": [
+    "QLabel:text"
+  ],
+  "srcshape": [
+    "QLabel:text"
+  ],
+  "stitch_map": [
+    "Foundry::UI::Button:text",
+    "QComboBox:enum"
+  ],
+  "swizzle_w": [
+    "QLabel:text"
+  ],
+  "swizzle_x": [
+    "QLabel:text"
+  ],
+  "swizzle_y": [
+    "QLabel:text"
+  ],
+  "swizzle_z": [
+    "QLabel:text"
+  ],
+  "targa": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Read.file_type:enum",
+    "Write.file_type:enum"
+  ],
+  "testGridAnalysis": [
+    "LensDistortion.testGridAnalysis:label"
+  ],
+  "testImageAnalysis": [
+    "LensDistortion.testImageAnalysis:label"
+  ],
+  "testLineAnalysis": [
+    "LensDistortion.testLineAnalysis:label"
+  ],
+  "thumbnailHeight": [
+    "QLabel:text"
+  ],
+  "thumbnailHover": [
+    "QLabel:text"
+  ],
+  "thumbnailScrollOffset": [
+    "QLabel:text"
+  ],
+  "tiff": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Read.file_type:enum",
+    "Write.file_type:enum"
+  ],
+  "toolbar_output": [
+    "SplineWarp3.toolbar_output_enum:label"
+  ],
+  "toolbar_preview_mode": [
+    "SplineWarp3.toolbar_preview_mode:label"
+  ],
+  "tracking_values": [
+    "Text2.tracking_values:label"
+  ],
+  "uchar": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "GeoFieldSet.attribute_type:enum"
+  ],
+  "udim": [
+    "QLabel:text",
+    "UVTile2.udim:label"
+  ],
+  "updateHashDummy": [
+    "VectorCornerPin.updateHashDummy:label"
+  ],
+  "usdScene": [
+    "Read.file_type:enum"
+  ],
+  "usda": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "GeoExport.file_type:enum"
+  ],
+  "usdc": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "GeoExport.file_type:enum"
+  ],
+  "userClickedKeyFrame": [
+    "QLabel:text",
+    "QLabel:text",
+    "Tracker4.userClickedKeyFrame:label"
+  ],
+  "userKeys": [
+    "VectorCornerPin.userKeys:label"
+  ],
+  "vectorSourceFlag": [
+    "Kronos.vectorSourceFlag:label",
+    "MotionBlur.vectorSourceFlag:label",
+    "OFlow2.vectorSourceFlag:label",
+    "SmartVector.vectorSourceFlag:label",
+    "VectorGenerator.vectorSourceFlag:label"
+  ],
+  "warpSourceFlag": [
+    "Kronos.warpSourceFlag:label",
+    "MotionBlur.warpSourceFlag:label",
+    "OFlow2.warpSourceFlag:label",
+    "SmartVector.warpSourceFlag:label",
+    "VectorGenerator.warpSourceFlag:label"
+  ],
+  "xrotate": [
+    "QLabel:text"
+  ],
+  "xywh": [
+    "QLabel::text",
+    "QLabel::text",
+    "QLabel::text",
+    "QLabel::text",
+    "QLabel::text",
+    "QLabel:text",
+    "QLabel:text",
+    "{'class': 'QLabel', 'translation': ''}"
+  ],
+  "yrotate": [
+    "QLabel:text"
+  ],
+  "zmap": [
+    "QLabel:text"
+  ],
+  "微软雅黑 Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum"
+  ],
+  "等线 Light": [
+    "QFontComboBox:enum",
+    "QFontComboBox:enum"
+  ]
+}

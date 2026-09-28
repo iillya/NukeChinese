@@ -1,0 +1,584 @@
+{
+  "alpha_extra": {
+    "translation": "附加 Alpha（alpha_extra）",
+    "origins": [
+      "QComboBox:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "mask_occlusion": {
+    "translation": "遮挡遮罩（mask_occlusion）",
+    "origins": [
+      "QComboBox:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "mask_planartrack": {
+    "translation": "平面跟踪遮罩（mask_planartrack）",
+    "origins": [
+      "QComboBox:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "mask_splinewarp": {
+    "translation": "样条变形遮罩（mask_splinewarp）",
+    "origins": [
+      "QComboBox:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "rotopaint_mask": {
+    "translation": "绘制遮罩（rotopaint_mask）",
+    "origins": [
+      "QComboBox:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "ppass": {
+    "translation": "ppass 通道",
+    "origins": [
+      "Enumeration_Widget:enum",
+      "QMenu:action:text",
+      "QMenu:action:toolTip"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "ppass_map": {
+    "translation": "ppass 映射",
+    "origins": [
+      "Foundry::UI::Button:text",
+      "QComboBox:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "stitch_map": {
+    "translation": "拼接映射（stitch_map）",
+    "origins": [
+      "Foundry::UI::Button:text",
+      "QComboBox:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "angularVelocities": {
+    "translation": "角速度（angularVelocities）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "positionsf": {
+    "translation": "位置：单精度（positionsf）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "positionsh": {
+    "translation": "位置：半精度（positionsh）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "orientationsf": {
+    "translation": "朝向：单精度（orientationsf）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "orientationsh": {
+    "translation": "朝向：半精度（orientationsh）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "scalesf": {
+    "translation": "缩放：单精度（scalesf）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "scalesh": {
+    "translation": "缩放：半精度（scalesh）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "opacitiesh": {
+    "translation": "不透明度：半精度（opacitiesh）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "primvars:normal": {
+    "translation": "法线属性（primvars:normal）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "primvars:st": {
+    "translation": "纹理坐标属性（primvars:st）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "primvars:widths": {
+    "translation": "宽度属性（primvars:widths）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "radiance:sphericalHarmonicsCoefficients": {
+    "translation": "辐射亮度球谐系数（radiance:sphericalHarmonicsCoefficients）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "radiance:sphericalHarmonicsCoefficientsh": {
+    "translation": "辐射亮度球谐系数：半精度（radiance:sphericalHarmonicsCoefficientsh）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "input/filename": {
+    "translation": "输入文件名（input/filename）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "input/frame": {
+    "translation": "输入帧（input/frame）",
+    "origins": [
+      "Enumeration_Widget:enum",
+      "QMenu:action:text",
+      "QMenu:action:toolTip"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "input/frame_rate": {
+    "translation": "输入帧率（input/frame_rate）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "input/timecode": {
+    "translation": "输入时间码（input/timecode）",
+    "origins": [
+      "Enumeration_Widget:enum",
+      "QMenu:action:text",
+      "QMenu:action:toolTip"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "hiero/clip": {
+    "translation": "Hiero 片段（hiero/clip）",
+    "origins": [
+      "Enumeration_Widget:enum",
+      "QMenu:action:text",
+      "QMenu:action:toolTip"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "hiero/clip2": {
+    "translation": "Hiero 片段 2（hiero/clip2）",
+    "origins": [
+      "Enumeration_Widget:enum",
+      "QMenu:action:text",
+      "QMenu:action:toolTip"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "hiero/project": {
+    "translation": "Hiero 工程（hiero/project）",
+    "origins": [
+      "Enumeration_Widget:enum",
+      "QMenu:action:text",
+      "QMenu:action:toolTip"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "hiero/reel": {
+    "translation": "Hiero 卷号（hiero/reel）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "hiero/sequence": {
+    "translation": "Hiero 序列（hiero/sequence）",
+    "origins": [
+      "Enumeration_Widget:enum",
+      "QMenu:action:text",
+      "QMenu:action:toolTip"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "hiero/sequence/frame_rate": {
+    "translation": "Hiero 序列帧率（hiero/sequence/frame_rate）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "hiero/sequence/timecode": {
+    "translation": "Hiero 序列时间码（hiero/sequence/timecode）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "hiero/shot": {
+    "translation": "Hiero 镜头（hiero/shot）",
+    "origins": [
+      "Enumeration_Widget:enum",
+      "QMenu:action:text",
+      "QMenu:action:toolTip"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "hiero/track": {
+    "translation": "Hiero 轨道（hiero/track）",
+    "origins": [
+      "Enumeration_Widget:enum",
+      "QMenu:action:text",
+      "QMenu:action:toolTip"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "lin2log": {
+    "translation": "线性转对数（lin2log）",
+    "origins": [
+      "Enumeration_Widget:enum",
+      "QMenu:action:text",
+      "QMenu:action:toolTip"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "uchar": {
+    "translation": "无符号字符（uchar）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "color3d": {
+    "translation": "3 维颜色：双精度（color3d）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "color3f": {
+    "translation": "3 维颜色：单精度（color3f）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "color3h": {
+    "translation": "3 维颜色：半精度（color3h）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "color4d": {
+    "translation": "4 维颜色：双精度（color4d）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "color4f": {
+    "translation": "4 维颜色：单精度（color4f）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "color4h": {
+    "translation": "4 维颜色：半精度（color4h）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "normal3d": {
+    "translation": "3 维法线：双精度（normal3d）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "normal3f": {
+    "translation": "3 维法线：单精度（normal3f）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "normal3h": {
+    "translation": "3 维法线：半精度（normal3h）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "point3d": {
+    "translation": "3 维点：双精度（point3d）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "point3f": {
+    "translation": "3 维点：单精度（point3f）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "point3h": {
+    "translation": "3 维点：半精度（point3h）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "vector3d": {
+    "translation": "3 维向量：双精度（vector3d）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "vector3f": {
+    "translation": "3 维向量：单精度（vector3f）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "vector3h": {
+    "translation": "3 维向量：半精度（vector3h）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "texCoord2d": {
+    "translation": "2 维纹理坐标：双精度（texCoord2d）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "texCoord2f": {
+    "translation": "2 维纹理坐标：单精度（texCoord2f）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "texCoord2h": {
+    "translation": "2 维纹理坐标：半精度（texCoord2h）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "texCoord3d": {
+    "translation": "3 维纹理坐标：双精度（texCoord3d）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "texCoord3f": {
+    "translation": "3 维纹理坐标：单精度（texCoord3f）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "texCoord3h": {
+    "translation": "3 维纹理坐标：半精度（texCoord3h）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "double2": {
+    "translation": "2 分量双精度浮点（double2）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "double3": {
+    "translation": "3 分量双精度浮点（double3）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "double4": {
+    "translation": "4 分量双精度浮点（double4）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "half2": {
+    "translation": "2 分量半精度浮点（half2）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "half3": {
+    "translation": "3 分量半精度浮点（half3）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "half4": {
+    "translation": "4 分量半精度浮点（half4）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "quatd": {
+    "translation": "四元数：双精度（quatd）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "quatf": {
+    "translation": "四元数：单精度（quatf）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  },
+  "quath": {
+    "translation": "四元数：半精度（quath）",
+    "origins": [
+      "QMenu:action:text",
+      "QMenu:action:toolTip",
+      "Enumeration_Widget:enum"
+    ],
+    "scope": "display only; model identifier unchanged"
+  }
+}

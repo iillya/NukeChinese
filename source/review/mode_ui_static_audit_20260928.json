@@ -1,0 +1,34 @@
+{
+  "host": "Nuke 17.1v2",
+  "scope": "Static UI strings in installed Hiero Python modules, reviewed Studio native labels, and three observed Studio welcome-page buttons",
+  "reviewed_mode_pairs": 88,
+  "hiero_python_pairs": 57,
+  "studio_native_and_observed_pairs": 31,
+  "hiero_python_untranslated_literal_candidates": {
+    "count": 13,
+    "example_scripts_not_part_of_product_ui": [
+      "Awesome OCIO",
+      "Custom Localize",
+      "dpx",
+      "Extension:",
+      "FoundrySG",
+      "Insert Audio Where Possible:",
+      "Presets:"
+    ],
+    "product_or_internal_identifiers": [
+      "NukeStudio",
+      "OCIO",
+      "ToolbarColor",
+      "ToolbarFilter",
+      "ToolbarTransform"
+    ],
+    "dynamic_value_templates": [
+      "{filename}"
+    ]
+  },
+  "limitations": [
+    "Static literal coverage does not prove that every runtime-generated Studio or NukeX control is translated.",
+    "Studio DLL resource review was restricted to unambiguous visible labels; embedded library, SDK, license and program identifiers were not promoted into the dictionary.",
+    "Welcome-page Visit the NukeStudio Web Site text came from the user's screenshot; it was absent from the inspected host static inventories."
+  ]
+}

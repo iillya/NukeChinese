@@ -1,0 +1,3032 @@
+{
+  "schema": "official-nuke-nk-note-inventory-v1",
+  "source_installation": "C:/Program Files/Nuke17.1v2",
+  "scope": "Installed .nk files only; labels on StickyNote and BackdropNode nodes. Source scripts are read only.",
+  "classification": "Short UI label = compact heading/step/section title. Complete English sentence = prose or instruction, even without terminal punctuation. Technical identifier or path = exact code-like name or 2D/3D token.",
+  "summary": {
+    "files_scanned": 88,
+    "nodes_found": 249,
+    "labeled_nodes": 241,
+    "unlabeled_nodes": 8,
+    "unique_source_labels": 186,
+    "unique_by_category": {
+      "short_ui_label": 96,
+      "complete_english_sentence": 81,
+      "technical_identifier_or_path": 9
+    },
+    "by_area": {
+      "other_documentation": {
+        "sticky_notes": 4,
+        "backdrops": 15,
+        "labels": 19,
+        "total_nodes": 19,
+        "unlabeled_nodes": 0
+      },
+      "bundled_toolsets": {
+        "sticky_notes": 45,
+        "backdrops": 96,
+        "labels": 141,
+        "total_nodes": 148,
+        "unlabeled_nodes": 7
+      },
+      "documentation_example_scripts": {
+        "sticky_notes": 67,
+        "backdrops": 14,
+        "labels": 81,
+        "total_nodes": 82,
+        "unlabeled_nodes": 1
+      }
+    }
+  },
+  "labels": [
+    {
+      "source_label": "\"<- 3D Input\"",
+      "display_text": "<- 3D Input",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Nokia_OZO_Depth_To_Points2_1.nk",
+          "line": 45,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Google_Jump_Depth_To_Points2_1.nk",
+          "line": 15,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Facebook_Surround_Depth_To_Points2_1.nk",
+          "line": 24,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"<- Change Settings\"",
+      "display_text": "<- Change Settings",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Nokia_OZO_Depth_To_Points2_1.nk",
+          "line": 55,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote5",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Facebook_Surround_Depth_To_Points2_1.nk",
+          "line": 44,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote5",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"<- Depth Input (L)\"",
+      "display_text": "<- Depth Input (L)",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Nokia_OZO_Depth_To_Points2_1.nk",
+          "line": 15,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"<- Depth Input\"",
+      "display_text": "<- Depth Input",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Google_Jump_Depth_To_Points2_1.nk",
+          "line": 37,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Facebook_Surround_Depth_To_Points2_1.nk",
+          "line": 34,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"<- Image Input (R)\"",
+      "display_text": "<- Image Input (R)",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Nokia_OZO_Depth_To_Points2_1.nk",
+          "line": 25,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"<- Load Google Jump configuration from Metadata\"",
+      "display_text": "<- Load Google Jump configuration from Metadata",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Google_Jump_Depth_To_Points2_1.nk",
+          "line": 48,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"3D Preview\"",
+      "display_text": "3D Preview",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Relighting/TR_Relighting.nk",
+          "line": 98,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode11",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Adjusting each particle's size over its lifetime \\nusing the 'size' curve. This overrides the \\nParticleEmitter's size value.\"",
+      "display_text": "Adjusting each particle's size over its lifetime \nusing the 'size' curve. This overrides the \nParticleEmitter's size value.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlecurve.nk",
+          "line": 106,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Alpha Creation\"",
+      "display_text": "Alpha Creation",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/Keying/TK_Keying.nk",
+          "line": 70,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode10",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Arnold Multipass Comp\"",
+      "display_text": "Arnold Multipass Comp",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 74,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode14",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Ballomatic:\\nApplies a balloon-like effect to\\nits src input. It requires random \\naccess to its src and uses bilinear \\ninterpolation.\"",
+      "display_text": "Ballomatic:\nApplies a balloon-like effect to\nits src input. It requires random \naccess to its src and uses bilinear \ninterpolation.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_ballomatic.nk",
+          "line": 10,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote6",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Basic setup\\n\\nemission rate - 100\\nsize - 0.02\\nspread - 0.05\\n\\nEmitting along the y axis with a slight spread applied.\"",
+      "display_text": "Basic setup\n\nemission rate - 100\nsize - 0.02\nspread - 0.05\n\nEmitting along the y axis with a slight spread applied.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particleemitter_and_particlegravity.nk",
+          "line": 61,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Because 'channels' is set to 'a' on the Conditions tab, \\nthis node only applies a directional force to particles in channel a.\"",
+      "display_text": "Because 'channels' is set to 'a' on the Conditions tab, \nthis node only applies a directional force to particles in channel a.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particledirectionalforce.nk",
+          "line": 171,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Because 'channels' is set to 'b' on the Conditions tab, \\nthis node only applies a directional force to particles in channel b.\"",
+      "display_text": "Because 'channels' is set to 'b' on the Conditions tab, \nthis node only applies a directional force to particles in channel b.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particledirectionalforce.nk",
+          "line": 162,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"BG Merge\"",
+      "display_text": "BG Merge",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/Keying/TK_Keying.nk",
+          "line": 142,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode16",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Blend the foreground fragment with the\\nsurface vertex color and merge onto \\nthe background fragment with the specified\\nblend and merge operation.\"",
+      "display_text": "Blend the foreground fragment with the\nsurface vertex color and merge onto \nthe background fragment with the specified\nblend and merge operation.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particleexpression1.nk",
+          "line": 94,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"BoxBlur1D:\\nA one-dimensional blur that\\naccesses a 1D range from \\nits input\"",
+      "display_text": "BoxBlur1D:\nA one-dimensional blur that\naccesses a 1D range from \nits input",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_boxblur1d.nk",
+          "line": 10,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"BoxBlur2D:\\nA two-dimensional blur that\\naccesses a 2D range from \\nits input\"",
+      "display_text": "BoxBlur2D:\nA two-dimensional blur that\naccesses a 2D range from \nits input",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_boxblur2d.nk",
+          "line": 10,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Buttons, Menus & Lists\"",
+      "display_text": "Buttons, Menus & Lists",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 66,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode4",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "\"C4D Multipass Comp\"",
+      "display_text": "C4D Multipass Comp",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 100,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode16",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Cards are being used as the representation for each particle.\\n\\nFor 3D viewing ease:\\n\\n- Press S over the Viewer and activate the Primitive Normals button \\n in the 3D tab.\\n\\n- Open the Axis properties panel to view the moving axis that\\n is driving the 'position' control.\\n\\n- Change the view to the attached Camera.\\n\\n- Play through to frame 40 and watch as the particles rotate\\n to point towards the moving point.\"",
+      "display_text": "Cards are being used as the representation for each particle.\n\nFor 3D viewing ease:\n\n- Press S over the Viewer and activate the Primitive Normals button \n in the 3D tab.\n\n- Open the Axis properties panel to view the moving axis that\n is driving the 'position' control.\n\n- Change the view to the attached Camera.\n\n- Play through to frame 40 and watch as the particles rotate\n to point towards the moving point.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlelookat.nk",
+          "line": 97,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Clean plate composite\"",
+      "display_text": "Clean plate composite",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 73,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode16",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingTexture.nk",
+          "line": 69,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode12",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingProject.nk",
+          "line": 69,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode29",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 69,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode19",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 69,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode16",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Clean plate creation \\n& transform\"",
+      "display_text": "Clean plate creation \n& transform",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 86,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode17",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Clean plate frame creation\"",
+      "display_text": "Clean plate frame creation",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingProject.nk",
+          "line": 82,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode30",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 82,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode17",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Clean plate texture creation\"",
+      "display_text": "Clean plate texture creation",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 82,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode9",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Clean plate texture Projection\"",
+      "display_text": "Clean plate texture Projection",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingTexture.nk",
+          "line": 82,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode13",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Cleanup single frame\"",
+      "display_text": "Cleanup single frame",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 135,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode25",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 119,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode25",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"color = x(vel)>0?v(1, 0, 0):v(0, 0, 1)\\n\\nThis says:\\n\\nFor every particle moving along the x axis in some capacity, \\nif the velocity is greater than 0 (i.e. going in the \\npositive x direction), color the particle red \\[v(1,0,0)].\\nElse, color it blue \\[v(0,0,1)].\"",
+      "display_text": "color = x(vel)>0?v(1, 0, 0):v(0, 0, 1)\n\nThis says:\n\nFor every particle moving along the x axis in some capacity, \nif the velocity is greater than 0 (i.e. going in the \npositive x direction), color the particle red [v(1,0,0)].\nElse, color it blue [v(0,0,1)].",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particleexpression2.nk",
+          "line": 90,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Colors a particles based on an input image\"",
+      "display_text": "Colors a particles based on an input image",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_projectimage.nk",
+          "line": 59,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote15",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Composite Fix/Decal\"",
+      "display_text": "Composite Fix/Decal",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorFix.nk",
+          "line": 63,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode6",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"ConvolutionKernel:\\nDoes a weighted blur on its src input,\\nwith the weights taken from the\\nfilter input. \\n\\nThis has 2D ranged access to its src input\\nand random access to the filter input\\n\"",
+      "display_text": "ConvolutionKernel:\nDoes a weighted blur on its src input,\nwith the weights taken from the\nfilter input. \n\nThis has 2D ranged access to its src input\nand random access to the filter input\n",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_convolution.nk",
+          "line": 10,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Core\\n\"",
+      "display_text": "Core\n",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/Keying/TK_Keying.nk",
+          "line": 82,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode11",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Create Original STMap\"",
+      "display_text": "Create Original STMap",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorSTMap.nk",
+          "line": 101,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode5",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Creates a radial displacement of particles\\nfor creating shockwave effects\"",
+      "display_text": "Creates a radial displacement of particles\nfor creating shockwave effects",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_shockwave.nk",
+          "line": 75,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote16",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"CurtainKernel:\\nA rippling curtain effect with \\n1D ranged access\"",
+      "display_text": "CurtainKernel:\nA rippling curtain effect with \n1D ranged access",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_curtain.nk",
+          "line": 10,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote10",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Define a Cylinder that particles will flow around\"",
+      "display_text": "Define a Cylinder that particles will flow around",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_cylinderflow.nk",
+          "line": 59,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote9",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Define a sphere that particles are attracted to and will orbit around\"",
+      "display_text": "Define a sphere that particles are attracted to and will orbit around",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_attracttosphere.nk",
+          "line": 59,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote7",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Define a sphere that particles are constrained to the surface of\"",
+      "display_text": "Define a sphere that particles are constrained to the surface of",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_constraintosphere.nk",
+          "line": 59,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote8",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"delete \\\"Brush1\\\" and draw a new, single stroke.\\nTransfrom1 will snap to it.\"",
+      "display_text": "delete \"Brush1\" and draw a new, single stroke.\nTransfrom1 will snap to it.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/PythonDevGuide/Nuke/_downloads/ff853e1949450b8afe584cc539985350/pathAnimation.nk",
+          "line": 154,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "other_documentation"
+        },
+        {
+          "path": "Documentation/PythonDevGuide/Nuke/examples/pathAnimation.nk",
+          "line": 154,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Disable Premult in when in 3D View to see\\na better representation of the textures.\"",
+      "display_text": "Disable Premult in when in 3D View to see\na better representation of the textures.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_smoke.nk",
+          "line": 433,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Displaces a particles based on an input image\"",
+      "display_text": "Displaces a particles based on an input image",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_projectdisplace.nk",
+          "line": 59,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote14",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Distort STMap & Write\"",
+      "display_text": "Distort STMap & Write",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorSTMap.nk",
+          "line": 89,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode3",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Distort Target Image\"",
+      "display_text": "Distort Target Image",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorGrade.nk",
+          "line": 77,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode4",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorFix.nk",
+          "line": 77,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode7",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"dust size, opacity, position\"",
+      "display_text": "dust size, opacity, position",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_fireworks.nk",
+          "line": 248,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote6",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Example workflow\"",
+      "display_text": "Example workflow",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/kbs/nuke_kbs/attachments/alternative3dmotionblur.nk",
+          "line": 80,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode3",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "\"explosion color & velocity\"",
+      "display_text": "explosion color & velocity",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_fireworks.nk",
+          "line": 230,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Fine Detail\"",
+      "display_text": "Fine Detail",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/Keying/TK_Keying.nk",
+          "line": 106,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode13",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Fix Projection\\n(Optional)\"",
+      "display_text": "Fix Projection\n(Optional)",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingTexture.nk",
+          "line": 95,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode14",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"For 3D viewing ease:\\n\\n- Hit S over the Viewer and activate the Primitive Normals button \\n in the 3D tab.\\n\\n- Open the Axis properties panel to view the moving axis that\\n is driving the 'position' control.\\n\\n- Change the view to the attached Camera. \\n- Watch in 3D view to see the direction of each\\nparticle change accordingly.\"",
+      "display_text": "For 3D viewing ease:\n\n- Hit S over the Viewer and activate the Primitive Normals button \n in the 3D tab.\n\n- Open the Axis properties panel to view the moving axis that\n is driving the 'position' control.\n\n- Change the view to the attached Camera. \n- Watch in 3D view to see the direction of each\nparticle change accordingly.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlemotionalign.nk",
+          "line": 93,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Framehold\\nPlate & Cam\"",
+      "display_text": "Framehold\nPlate & Cam",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 123,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode22",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 95,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 95,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode22",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Fuses particles together as they collide\"",
+      "display_text": "Fuses particles together as they collide",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_fuse.nk",
+          "line": 59,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Generate STMap\"",
+      "display_text": "Generate STMap",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorSTMap.nk",
+          "line": 64,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode4",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Generates a grid of particles based on a defined cube\"",
+      "display_text": "Generates a grid of particles based on a defined cube",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_grid.nk",
+          "line": 59,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"GeoRenderVariable nodes can be used as\\nnormal geometry nodes throughout the DAG\"",
+      "display_text": "GeoRenderVariable nodes can be used as\nnormal geometry nodes throughout the DAG",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D/Rendering/GR_CustomAOVs.nk",
+          "line": 251,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Grade Fix/Decal\"",
+      "display_text": "Grade Fix/Decal",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorFix.nk",
+          "line": 102,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode11",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Grade Individually\"",
+      "display_text": "Grade Individually",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 210,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode20",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 246,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode5",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 258,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode6",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 270,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode7",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 282,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode8",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Grade plate using distorted mask\"",
+      "display_text": "Grade plate using distorted mask",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorGrade.nk",
+          "line": 114,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode3",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Here, 'color from texture' is enabled in\\nthe ParticleEmitter node.\"",
+      "display_text": "Here, 'color from texture' is enabled in\nthe ParticleEmitter node.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlepointforce.nk",
+          "line": 109,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Here, 'colour from texture' is enabled\\nin the ParticleEmitter node.\"",
+      "display_text": "Here, 'colour from texture' is enabled\nin the ParticleEmitter node.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlewind.nk",
+          "line": 95,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote26",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Here, the 'to' value in the ParticleVortex properties\\nis expression-linked to the 'translate' value in the\\nAxis properties. This means the Axis node controls\\nthe ending point of the ParticleVortex arrow.\"",
+      "display_text": "Here, the 'to' value in the ParticleVortex properties\nis expression-linked to the 'translate' value in the\nAxis properties. This means the Axis node controls\nthe ending point of the ParticleVortex arrow.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlevortex.nk",
+          "line": 123,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Here, the 'to' value in the ParticleWind properties\\nis expression-linked to the 'translate' value in the\\nAxis properties. This means the Axis node controls\\nthe ending point of the ParticleWind arrow.\"",
+      "display_text": "Here, the 'to' value in the ParticleWind properties\nis expression-linked to the 'translate' value in the\nAxis properties. This means the Axis node controls\nthe ending point of the ParticleWind arrow.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlewind.nk",
+          "line": 104,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Here, the position of the point from which \\nparticles are repelled is determined by \\nthe Axis node, which is expression-linked \\nto the 'position' value in the ParticlePointForce \\nproperties.\"",
+      "display_text": "Here, the position of the point from which \nparticles are repelled is determined by \nthe Axis node, which is expression-linked \nto the 'position' value in the ParticlePointForce \nproperties.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlepointforce.nk",
+          "line": 127,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Here, VectorBlur generates motion blur based on the motion \\nvector channels created by ScanlineRender.\\n\\n'Motion vector channels' in the ScanlineRender properties\\nand 'uv channels' in the VectorBlur properties have both\\nbeen set to 'forward'.\\n\\nYou can use 'multiply' in the VectorBlur properties to adjust \\nthe amount of blur.\"",
+      "display_text": "Here, VectorBlur generates motion blur based on the motion \nvector channels created by ScanlineRender.\n\n'Motion vector channels' in the ScanlineRender properties\nand 'uv channels' in the VectorBlur properties have both\nbeen set to 'forward'.\n\nYou can use 'multiply' in the VectorBlur properties to adjust \nthe amount of blur.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_motion_blur.nk",
+          "line": 229,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Here, VectorBlur generates motion blur based on the motion \\nvector channels created by ScanlineRender.\\n\\n'Motion vector channels' in the ScanlineRender properties\\nand 'uv channels' in the VectorBlur properties have both\\nbeen set to 'forward'.\\n\\nYou can use motion blur controls in the VectorBlur properties to adjust \\nthe amount of blur.\"",
+      "display_text": "Here, VectorBlur generates motion blur based on the motion \nvector channels created by ScanlineRender.\n\n'Motion vector channels' in the ScanlineRender properties\nand 'uv channels' in the VectorBlur properties have both\nbeen set to 'forward'.\n\nYou can use motion blur controls in the VectorBlur properties to adjust \nthe amount of blur.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_motion_blur_10.nk",
+          "line": 260,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Image Input ->\"",
+      "display_text": "Image Input ->",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Google_Jump_Depth_To_Points2_1.nk",
+          "line": 26,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Facebook_Surround_Depth_To_Points2_1.nk",
+          "line": 14,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Image Input (L) ->\"",
+      "display_text": "Image Input (L) ->",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Nokia_OZO_Depth_To_Points2_1.nk",
+          "line": 35,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In schema mode, a render product\\nand render setting prim must be made\\nto set up the connections between all\\nthe prims for the delegate\"",
+      "display_text": "In schema mode, a render product\nand render setting prim must be made\nto set up the connections between all\nthe prims for the delegate",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D/Rendering/GR_CustomAOVs.nk",
+          "line": 267,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote5",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In the ParticleBounce properties, \\n'object' is set to 'sphere'.\"",
+      "display_text": "In the ParticleBounce properties, \n'object' is set to 'sphere'.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlebounce.nk",
+          "line": 99,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote29",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In this example, the particles are:\\n- red or blue based on the direction they are travelling in\\n- fading to nothing the over their lifetime\\n- increasing in size over their lifetime\\n- starting from a random x, y, z position within a 1x1x1 cube\\n  area on the grid.\"",
+      "display_text": "In this example, the particles are:\n- red or blue based on the direction they are travelling in\n- fading to nothing the over their lifetime\n- increasing in size over their lifetime\n- starting from a random x, y, z position within a 1x1x1 cube\n  area on the grid.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particleexpression2.nk",
+          "line": 120,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In this toolset we apply a pre-existing clean texture to our 3D\\ngeometry and then render it through the moving scene camera.\\n\\nFinally we simply isolate just the parts of the fix we need, and\\nmerge the result over the original plate.\"",
+      "display_text": "In this toolset we apply a pre-existing clean texture to our 3D\ngeometry and then render it through the moving scene camera.\n\nFinally we simply isolate just the parts of the fix we need, and\nmerge the result over the original plate.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingTexture.nk",
+          "line": 296,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In this toolset we first create a cleaned frame using a RotoPaint node.\\nWe then use the Planar Track node, and the resultant CornerPin node\\nto track this fixed, cleaned frame into place across the entire sequence.\"",
+      "display_text": "In this toolset we first create a cleaned frame using a RotoPaint node.\nWe then use the Planar Track node, and the resultant CornerPin node\nto track this fixed, cleaned frame into place across the entire sequence.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 299,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In this toolset we first framehold the incoming sequence/camera on\\nthe frame that shows the fullest view of the rig we need to remove.\\nWe then project that single frame, through the now static camera onto\\nthe geometry, essentially texturing it with our frozen frame.\\n\\nUsing the ScanlineRender's UV projection mode, we then 'unproject'\\nthat frame to the geometry's UV space. This process removes all\\nperspective from the resultant texture, simplifying our RotoPaint work.\\nOnce the rig has been removed from our texture, we the reapply it\\nto the geometry and render it through the moving scene camera.\\n\\nFinally we simply isolate just the parts of the fix we need, and merge.\"",
+      "display_text": "In this toolset we first framehold the incoming sequence/camera on\nthe frame that shows the fullest view of the rig we need to remove.\nWe then project that single frame, through the now static camera onto\nthe geometry, essentially texturing it with our frozen frame.\n\nUsing the ScanlineRender's UV projection mode, we then 'unproject'\nthat frame to the geometry's UV space. This process removes all\nperspective from the resultant texture, simplifying our RotoPaint work.\nOnce the rig has been removed from our texture, we the reapply it\nto the geometry and render it through the moving scene camera.\n\nFinally we simply isolate just the parts of the fix we need, and merge.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 427,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In this toolset we first framehold the incoming sequence/camera on\\nthe frame that shows the fullest view of the rig we need to remove.\\nWe then use a RotoPaint node to paint out the rig on this single frame.\\n\\nWe can then project this clean frame onto our 3D geometry and render\\nit through the moving scene camera.\\n\\nFinally we simply isolate just the parts of the fix we need, and merge.\"",
+      "display_text": "In this toolset we first framehold the incoming sequence/camera on\nthe frame that shows the fullest view of the rig we need to remove.\nWe then use a RotoPaint node to paint out the rig on this single frame.\n\nWe can then project this clean frame onto our 3D geometry and render\nit through the moving scene camera.\n\nFinally we simply isolate just the parts of the fix we need, and merge.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 377,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In this toolset we first render the vectors for the plate (and isolate any unwanted movement if needed)\\nbefore using the VectorDistort node to warp a b+w mask\\nthroughout the entire sequence.\\n\\nWith this done we then use our newly warped mask to\\ngrade the original plate.\"",
+      "display_text": "In this toolset we first render the vectors for the plate (and isolate any unwanted movement if needed)\nbefore using the VectorDistort node to warp a b+w mask\nthroughout the entire sequence.\n\nWith this done we then use our newly warped mask to\ngrade the original plate.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorGrade.nk",
+          "line": 241,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote5",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In this toolset we first render the vectors for the plate (and isolate any unwanted movement if needed)\\nbefore using the VectorDistort node to warp an existing\\nfix to match the movement in the sequence.\\n\\nWith this done we then merge our newly warped fix on\\ntop of the original plate.\"",
+      "display_text": "In this toolset we first render the vectors for the plate (and isolate any unwanted movement if needed)\nbefore using the VectorDistort node to warp an existing\nfix to match the movement in the sequence.\n\nWith this done we then merge our newly warped fix on\ntop of the original plate.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorFix.nk",
+          "line": 245,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In this toolset we first use the PostitionToPoints node to generate a 3D Preview of\\nthe geometry in the rendered image. On the right hand side we then connect our\\nincoming diffuse, normals and camera data into Nuke's ReLight node. After that, \\nwe first add a material to gain control over just how the geometry will react to our\\nnew lighting, and then finally we add the lights themselves, all of which are being\\ngrouped into a single scene node that will visible to both the 3D preview and the \\nfinal relit image. After that, we simply merge the result over the top of our existing\\nplate.\"",
+      "display_text": "In this toolset we first use the PostitionToPoints node to generate a 3D Preview of\nthe geometry in the rendered image. On the right hand side we then connect our\nincoming diffuse, normals and camera data into Nuke's ReLight node. After that, \nwe first add a material to gain control over just how the geometry will react to our\nnew lighting, and then finally we add the lights themselves, all of which are being\ngrouped into a single scene node that will visible to both the 3D preview and the \nfinal relit image. After that, we simply merge the result over the top of our existing\nplate.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Relighting/TR_Relighting.nk",
+          "line": 310,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In this toolset we project an existing clean frame through a frameheld camera\\nonto our 3D geometry, and then render it through the moving scene camera.\\n\\nFinally we simply isolate just the parts of the fix we need, and merge.\"",
+      "display_text": "In this toolset we project an existing clean frame through a frameheld camera\nonto our 3D geometry, and then render it through the moving scene camera.\n\nFinally we simply isolate just the parts of the fix we need, and merge.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingProject.nk",
+          "line": 313,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote5",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"In this toolset, in order to save on processing time, we\\nsave the results of the SmartVector to disk as an STMap\\nsequence. This can then be more easily utilised throughout\\nthe shot as needed.\"",
+      "display_text": "In this toolset, in order to save on processing time, we\nsave the results of the SmartVector to disk as an STMap\nsequence. This can then be more easily utilised throughout\nthe shot as needed.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorSTMap.nk",
+          "line": 200,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote5",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Isolate required pixels\"",
+      "display_text": "Isolate required pixels",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 159,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode3",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Isolate required pixels\\n& Grade\"",
+      "display_text": "Isolate required pixels\n& Grade",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingTexture.nk",
+          "line": 119,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode20",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingProject.nk",
+          "line": 119,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode35",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 155,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode7",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 143,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode27",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Keying Setup\"",
+      "display_text": "Keying Setup",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/Keying/TK_Keying.nk",
+          "line": 58,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode9",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Layout, Channels & Views\"",
+      "display_text": "Layout, Channels & Views",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 110,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode5",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "\"LensFlareKernel:\\nThis generates a simple lens flare.\\nIt requires no inputs.\"",
+      "display_text": "LensFlareKernel:\nThis generates a simple lens flare.\nIt requires no inputs.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_lensflare.nk",
+          "line": 10,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote7",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Main rocket emission\\n- Particles are emitted randomly from points on the Card.\\n- They are placed in the default channel (a).\"",
+      "display_text": "Main rocket emission\n- Particles are emitted randomly from points on the Card.\n- They are placed in the default channel (a).",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_fireworks.nk",
+          "line": 194,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote8",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Makes particles spiral in a helix formation\\nFor creating tornados\"",
+      "display_text": "Makes particles spiral in a helix formation\nFor creating tornados",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_helixflow.nk",
+          "line": 59,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote12",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Mask Based CC\"",
+      "display_text": "Mask Based CC",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorGrade.nk",
+          "line": 63,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode13",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Median5x5Kernel:\\nA median filter that makes use of \\nBlink's median function\"",
+      "display_text": "Median5x5Kernel:\nA median filter that makes use of \nBlink's median function",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_median.nk",
+          "line": 10,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote5",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Merge back together\"",
+      "display_text": "Merge back together",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 138,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode10",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 150,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode11",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 162,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode12",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 174,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode18",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 294,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode9",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Merge Distorted Fix over Plate\"",
+      "display_text": "Merge Distorted Fix over Plate",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorFix.nk",
+          "line": 90,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode10",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Merge fix \\nover BG\"",
+      "display_text": "Merge fix \nover BG",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 147,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode28",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingTexture.nk",
+          "line": 131,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode21",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingProject.nk",
+          "line": 131,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode36",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 167,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode8",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 155,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode28",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Merge Lighting\\nOver Original BG\"",
+      "display_text": "Merge Lighting\nOver Original BG",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Relighting/TR_Relighting.nk",
+          "line": 146,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode15",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Modo Multipass Comp\"",
+      "display_text": "Modo Multipass Comp",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 113,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode17",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Open Channels/Views\"",
+      "display_text": "Open Channels/Views",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 143,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode12",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Open Menus\"",
+      "display_text": "Open Menus",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 154,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode11",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Otherwise, if a delegate does not support\\nthese USD prims, GeoRenderVariable\\nnodes can be piped directly into\\nGeoRender to populate the render\\nvariables table with the additional\\nAOVs alongside the default Hydra AOVs\"",
+      "display_text": "Otherwise, if a delegate does not support\nthese USD prims, GeoRenderVariable\nnodes can be piped directly into\nGeoRender to populate the render\nvariables table with the additional\nAOVs alongside the default Hydra AOVs",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D/Rendering/GR_CustomAOVs.nk",
+          "line": 275,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"ParticleGravity makes the particles \\nfall down onto the bounce object.\"",
+      "display_text": "ParticleGravity makes the particles \nfall down onto the bounce object.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlebounce.nk",
+          "line": 108,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote28",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Planar Track\"",
+      "display_text": "Planar Track",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 99,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode1",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Plate CC\"",
+      "display_text": "Plate CC",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/Keying/TK_Keying.nk",
+          "line": 118,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode14",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"pos = new?randomv:pos\\ncould also be written: \\nnew?v(random,random,random):pos\\n\\nIf the particle is new, give it a random position and direction.\\nElse, give it the position it had.\\n\\nBasically, this is bypassing using the Sphere as the emitter.\"",
+      "display_text": "pos = new?randomv:pos\ncould also be written: \nnew?v(random,random,random):pos\n\nIf the particle is new, give it a random position and direction.\nElse, give it the position it had.\n\nBasically, this is bypassing using the Sphere as the emitter.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particleexpression2.nk",
+          "line": 110,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Project clean Frame onto Geo\"",
+      "display_text": "Project clean Frame onto Geo",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 107,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode24",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Project clean Frame through\\nframeheld cam onto Geo\"",
+      "display_text": "Project clean Frame through\nframeheld cam onto Geo",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingProject.nk",
+          "line": 95,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode32",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Project Single Frame onto Geo\\n& Orient if needed\"",
+      "display_text": "Project Single Frame onto Geo\n& Orient if needed",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 107,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode3",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Re-render projected clean\\nframe through Shot Cam\"",
+      "display_text": "Re-render projected clean\nframe through Shot Cam",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingProject.nk",
+          "line": 107,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode34",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 131,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode26",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Relighting Setup\"",
+      "display_text": "Relighting Setup",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Relighting/TR_Relighting.nk",
+          "line": 58,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode8",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Render Smart Vectors\"",
+      "display_text": "Render Smart Vectors",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorSTMap.nk",
+          "line": 77,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode2",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorGrade.nk",
+          "line": 90,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorFix.nk",
+          "line": 114,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode8",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Render to Texture\"",
+      "display_text": "Render to Texture",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 119,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode4",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Renderman Multipass Comp\"",
+      "display_text": "Renderman Multipass Comp",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 87,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode15",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"RenderVars allow you to specify custom\\nAOVs which match AOVs specified\\nin the delegate's documentation\"",
+      "display_text": "RenderVars allow you to specify custom\nAOVs which match AOVs specified\nin the delegate's documentation",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D/Rendering/GR_CustomAOVs.nk",
+          "line": 243,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"ResizeKernel:\\nA Blink resize done in two passes, \\nhorizontal then vertical.\\n\\nThe same kernel is used for both \\npasses, with different values for the\\n\\\"horizontal\\\" parameter\"",
+      "display_text": "ResizeKernel:\nA Blink resize done in two passes, \nhorizontal then vertical.\n\nThe same kernel is used for both \npasses, with different values for the\n\"horizontal\" parameter",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_twopassresize.nk",
+          "line": 42,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote11",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Retexture Geo &\\nRe-render through Cam\"",
+      "display_text": "Retexture Geo &\nRe-render through Cam",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingTexture.nk",
+          "line": 107,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode18",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 143,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode6",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Rig-Removal Planar Track Setup\\n(with clean plate frame creation)\"",
+      "display_text": "Rig-Removal Planar Track Setup\n(with clean plate frame creation)",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 61,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode15",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Rig-Removal Projection Setup\\n(with clean plate frame creation)\"",
+      "display_text": "Rig-Removal Projection Setup\n(with clean plate frame creation)",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 57,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode15",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Rig-Removal Projection Setup\\n(with existing clean plate frame)\"",
+      "display_text": "Rig-Removal Projection Setup\n(with existing clean plate frame)",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingProject.nk",
+          "line": 57,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode23",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Rig-Removal Texture Projection Setup\\n(with clean plate texture creation)\"",
+      "display_text": "Rig-Removal Texture Projection Setup\n(with clean plate texture creation)",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 57,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode10",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Rig-Removal Texture Projection Setup\\n(with existing clean plate texture)\"",
+      "display_text": "Rig-Removal Texture Projection Setup\n(with existing clean plate texture)",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingTexture.nk",
+          "line": 57,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode11",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"rocket trails\"",
+      "display_text": "rocket trails",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_fireworks.nk",
+          "line": 212,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Rocket velocities\\n\\n- v(0.005, 0, 0) is applying an extra acceleration of 0.005 \\nin the positive x direction to each particles movement.\\n\\n- Affecting the particles in the default channel (a),\\n which is set in the Conditions tab.\"",
+      "display_text": "Rocket velocities\n\n- v(0.005, 0, 0) is applying an extra acceleration of 0.005 \nin the positive x direction to each particles movement.\n\n- Affecting the particles in the default channel (a),\n which is set in the Conditions tab.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_fireworks.nk",
+          "line": 203,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote7",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"ScanlineRender workflow\"",
+      "display_text": "ScanlineRender workflow",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/kbs/nuke_kbs/attachments/alternative3dmotionblur.nk",
+          "line": 70,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode2",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Screengrab each tab using the OSX grab app set to 'Window'\"",
+      "display_text": "Screengrab each tab using the OSX grab app set to 'Window'",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 34,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode1",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Set \\\"colorspace\\\" to \\\"linear\\\"\"",
+      "display_text": "Set \"colorspace\" to \"linear\"",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/caravr/ToolSets/CaraVR/Facebook_Surround_Depth_To_Points2_1.nk",
+          "line": 53,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"SmartVector CC Setup\"",
+      "display_text": "SmartVector CC Setup",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorGrade.nk",
+          "line": 51,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode14",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"SmartVector Fix/Decal Setup\"",
+      "display_text": "SmartVector Fix/Decal Setup",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorFix.nk",
+          "line": 51,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode5",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"SmartVector STMap Setup\"",
+      "display_text": "SmartVector STMap Setup",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorSTMap.nk",
+          "line": 52,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode14",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Smooth transition between 4 user defined colors over the lifetime of the particle\"",
+      "display_text": "Smooth transition between 4 user defined colors over the lifetime of the particle",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_colorbyage.nk",
+          "line": 59,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote6",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Specify a direction for the particles to be pushed in\\nIn this example the region controls are used to split the particle stream\"",
+      "display_text": "Specify a direction for the particles to be pushed in\nIn this example the region controls are used to split the particle stream",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_direction.nk",
+          "line": 58,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote10",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Split channels\"",
+      "display_text": "Split channels",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 126,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 186,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode19",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 198,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode2",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 222,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode3",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 234,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode4",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Swirlomatic:\\nWarps part of its input around in a swirl. \\nUses random access, trigonometric\\nfunctions and bilinear interpolation.\"",
+      "display_text": "Swirlomatic:\nWarps part of its input around in a swirl. \nUses random access, trigonometric\nfunctions and bilinear interpolation.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_swirlomatic.nk",
+          "line": 10,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote8",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"The age is the current age that the particle is \\n(the frame count since emission).\\n\\nThe life is the entire time until it expires (the max lifetime).\\n\\n-----\\n\\nSo for an axample case where the max lifetime is set to 100:\\n\\n1-(age/lifetime)\\n\\n1 - (1/100) = 0.99    > close to being fully opaque\\n1 - (50/100) = 0.5    > semi-transparent\\n1 - (100/100) = 0     > can't see it  \"",
+      "display_text": "The age is the current age that the particle is \n(the frame count since emission).\n\nThe life is the entire time until it expires (the max lifetime).\n\n-----\n\nSo for an axample case where the max lifetime is set to 100:\n\n1-(age/lifetime)\n\n1 - (1/100) = 0.99    > close to being fully opaque\n1 - (50/100) = 0.5    > semi-transparent\n1 - (100/100) = 0     > can't see it  ",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particleexpression2.nk",
+          "line": 100,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote6",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"The MotionBlur2D node uses 2D\\ntransform data to generate motion\\nvectors. The 2D transform input can\\nbe a Transform or Tracker node.\\n\\nThe generated motion vectors can \\nthen be used with a VectorBlur node \\nto apply motion blur to the footage.\\n\\nHere, we have enlarged the bounding box \\nusing an AdjBBox node, so that the \\ngenerated vectors cover the entire \\nmotion blurred area.\"",
+      "display_text": "The MotionBlur2D node uses 2D\ntransform data to generate motion\nvectors. The 2D transform input can\nbe a Transform or Tracker node.\n\nThe generated motion vectors can \nthen be used with a VectorBlur node \nto apply motion blur to the footage.\n\nHere, we have enlarged the bounding box \nusing an AdjBBox node, so that the \ngenerated vectors cover the entire \nmotion blurred area.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/motionblur2d.nk",
+          "line": 85,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"The MotionBlur2D node uses 2D\\ntransform data to generate motion\\nvectors. The 2D transform input can\\nbe a Transform or Tracker node.\\n\\nThe generated motion vectors can \\nthen be used with a VectorBlur node \\nto apply motion blur to the footage.\\n\\nHere, we have enlarged the bounding box \\nusing the expand blur bbox control, so that the \\ngenerated vectors cover the entire \\nmotion blurred area.\"",
+      "display_text": "The MotionBlur2D node uses 2D\ntransform data to generate motion\nvectors. The 2D transform input can\nbe a Transform or Tracker node.\n\nThe generated motion vectors can \nthen be used with a VectorBlur node \nto apply motion blur to the footage.\n\nHere, we have enlarged the bounding box \nusing the expand blur bbox control, so that the \ngenerated vectors cover the entire \nmotion blurred area.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/motionblur2d_10.nk",
+          "line": 114,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"The radius of the point from which \\nparticles are repelled is determined by \\nthe 'radius' value in the ParticlePointForce\\nproperties.\"",
+      "display_text": "The radius of the point from which \nparticles are repelled is determined by \nthe 'radius' value in the ParticlePointForce\nproperties.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlepointforce.nk",
+          "line": 118,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote3",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"This example applies drag to particles to \\ngradually alter their velocity over time.\"",
+      "display_text": "This example applies drag to particles to \ngradually alter their velocity over time.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particledrag.nk",
+          "line": 76,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"This example applies noise to the particle movement.\"",
+      "display_text": "This example applies noise to the particle movement.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particleturbulence.nk",
+          "line": 78,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"This example creates a whirlpool of particles.\\nOpen the ParticleVortex properties to see the \\narrow that determines the direction and velocity \\nof the vortex effect. The bigger and longer the arrow \\n(in the 3D Viewer), the stronger the effect.\"",
+      "display_text": "This example creates a whirlpool of particles.\nOpen the ParticleVortex properties to see the \narrow that determines the direction and velocity \nof the vortex effect. The bigger and longer the arrow \n(in the 3D Viewer), the stronger the effect.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlevortex.nk",
+          "line": 132,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"This example demonstrates all the\\nknob types that can be automatically \\ncreated for the kernel parameters in\\nBlinkScript. \\n\\nLook at the Kernel Parameters tab\\nto see the Nuke knobs that have been \\ngenerated for each of the KnobsKernel's\\nparameters.\\n\\nThe KnobsKernel is just intended to \\ndemonstrate the knob creation,\\nso it does no processing except to\\ncopy its input to its output.\\n\\n\"",
+      "display_text": "This example demonstrates all the\nknob types that can be automatically \ncreated for the kernel parameters in\nBlinkScript. \n\nLook at the Kernel Parameters tab\nto see the Nuke knobs that have been \ngenerated for each of the KnobsKernel's\nparameters.\n\nThe KnobsKernel is just intended to \ndemonstrate the knob creation,\nso it does no processing except to\ncopy its input to its output.\n\n",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_knobs.nk",
+          "line": 11,
+          "node_type": "BackdropNode",
+          "node_name": "BlinkScript_Knobs",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"This example displaces a Card node \\nbased on a noise image.\"",
+      "display_text": "This example displaces a Card node \nbased on a noise image.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/displacegeo.nk",
+          "line": 112,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"This example places the particles into separate channels\\nand then makes individual ParticleDirectionalForce\\nnodes affect each channel separately downstream.\\n\"",
+      "display_text": "This example places the particles into separate channels\nand then makes individual ParticleDirectionalForce\nnodes affect each channel separately downstream.\n",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particledirectionalforce.nk",
+          "line": 153,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"This example repels particles\\nfrom a point in 3D space. To see the\\npoint in the Viewer, open the\\nParticlePointForce properties.\"",
+      "display_text": "This example repels particles\nfrom a point in 3D space. To see the\npoint in the Viewer, open the\nParticlePointForce properties.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlepointforce.nk",
+          "line": 100,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"This example simulates a wind blowing on the particles.\\nOpen the ParticleWind properties to see the \\narrow that determines the direction and velocity \\nof the wind effect. The bigger and longer the arrow,\\nthe stronger the effect.\"",
+      "display_text": "This example simulates a wind blowing on the particles.\nOpen the ParticleWind properties to see the \narrow that determines the direction and velocity \nof the wind effect. The bigger and longer the arrow,\nthe stronger the effect.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particlewind.nk",
+          "line": 86,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"This example uses the world pos value as the color of each particle.\\n\\nIn the ParticleExpression properties, the 'color' expression value is 'pos'.\"",
+      "display_text": "This example uses the world pos value as the color of each particle.\n\nIn the ParticleExpression properties, the 'color' expression value is 'pos'.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particleexpression1.nk",
+          "line": 84,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"This is here because of an existing bug in the VectorBlur node.\"",
+      "display_text": "This is here because of an existing bug in the VectorBlur node.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_motion_blur.nk",
+          "line": 238,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Transform to plate\"",
+      "display_text": "Transform to plate",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 111,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode2",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Turns particles into a rudimentary flocking system\"",
+      "display_text": "Turns particles into a rudimentary flocking system",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_flock.nk",
+          "line": 58,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote11",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Use this expression to despill \\na bluescreen shot.\"",
+      "display_text": "Use this expression to despill \na bluescreen shot.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/expression_green_and_blue_despill.nk",
+          "line": 48,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Use this expression to despill \\na greenscreen shot.\"",
+      "display_text": "Use this expression to despill \na greenscreen shot.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/expression_green_and_blue_despill.nk",
+          "line": 39,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Vector Distort Target\"",
+      "display_text": "Vector Distort Target",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorGrade.nk",
+          "line": 102,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode2",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorFix.nk",
+          "line": 126,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode9",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"VectorBlur workflow\"",
+      "display_text": "VectorBlur workflow",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/kbs/nuke_kbs/attachments/alternative3dmotionblur.nk",
+          "line": 60,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode1",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Vray Multipass Comp\"",
+      "display_text": "Vray Multipass Comp",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 61,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode13",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"When using a delegate that supports\\nrender settings, render products, and\\nrender variable prims, schema mode\\ncan be used to pick both the render\\nsetting and render product prim path\\nto populate the render variables table\"",
+      "display_text": "When using a delegate that supports\nrender settings, render products, and\nrender variable prims, schema mode\ncan be used to pick both the render\nsetting and render product prim path\nto populate the render variables table",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D/Rendering/GR_CustomAOVs.nk",
+          "line": 259,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"While similar to the MotionBlur2D node \\nin that it does not produce motion blur \\nindependently, MotionBlur3D is designed \\nspecifically for camera moves rather \\nthan 2D transforms.\\n\\nIt generates motion vectors from\\nfootage and a camera input. \\nIf a z-depth channel is available,\\nthis is also taken into account.\\n\\nThe generated motion vectors can\\nthen be used in the VectorBlur node\\nto apply motion blur to the footage.\\n\\n\"",
+      "display_text": "While similar to the MotionBlur2D node \nin that it does not produce motion blur \nindependently, MotionBlur3D is designed \nspecifically for camera moves rather \nthan 2D transforms.\n\nIt generates motion vectors from\nfootage and a camera input. \nIf a z-depth channel is available,\nthis is also taken into account.\n\nThe generated motion vectors can\nthen be used in the VectorBlur node\nto apply motion blur to the footage.\n\n",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/motionblur3d_10.nk",
+          "line": 46,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        },
+        {
+          "path": "Documentation/html/content/example_scripts/motionblur3d.nk",
+          "line": 157,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Whilst the exact methods used for keying depend heavily on the footage involved\\nit can be useful to approach it in a structured way, combining keys for different\\naspects of the matte required.\\n\\nIn this toolset, we first create a key for the edges of our alpha, ignoring fine detail.\\nThis is then combined with a hard, core matte.\\nFinally the edges are keyed separately, masked, and combined with the above\"",
+      "display_text": "Whilst the exact methods used for keying depend heavily on the footage involved\nit can be useful to approach it in a structured way, combining keys for different\naspects of the matte required.\n\nIn this toolset, we first create a key for the edges of our alpha, ignoring fine detail.\nThis is then combined with a hard, core matte.\nFinally the edges are keyed separately, masked, and combined with the above",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/Keying/TK_Keying.nk",
+          "line": 155,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "\"Will kill affected particles\\nThis example using the Region parameters to define a cube\\nAll particles which enter the cube are instantly killed\"",
+      "display_text": "Will kill affected particles\nThis example using the Region parameters to define a cube\nAll particles which enter the cube are instantly killed",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_kill.nk",
+          "line": 59,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote13",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"WipeKernel:\\nA simple transition between two\\ninputs.\"",
+      "display_text": "WipeKernel:\nA simple transition between two\ninputs.",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/blinkscript_wipe.nk",
+          "line": 10,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote9",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "\"You can either download the toolset example files by pasting this URL into your browser:\\n\\nhttp://thefoundry.s3.amazonaws.com/products/nuke/toolsets/toolset_examples.zip\\n\\nOr by clicking on the Download Toolset Examples button of this node:\\n\\n\\n\"",
+      "display_text": "You can either download the toolset example files by pasting this URL into your browser:\n\nhttp://thefoundry.s3.amazonaws.com/products/nuke/toolsets/toolset_examples.zip\n\nOr by clicking on the Download Toolset Examples button of this node:\n\n\n",
+      "category": "complete_english_sentence",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Relighting/TR_Relighting.nk",
+          "line": 322,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRPlanarTrack.nk",
+          "line": 363,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingTexture.nk",
+          "line": 308,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRExistingProject.nk",
+          "line": 325,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 439,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanProject.nk",
+          "line": 389,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Particles/P_Trail.nk",
+          "line": 506,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Particles/P_Sparks.nk",
+          "line": 738,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Particles/P_SnowRain.nk",
+          "line": 1764,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Particles/P_Fogbox.nk",
+          "line": 1003,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/3D Classic/Particles/P_DustHit.nk",
+          "line": 868,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorSTMap.nk",
+          "line": 180,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorGrade.nk",
+          "line": 221,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/SmartVector/TSV_SmartVectorFix.nk",
+          "line": 233,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/Keying/TK_Keying.nk",
+          "line": 167,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        },
+        {
+          "path": "plugins/ToolSets/2D/CG_beauty/TB_CG_beauty.nk",
+          "line": 893,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "2D",
+      "display_text": "2D",
+      "category": "technical_identifier_or_path",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Relighting/TR_Relighting.nk",
+          "line": 85,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode2",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "3D",
+      "display_text": "3D",
+      "category": "technical_identifier_or_path",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Relighting/TR_Relighting.nk",
+          "line": 71,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode1",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "AttractToSphere",
+      "display_text": "AttractToSphere",
+      "category": "technical_identifier_or_path",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_attracttosphere.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Cleanup",
+      "display_text": "Cleanup",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Projection_and_Rig_Removal/TP_RRCleanTexture.nk",
+          "line": 131,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode5",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "ColorByAge",
+      "display_text": "ColorByAge",
+      "category": "technical_identifier_or_path",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_colorbyage.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode1",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Comparison",
+      "display_text": "Comparison",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/kbs/nuke_kbs/attachments/alternative3dmotionblur.nk",
+          "line": 248,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote1",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "ConstrainToSphere",
+      "display_text": "ConstrainToSphere",
+      "category": "technical_identifier_or_path",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_constraintosphere.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode3",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Curves",
+      "display_text": "Curves",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 77,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode6",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "CylinderFlow",
+      "display_text": "CylinderFlow",
+      "category": "technical_identifier_or_path",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_cylinderflow.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode4",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Data",
+      "display_text": "Data",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 44,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode2",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "Direction",
+      "display_text": "Direction",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_direction.nk",
+          "line": 48,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode5",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "dust",
+      "display_text": "dust",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_fireworks.nk",
+          "line": 239,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote4",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Edges",
+      "display_text": "Edges",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/Keying/TK_Keying.nk",
+          "line": 95,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode12",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "Example",
+      "display_text": "Example",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/kbs/nuke_kbs/attachments/alternative3dmotionblur.nk",
+          "line": 256,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "explosion",
+      "display_text": "explosion",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/particles_fireworks.nk",
+          "line": 221,
+          "node_type": "StickyNote",
+          "node_name": "StickyNote2",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Flock",
+      "display_text": "Flock",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_flock.nk",
+          "line": 48,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode7",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Fuse",
+      "display_text": "Fuse",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_fuse.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode8",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Grid",
+      "display_text": "Grid",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_grid.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode9",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "HelixFlow",
+      "display_text": "HelixFlow",
+      "category": "technical_identifier_or_path",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_helixflow.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode10",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Histogram",
+      "display_text": "Histogram",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 88,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode7",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "Kill",
+      "display_text": "Kill",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_kill.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode12",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Lights",
+      "display_text": "Lights",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Relighting/TR_Relighting.nk",
+          "line": 110,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode12",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "Material",
+      "display_text": "Material",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Relighting/TR_Relighting.nk",
+          "line": 134,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode14",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "Premult",
+      "display_text": "Premult",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/2D/Keying/TK_Keying.nk",
+          "line": 130,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode15",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "ProjectDisplace",
+      "display_text": "ProjectDisplace",
+      "category": "technical_identifier_or_path",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_projectdisplace.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode14",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "ProjectImage",
+      "display_text": "ProjectImage",
+      "category": "technical_identifier_or_path",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_projectimage.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode11",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Relighting",
+      "display_text": "Relighting",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "plugins/ToolSets/3D Classic/Relighting/TR_Relighting.nk",
+          "line": 122,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode13",
+          "area": "bundled_toolsets"
+        }
+      ]
+    },
+    {
+      "source_label": "Shockwave",
+      "display_text": "Shockwave",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/html/content/example_scripts/p_shockwave.nk",
+          "line": 49,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode15",
+          "area": "documentation_example_scripts"
+        }
+      ]
+    },
+    {
+      "source_label": "Specialist",
+      "display_text": "Specialist",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 99,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode8",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "Toolbar",
+      "display_text": "Toolbar",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 132,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode9",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "Transforms",
+      "display_text": "Transforms",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 55,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode3",
+          "area": "other_documentation"
+        }
+      ]
+    },
+    {
+      "source_label": "Widgets",
+      "display_text": "Widgets",
+      "category": "short_ui_label",
+      "occurrences": [
+        {
+          "path": "Documentation/NDKDevGuide/_static/knobs-and-handles/cutup.nk",
+          "line": 121,
+          "node_type": "BackdropNode",
+          "node_name": "BackdropNode10",
+          "area": "other_documentation"
+        }
+      ]
+    }
+  ]
+}

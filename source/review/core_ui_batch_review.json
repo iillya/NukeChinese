@@ -1,0 +1,2402 @@
+{
+  "Add Annotation Note": {
+    "translation": "添加批注说明",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Audio Track": {
+    "translation": "添加音频轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Column": {
+    "translation": "添加列",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Column...": {
+    "translation": "添加列...",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Comment To the Annotation": {
+    "translation": "为批注添加注释",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Correspondence Point": {
+    "translation": "添加对应点",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Effect": {
+    "translation": "添加效果",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Ellipse": {
+    "translation": "添加椭圆",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Items": {
+    "translation": "添加项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add New Type": {
+    "translation": "添加新类型",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Node to Export Structure": {
+    "translation": "向导出结构添加节点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Or Edit Expression": {
+    "translation": "添加或编辑表达式",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Paint Stroke": {
+    "translation": "添加绘制笔划",
+    "origins": [
+      "nuke-17.1.2.dll",
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Rectangle": {
+    "translation": "添加矩形",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Sub Track Item": {
+    "translation": "添加子轨道项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Text Annotation": {
+    "translation": "添加文字批注",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Track Item": {
+    "translation": "添加轨道项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add User Knob": {
+    "translation": "添加用户控件",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add Video Track": {
+    "translation": "添加视频轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add a favorite for the current directory.": {
+    "translation": "将当前目录添加到收藏夹。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add a new group layer under the selected item's parent": {
+    "translation": "在所选项目的父级下添加分组图层",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add a note to this annotation...": {
+    "translation": "为此批注添加说明...",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add media": {
+    "translation": "添加媒体",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add new preset for the selected processor type": {
+    "translation": "为所选处理器类型添加预设",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Add new row": {
+    "translation": "添加行",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Apply override value to LiveGroup": {
+    "translation": "将覆盖值应用到 LiveGroup",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Apply override values to LiveGroup": {
+    "translation": "将覆盖值应用到 LiveGroup",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Cancel all unfinished timeline disk cache renders?": {
+    "translation": "取消所有尚未完成的时间线磁盘缓存渲染？",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose Settings": {
+    "translation": "选择设置",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose a file to import a sequence from": {
+    "translation": "选择用于导入序列的文件",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose a script file": {
+    "translation": "选择脚本文件",
+    "origins": [
+      "nuke-17.1.2.dll",
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose an OTIO file to import a sequence from": {
+    "translation": "选择用于导入序列的 OTIO 文件",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose clip to use as a reference": {
+    "translation": "选择参考片段",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose directory": {
+    "translation": "选择目录",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose directory to import": {
+    "translation": "选择要导入的目录",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose directory to search for media": {
+    "translation": "选择搜索媒体的目录",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose files to import": {
+    "translation": "选择要导入的文件",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose files to import tracks from": {
+    "translation": "选择用于导入轨道的文件",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose the display format for times from this item.": {
+    "translation": "选择此项目的时间显示格式。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose the selected item and close.": {
+    "translation": "选择当前项目并关闭。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose whether to keep frame numbers or timecodes.": {
+    "translation": "选择保留帧编号还是时间码。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Choose which channels to capture profile data for.": {
+    "translation": "选择要采集性能分析数据的通道。",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Active Overrides": {
+    "translation": "清除激活状态覆盖",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Active Overrides:": {
+    "translation": "清除激活状态覆盖：",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear All Overrides": {
+    "translation": "清除所有覆盖",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear All Overrides:": {
+    "translation": "清除所有覆盖：",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Audio Cache": {
+    "translation": "清除音频缓存",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Audio Waveform Cache": {
+    "translation": "清除音频波形缓存",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Backward": {
+    "translation": "向后清除",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Complete": {
+    "translation": "清除已完成项",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Contact Sheet": {
+    "translation": "清空联系表",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Forward": {
+    "translation": "向前清除",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Menu": {
+    "translation": "清空菜单",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Payload Overrides": {
+    "translation": "清除载荷覆盖",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Payload Overrides:": {
+    "translation": "清除载荷覆盖：",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Query": {
+    "translation": "清空查询",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Query:": {
+    "translation": "清空查询：",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Range": {
+    "translation": "清除范围",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Selected Shot Ranges": {
+    "translation": "清除所选镜头范围",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Sequence": {
+    "translation": "清除序列",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Sequence Range": {
+    "translation": "清除序列范围",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Shared": {
+    "translation": "清除共享缓存",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Unused": {
+    "translation": "清除未使用项",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Unused Files": {
+    "translation": "清除未使用文件",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Visibility Overrides": {
+    "translation": "清除可见性覆盖",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear Visibility Overrides:": {
+    "translation": "清除可见性覆盖：",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear script entry history?": {
+    "translation": "清空脚本输入历史？",
+    "origins": [
+      "nuke-17.1.2.dll",
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear the Asset cache.": {
+    "translation": "清除资源缓存。",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear the Blink cache for all devices.": {
+    "translation": "清除所有设备的 Blink 缓存。",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear the Contact Sheet. This is not undoable. Shift+R": {
+    "translation": "清空联系表。此操作无法撤销。Shift+R",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear the RAM cache of all files.": {
+    "translation": "清除所有文件的内存缓存。",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Clear the disk cache of all files.": {
+    "translation": "清除所有文件的磁盘缓存。",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Close Curve Tool": {
+    "translation": "关闭曲线工具",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Close the current tab": {
+    "translation": "关闭当前标签页",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Close without selecting anything.": {
+    "translation": "不选择任何项目并关闭。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Copy All": {
+    "translation": "全部复制",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Copy Cut Attribute Buffer": {
+    "translation": "复制剪切属性缓冲区",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Copy Value": {
+    "translation": "复制值",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Copy minidump path to the clipboard": {
+    "translation": "将小型转储文件路径复制到剪贴板",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Copy the uploaded report ID to the clipboard": {
+    "translation": "将已上传报告的 ID 复制到剪贴板",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Create Bin:": {
+    "translation": "创建素材箱：",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Create Clip Version": {
+    "translation": "创建片段版本",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Create New Annotation": {
+    "translation": "创建批注",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Create User Knob": {
+    "translation": "创建用户控件",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Create a new directory here.": {
+    "translation": "在此创建目录。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Create all-in-one node": {
+    "translation": "创建一体化节点",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Create camera [3D Classic]": {
+    "translation": "创建相机［经典 3D］",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Create camera [3D]": {
+    "translation": "创建相机［3D］",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Create extra views:": {
+    "translation": "创建附加视图：",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Create parents as separate nodes": {
+    "translation": "将父级创建为独立节点",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Delete Drawings": {
+    "translation": "删除绘图",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Delete Report": {
+    "translation": "删除报告",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Delete Track": {
+    "translation": "删除轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Delete Unused Cached Data": {
+    "translation": "删除未使用的缓存数据",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Delete Unused Localized Files": {
+    "translation": "删除未使用的本地化文件",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Delete pending crash report": {
+    "translation": "删除待处理的崩溃报告",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Delete selected preset": {
+    "translation": "删除所选预设",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Delete selected rows": {
+    "translation": "删除所选行",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Delete the selected favorite.": {
+    "translation": "删除所选收藏项。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Delete view named '%1'?": {
+    "translation": "删除名为“%1”的视图？",
+    "origins": [
+      "nuke-17.1.2.dll",
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Disable Items": {
+    "translation": "禁用项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Disable Mask Blend": {
+    "translation": "禁用遮罩混合",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Disable Soft Trims on Clips": {
+    "translation": "禁用片段软修剪",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Disable Track": {
+    "translation": "禁用轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Disable Track Blend": {
+    "translation": "禁用轨道混合",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Disable Track Blend Mask": {
+    "translation": "禁用轨道混合遮罩",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Disable the Hiero Player as a single instance feature.": {
+    "translation": "禁用 Hiero Player 的单实例功能。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Annotation Comment": {
+    "translation": "编辑批注注释",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Event": {
+    "translation": "编辑事件",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Format": {
+    "translation": "编辑格式",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Sequence Properties": {
+    "translation": "编辑序列属性",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Settings": {
+    "translation": "编辑设置",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Source Duration": {
+    "translation": "编辑源时长",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Source In": {
+    "translation": "编辑源入点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Source Out": {
+    "translation": "编辑源出点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Timeline Duration": {
+    "translation": "编辑时间线时长",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Timeline In": {
+    "translation": "编辑时间线入点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Timeline Out": {
+    "translation": "编辑时间线出点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit Worspace Details": {
+    "translation": "编辑工作区详情",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit favorite": {
+    "translation": "编辑收藏项",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit format": {
+    "translation": "编辑格式",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit help": {
+    "translation": "编辑帮助",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit link": {
+    "translation": "编辑链接",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Edit the selected favorite.": {
+    "translation": "编辑所选收藏项。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Enable Input Process": {
+    "translation": "启用输入处理",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Enable Item": {
+    "translation": "启用项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Enable Items": {
+    "translation": "启用项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Enable Mask Blend": {
+    "translation": "启用遮罩混合",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Enable Masking": {
+    "translation": "启用遮罩",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Enable Track Blend": {
+    "translation": "启用轨道混合",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Enable Track Blend Mask": {
+    "translation": "启用轨道混合遮罩",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Enable Wipe": {
+    "translation": "启用划像对比",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Enable handles in the viewer to change the pen pressure.": {
+    "translation": "启用查看器中的控制柄以调整笔压。",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Export Queue": {
+    "translation": "导出队列",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Export Structure:": {
+    "translation": "导出结构：",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Export Task Error": {
+    "translation": "导出任务错误",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Export Task Warning": {
+    "translation": "导出任务警告",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Export items must be from the same project.": {
+    "translation": "导出项目必须来自同一工程。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Hide Empty Tracks": {
+    "translation": "隐藏空轨道",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Import Additional Tracks": {
+    "translation": "导入附加轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Import Files": {
+    "translation": "导入文件",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Import OTIO": {
+    "translation": "导入 OTIO",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Import Scene Graph": {
+    "translation": "导入场景图",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Import Timeline": {
+    "translation": "导入时间线",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Import Track": {
+    "translation": "导入轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Import finished.  Some media files could not be opened.": {
+    "translation": "导入完成。部分媒体文件无法打开。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Load Prim": {
+    "translation": "加载图元",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Load Prim:": {
+    "translation": "加载图元：",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Load error": {
+    "translation": "加载错误",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Load events file": {
+    "translation": "加载事件文件",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Match All Criteria": {
+    "translation": "匹配所有条件",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Match Any Criteria": {
+    "translation": "匹配任一条件",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Match Media": {
+    "translation": "匹配媒体",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Move Clips": {
+    "translation": "移动片段",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Move Item": {
+    "translation": "移动项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Move Items to New Bin": {
+    "translation": "将项目移至新素材箱",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Move Objects": {
+    "translation": "移动对象",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Move Track Items": {
+    "translation": "移动轨道项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Move TrackItems": {
+    "translation": "移动轨道项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Move User Knob": {
+    "translation": "移动用户控件",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Move destination": {
+    "translation": "移动目标",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Move item": {
+    "translation": "移动项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Open Color IO space:": {
+    "translation": "OpenColorIO 空间：",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Open Error Console": {
+    "translation": "打开错误控制台",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Open In > New Nuke Session launches Nuke X": {
+    "translation": "“打开方式 > 新 Nuke 会话”启动 Nuke X",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Open QuickTime Atom Viewer": {
+    "translation": "打开 QuickTime Atom 查看器",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Open Raw View": {
+    "translation": "打开原始视图",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Open Spline": {
+    "translation": "开放样条",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Open result": {
+    "translation": "打开结果",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Open the file in a new Nuke session.": {
+    "translation": "在新的 Nuke 会话中打开文件。",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Open this Sequence in a Contact Sheet. Shift+Q": {
+    "translation": "在联系表中打开此序列。Shift+Q",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Paste Curve Attributes": {
+    "translation": "粘贴曲线属性",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Paste Expression": {
+    "translation": "粘贴表达式",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Paste Tracks": {
+    "translation": "粘贴轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Paste item": {
+    "translation": "粘贴项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Paste key": {
+    "translation": "粘贴关键帧",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Refresh Clips": {
+    "translation": "刷新片段",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Annotation Note": {
+    "translation": "移除批注说明",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Audio": {
+    "translation": "移除音频",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Clip Effect": {
+    "translation": "移除片段效果",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Clips": {
+    "translation": "移除片段",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Correspondence Point": {
+    "translation": "移除对应点",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Destination": {
+    "translation": "移除目标",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Edit": {
+    "translation": "移除剪辑点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Expression": {
+    "translation": "移除表达式",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Feather": {
+    "translation": "移除羽化",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove LiveOverride": {
+    "translation": "移除实时覆盖",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Node from Export Structure": {
+    "translation": "从导出结构移除节点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Space": {
+    "translation": "移除空隙",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Track": {
+    "translation": "移除轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove User Knob": {
+    "translation": "移除用户控件",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove Video": {
+    "translation": "移除视频",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove an annotation from the sequence": {
+    "translation": "从序列移除批注",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove attachment": {
+    "translation": "移除附件",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove audio": {
+    "translation": "移除音频",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove expression": {
+    "translation": "移除表达式",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove link": {
+    "translation": "移除链接",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove subtrack item": {
+    "translation": "移除子轨道项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove the selected items in the CurveTreeList": {
+    "translation": "移除曲线树列表中的所选项目",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove this attachment from the report.": {
+    "translation": "从报告移除此附件。",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove transition": {
+    "translation": "移除转场",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Remove video": {
+    "translation": "移除视频",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Rename Clip": {
+    "translation": "重命名片段",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Rename Curve": {
+    "translation": "重命名曲线",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Rename Shot": {
+    "translation": "重命名镜头",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Rename Track": {
+    "translation": "重命名轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Render All Comp Containers...": {
+    "translation": "渲染所有合成容器...",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Render Comp": {
+    "translation": "渲染合成",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Render Progress Tool": {
+    "translation": "渲染进度工具",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Render Selected Comp Containers...": {
+    "translation": "渲染所选合成容器...",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Render with:": {
+    "translation": "渲染方式：",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Replace Clip...": {
+    "translation": "替换片段...",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Replace Clone": {
+    "translation": "替换克隆",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Replace Paste": {
+    "translation": "替换粘贴",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Replace Workspace": {
+    "translation": "替换工作区",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Replace with full file path string?": {
+    "translation": "替换为完整文件路径字符串？",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Reset keys on all knobs": {
+    "translation": "重置所有控件的关键帧",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Restore autosave file?": {
+    "translation": "恢复自动保存文件？",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save And Exit": {
+    "translation": "保存并退出",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save As Player Project...": {
+    "translation": "另存为播放器工程...",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save Report...": {
+    "translation": "保存报告...",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save all Local Presets to disk.": {
+    "translation": "将所有本地预设保存到磁盘。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save changes to %s before closing?": {
+    "translation": "关闭前保存对 %s 的更改？",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save changes to '%1' before closing?": {
+    "translation": "关闭前保存对“%1”的更改？",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save events file": {
+    "translation": "保存事件文件",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save project": {
+    "translation": "保存工程",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save succeeded": {
+    "translation": "保存成功",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save to the selected file or folder.": {
+    "translation": "保存到所选文件或文件夹。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save to the selected file.": {
+    "translation": "保存到所选文件。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save to the selected folder.": {
+    "translation": "保存到所选文件夹。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Save window layout %d?": {
+    "translation": "保存窗口布局 %d？",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select All TrackItems within current sequence.": {
+    "translation": "选择当前序列中的所有轨道项目。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select All Tracks Left": {
+    "translation": "选择左侧所有轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select All Tracks Right": {
+    "translation": "选择右侧所有轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select All in Track": {
+    "translation": "选择轨道中的全部项目",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select Feather Points": {
+    "translation": "选择羽化点",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select Keyword...": {
+    "translation": "选择关键词...",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select Linked:": {
+    "translation": "选择关联项：",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select Matching Name:": {
+    "translation": "选择名称匹配项：",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select Splines": {
+    "translation": "选择样条",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select Track to Left": {
+    "translation": "选择左侧轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select Track to Right": {
+    "translation": "选择右侧轨道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select all search items": {
+    "translation": "选择所有搜索项目",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select color channels to display.": {
+    "translation": "选择要显示的颜色通道。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select file for exporting profiling results": {
+    "translation": "选择用于导出性能分析结果的文件",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select file that contains profiling results": {
+    "translation": "选择包含性能分析结果的文件",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select folder to save per-crash-report folders and data": {
+    "translation": "选择保存各崩溃报告文件夹和数据的目录",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select media colour transform.": {
+    "translation": "选择媒体颜色变换。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select one or more paint strokes": {
+    "translation": "选择一个或多个绘制笔划",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select the frame rate at which this item should be played.": {
+    "translation": "选择此项目的播放帧率。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select the framerate at which this item should be played.": {
+    "translation": "选择此项目的播放帧率。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select viewer color transform.": {
+    "translation": "选择查看器颜色变换。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Select which types of tracks to visualise.": {
+    "translation": "选择要显示的轨道类型。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Annotation Comment Color": {
+    "translation": "设置批注注释颜色",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Annotation Comment Created Time": {
+    "translation": "设置批注注释创建时间",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Annotation Comment Image Path": {
+    "translation": "设置批注注释图像路径",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Annotation Comment Modified Time": {
+    "translation": "设置批注注释修改时间",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Annotation Range": {
+    "translation": "设置批注范围",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Audio Track Channel": {
+    "translation": "设置音频轨道通道",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Blend Mode": {
+    "translation": "设置混合模式",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Blend Mode - %1": {
+    "translation": "设置混合模式 - %1",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Clip": {
+    "translation": "设置片段",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Color Transform": {
+    "translation": "设置颜色变换",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Drop Frame": {
+    "translation": "设置丢帧时间码",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Framerate": {
+    "translation": "设置帧率",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Localization Policy": {
+    "translation": "设置本地化策略",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Localization Priority": {
+    "translation": "设置本地化优先级",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Media Colour Transform": {
+    "translation": "设置媒体颜色变换",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Media Input Transform": {
+    "translation": "设置媒体输入变换",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set New ROI": {
+    "translation": "设置新的关注区域",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Override Flag": {
+    "translation": "设置覆盖标志",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Planar Surface to Image": {
+    "translation": "将平面表面适配到图像",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Playback Speed": {
+    "translation": "设置播放速度",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Prims Active": {
+    "translation": "设置图元激活状态",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Prims Active:": {
+    "translation": "设置图元激活状态：",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Prims Visible": {
+    "translation": "设置图元可见性",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Prims Visible:": {
+    "translation": "设置图元可见性：",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Reference Media": {
+    "translation": "设置参考媒体",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Sequence Format": {
+    "translation": "设置序列格式",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Soft Trims": {
+    "translation": "设置软修剪",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Soft Trims Enabled": {
+    "translation": "设置软修剪启用状态",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Soft Trims In Time": {
+    "translation": "设置软修剪入点时间",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Soft Trims Out Time": {
+    "translation": "设置软修剪出点时间",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Soft Trims on Clips": {
+    "translation": "设置片段软修剪",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Soft Trims...": {
+    "translation": "设置软修剪...",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Source": {
+    "translation": "设置源",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Source In": {
+    "translation": "设置源入点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Source Out": {
+    "translation": "设置源出点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Tag Value": {
+    "translation": "设置标签值",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Timecode Start": {
+    "translation": "设置起始时间码",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Timeline In": {
+    "translation": "设置时间线入点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Timeline Out": {
+    "translation": "设置时间线出点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Times": {
+    "translation": "设置时间",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Track View": {
+    "translation": "设置轨道视图",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Track Volume": {
+    "translation": "设置轨道音量",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Transition Alignment": {
+    "translation": "设置转场对齐方式",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Transition Timeline In": {
+    "translation": "设置转场时间线入点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Transition Timeline Out": {
+    "translation": "设置转场时间线出点",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Version": {
+    "translation": "设置版本",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set Volume": {
+    "translation": "设置音量",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set auto disk cache mode": {
+    "translation": "设置自动磁盘缓存模式",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set framerate": {
+    "translation": "设置帧率",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set key on all knobs": {
+    "translation": "为所有控件设置关键帧",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set knobs to default": {
+    "translation": "将控件恢复默认值",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set link": {
+    "translation": "设置链接",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set link from": {
+    "translation": "设置链接来源",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set project item name": {
+    "translation": "设置工程项目名称",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set shot Tag filters.": {
+    "translation": "设置镜头标签筛选条件。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set the currently selected geometry": {
+    "translation": "设置当前选择的几何体",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set the layer to display.": {
+    "translation": "设置要显示的图层。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set up view for mono": {
+    "translation": "将视图设为单目",
+    "origins": [
+      "nuke-17.1.2.dll",
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Set volume": {
+    "translation": "设置音量",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show Background:": {
+    "translation": "显示背景：",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show Copyright Information": {
+    "translation": "显示版权信息",
+    "origins": [
+      "nuke-17.1.2.dll",
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show Defaults": {
+    "translation": "显示默认值",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show OpenGL info": {
+    "translation": "显示 OpenGL 信息",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show Targets": {
+    "translation": "显示目标",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show Timeline Editor": {
+    "translation": "显示时间线编辑器",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show a preview of the currently selected item.": {
+    "translation": "显示当前所选项目的预览。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show frame end marker": {
+    "translation": "显示结束帧标记",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show manually selected shots.": {
+    "translation": "显示手动选择的镜头。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show metadata": {
+    "translation": "显示元数据",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show or hide the HUD.": {
+    "translation": "显示或隐藏屏幕信息。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show pointer on monitor": {
+    "translation": "在监视器上显示指针",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show shots filtered by tags.": {
+    "translation": "显示按标签筛选的镜头。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show the color swatches.": {
+    "translation": "显示色样。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show the color wheel.": {
+    "translation": "显示色轮。",
+    "origins": [
+      "UI.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show the popup to customise the USD stage.": {
+    "translation": "显示用于自定义 USD 场景的弹出窗口。",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show transitions": {
+    "translation": "显示转场",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Show viewer annotations": {
+    "translation": "显示查看器批注",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Update Smooth": {
+    "translation": "更新平滑",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Update database?": {
+    "translation": "更新数据库？",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "A preset with this name already exists. Overwrite?": {
+    "translation": "已存在同名预设。是否覆盖？",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "A workspace with the name \"%1\" already exists. Do you want to replace it?": {
+    "translation": "已存在名为“%1”的工作区。是否替换？",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "A built-in workspace with the name \"%1\" already exists. Do you want to override it? You can revert to the built-in workspace at any time by deleting this new workspace.": {
+    "translation": "已存在名为“%1”的内置工作区。是否覆盖？删除这个新工作区即可随时恢复内置工作区。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Absolute Timecode": {
+    "translation": "绝对时间码",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Accept best timecode match if no rules match.": {
+    "translation": "没有规则匹配时，接受最佳时间码匹配。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Activate Selected Only": {
+    "translation": "仅激活所选项",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Activate this option to accept the clip with the best timecode match if none of the rules match.": {
+    "translation": "启用此选项后，若没有规则匹配，将接受时间码匹配最佳的片段。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Activate this option to prevent matching on clips which do not have overlapping timecode.": {
+    "translation": "启用此选项后，不匹配时间码没有重叠的片段。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Activate this option to re-match shots that already have media connected.": {
+    "translation": "启用此选项后，重新匹配已连接媒体的镜头。",
+    "origins": [
+      "studio-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  },
+  "Additional uniform blur around shape": {
+    "translation": "形状周围的附加均匀模糊",
+    "origins": [
+      "nuke-17.1.2.dll"
+    ],
+    "review": "resource text reviewed as UI label/help/prompt; runtime appearance not yet verified"
+  }
+}

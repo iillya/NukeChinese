@@ -1,0 +1,138 @@
+{
+  "Unselect All": [
+    {
+      "translation": "取消全选",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\WrapChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "bad conversion": [
+    {
+      "translation": "无效转换",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "bad string table": [
+    {
+      "translation": "错误的字符串表",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "Byte order:": [
+    {
+      "translation": "字节顺序：",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "CloseHandle process": [
+    {
+      "translation": "CloseHandle 进程",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "CloseHandle thread": [
+    {
+      "translation": "CloseHandle 线程",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "could not convert '": [
+    {
+      "translation": "无法转换'",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "incorrect size": [
+    {
+      "translation": "大小错误",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "invalid file name": [
+    {
+      "translation": "无效的文件名",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "invalid signature": [
+    {
+      "translation": "无效的签名",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "not found": [
+    {
+      "translation": "未找到",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    },
+    {
+      "translation": "未找到",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\CascadeurChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "timed out": [
+    {
+      "translation": "超时",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "WaitForSingleObject abandoned": [
+    {
+      "translation": "WaitForSingleObject 已放弃",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "WaitForSingleObject timed out": [
+    {
+      "translation": "WaitForSingleObject 超时",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "WriteProcessMemory unexpected number of bytes": [
+    {
+      "translation": "WriteProcessMemory 字节数意外",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\ToolbagChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "Don't show this dialog again": [
+    {
+      "translation": "不再显示此对话框",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\RizomUVChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "File Path:": [
+    {
+      "translation": "文件路径",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\RizomUVChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "initialization failed": [
+    {
+      "translation": "初始化失败",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\RizomUVChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "Invalid Enum": [
+    {
+      "translation": "无效枚举",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\RizomUVChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "Max Column Count": [
+    {
+      "translation": "最大列数",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\RizomUVChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "Stack Underflow": [
+    {
+      "translation": "堆栈下溢",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\RizomUVChinese\\translations\\dictionary_zh.json"
+    }
+  ],
+  "Custom Format": [
+    {
+      "translation": "自定义格式",
+      "dictionary": "C:\\Users\\win10\\Desktop\\Chinese\\CascadeurChinese\\translations\\dictionary_zh.json"
+    }
+  ]
+}

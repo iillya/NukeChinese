@@ -1,0 +1,1224 @@
+{
+  "classes_checked": 534,
+  "operations": {
+    "ChannelMerge": {
+      "class": "ChannelMerge",
+      "default_name": "ChannelMerge1",
+      "values": [
+        {
+          "display": "absminus",
+          "value": "absminus"
+        },
+        {
+          "display": "b if not a",
+          "value": "b if not a"
+        },
+        {
+          "display": "divide",
+          "value": "divide"
+        },
+        {
+          "display": "from",
+          "value": "from"
+        },
+        {
+          "display": "in",
+          "value": "in"
+        },
+        {
+          "display": "max",
+          "value": "max"
+        },
+        {
+          "display": "min",
+          "value": "min"
+        },
+        {
+          "display": "minus",
+          "value": "minus"
+        },
+        {
+          "display": "multiply",
+          "value": "multiply"
+        },
+        {
+          "display": "out",
+          "value": "out"
+        },
+        {
+          "display": "plus",
+          "value": "plus"
+        },
+        {
+          "display": "stencil",
+          "value": "stencil"
+        },
+        {
+          "display": "union",
+          "value": "union"
+        },
+        {
+          "display": "xor",
+          "value": "xor"
+        }
+      ]
+    },
+    "CurveTool": {
+      "class": "CurveTool",
+      "default_name": "CurveTool1",
+      "values": [
+        {
+          "display": "Auto Crop",
+          "value": "Auto Crop"
+        },
+        {
+          "display": "Avg Intensities",
+          "value": "Avg Intensities"
+        },
+        {
+          "display": "Exposure Difference",
+          "value": "Exposure Difference"
+        },
+        {
+          "display": "Max Luma Pixel",
+          "value": "Max Luma Pixel"
+        }
+      ]
+    },
+    "DeepMerge": {
+      "class": "DeepMerge",
+      "default_name": "DeepMerge1",
+      "values": [
+        {
+          "display": "combine",
+          "value": "combine"
+        },
+        {
+          "display": "holdout",
+          "value": "holdout"
+        }
+      ]
+    },
+    "DeepMerge2": {
+      "class": "DeepMerge2",
+      "default_name": "DeepMerge1",
+      "values": [
+        {
+          "display": "combine",
+          "value": "combine"
+        },
+        {
+          "display": "holdout",
+          "value": "holdout"
+        },
+        {
+          "display": "plus",
+          "value": "plus"
+        }
+      ]
+    },
+    "DropShadow": {
+      "class": "DropShadow",
+      "default_name": "DropShadow1",
+      "values": [
+        {
+          "display": "atop",
+          "value": "atop"
+        },
+        {
+          "display": "average",
+          "value": "average"
+        },
+        {
+          "display": "color-burn",
+          "value": "color-burn"
+        },
+        {
+          "display": "color-dodge",
+          "value": "color-dodge"
+        },
+        {
+          "display": "conjoint-over",
+          "value": "conjoint-over"
+        },
+        {
+          "display": "copy",
+          "value": "copy"
+        },
+        {
+          "display": "difference",
+          "value": "difference"
+        },
+        {
+          "display": "disjoint-over",
+          "value": "disjoint-over"
+        },
+        {
+          "display": "divide",
+          "value": "divide"
+        },
+        {
+          "display": "exclusion",
+          "value": "exclusion"
+        },
+        {
+          "display": "from",
+          "value": "from"
+        },
+        {
+          "display": "geometric",
+          "value": "geometric"
+        },
+        {
+          "display": "hard-light",
+          "value": "hard-light"
+        },
+        {
+          "display": "hypot\t\t\tdiagonal",
+          "value": "hypot"
+        },
+        {
+          "display": "in",
+          "value": "in"
+        },
+        {
+          "display": "mask",
+          "value": "mask"
+        },
+        {
+          "display": "matte",
+          "value": "matte"
+        },
+        {
+          "display": "max",
+          "value": "max"
+        },
+        {
+          "display": "min",
+          "value": "min"
+        },
+        {
+          "display": "minus",
+          "value": "minus"
+        },
+        {
+          "display": "multiply",
+          "value": "multiply"
+        },
+        {
+          "display": "out",
+          "value": "out"
+        },
+        {
+          "display": "over",
+          "value": "over"
+        },
+        {
+          "display": "overlay",
+          "value": "overlay"
+        },
+        {
+          "display": "plus",
+          "value": "plus"
+        },
+        {
+          "display": "screen",
+          "value": "screen"
+        },
+        {
+          "display": "soft-light",
+          "value": "soft-light"
+        },
+        {
+          "display": "stencil",
+          "value": "stencil"
+        },
+        {
+          "display": "under",
+          "value": "under"
+        },
+        {
+          "display": "xor",
+          "value": "xor"
+        }
+      ]
+    },
+    "FieldMath": {
+      "class": "FieldMath",
+      "default_name": "FieldMath1",
+      "values": [
+        {
+          "display": "add\tAdd",
+          "value": "add"
+        },
+        {
+          "display": "subtract\tSubtract",
+          "value": "subtract"
+        },
+        {
+          "display": "multiply\tMultiply",
+          "value": "multiply"
+        },
+        {
+          "display": "divide\tDivide",
+          "value": "divide"
+        },
+        {
+          "display": "mod\tMod",
+          "value": "mod"
+        },
+        {
+          "display": "min\tMin",
+          "value": "min"
+        },
+        {
+          "display": "max\tMax",
+          "value": "max"
+        },
+        {
+          "display": "negate\tNegate",
+          "value": "negate"
+        },
+        {
+          "display": "invert\tInvert",
+          "value": "invert"
+        },
+        {
+          "display": "cross\tCross",
+          "value": "cross"
+        },
+        {
+          "display": "dot\tDot",
+          "value": "dot"
+        },
+        {
+          "display": "gradient\tGradient",
+          "value": "gradient"
+        },
+        {
+          "display": "div\tDiv",
+          "value": "div"
+        },
+        {
+          "display": "curl\tCurl",
+          "value": "curl"
+        },
+        {
+          "display": "normalize\tNormalize",
+          "value": "normalize"
+        },
+        {
+          "display": "length\tLength",
+          "value": "length"
+        },
+        {
+          "display": "length_squared\tLength Squared",
+          "value": "length_squared"
+        },
+        {
+          "display": "abs\tAbs",
+          "value": "abs"
+        },
+        {
+          "display": "sin\tSin",
+          "value": "sin"
+        },
+        {
+          "display": "cos\tCos",
+          "value": "cos"
+        },
+        {
+          "display": "triangle\tTriangle",
+          "value": "triangle"
+        },
+        {
+          "display": "checkerboard\tCheckerboard",
+          "value": "checkerboard"
+        },
+        {
+          "display": "clamp\tClamp",
+          "value": "clamp"
+        },
+        {
+          "display": "power\tPower",
+          "value": "power"
+        },
+        {
+          "display": "sqrt\tSqrt",
+          "value": "sqrt"
+        },
+        {
+          "display": "square\tSquare",
+          "value": "square"
+        },
+        {
+          "display": "floor\tFloor",
+          "value": "floor"
+        },
+        {
+          "display": "ceil\tCeil",
+          "value": "ceil"
+        },
+        {
+          "display": "smooth_step\tSmooth Step",
+          "value": "smooth_step"
+        },
+        {
+          "display": "step\tStep",
+          "value": "step"
+        },
+        {
+          "display": "log\tLog",
+          "value": "log"
+        },
+        {
+          "display": "pulse\tPulse",
+          "value": "pulse"
+        },
+        {
+          "display": "gain\tGain",
+          "value": "gain"
+        },
+        {
+          "display": "bias\tBias",
+          "value": "bias"
+        },
+        {
+          "display": "rectangular_to_polar\tRectangular To Polar",
+          "value": "rectangular_to_polar"
+        },
+        {
+          "display": "polar_to_rectangular\tPolar To Rectangular",
+          "value": "polar_to_rectangular"
+        },
+        {
+          "display": "eq\t==",
+          "value": "eq"
+        },
+        {
+          "display": "ne\t!=",
+          "value": "ne"
+        },
+        {
+          "display": "lt\t<",
+          "value": "lt"
+        },
+        {
+          "display": "le\t<=",
+          "value": "le"
+        },
+        {
+          "display": "gt\t>",
+          "value": "gt"
+        },
+        {
+          "display": "ge\t>=",
+          "value": "ge"
+        },
+        {
+          "display": "any\tAny",
+          "value": "any"
+        },
+        {
+          "display": "all\tAll",
+          "value": "all"
+        },
+        {
+          "display": "rgb_to_hsv\tRGB to HSV",
+          "value": "rgb_to_hsv"
+        },
+        {
+          "display": "hsv_to_rgb\tHSV to RGB",
+          "value": "hsv_to_rgb"
+        }
+      ]
+    },
+    "FieldMerge": {
+      "class": "FieldMerge",
+      "default_name": "FieldMerge1",
+      "values": [
+        {
+          "display": "add\tAdd",
+          "value": "add"
+        },
+        {
+          "display": "subtract\tSubtract",
+          "value": "subtract"
+        },
+        {
+          "display": "multiply\tMultiply",
+          "value": "multiply"
+        },
+        {
+          "display": "divide\tDivide",
+          "value": "divide"
+        },
+        {
+          "display": "min\tMinimum",
+          "value": "min"
+        },
+        {
+          "display": "max\tMaximum",
+          "value": "max"
+        },
+        {
+          "display": "shape_union\tShape Union",
+          "value": "shape_union"
+        },
+        {
+          "display": "shape_intersection\tShape Intersection",
+          "value": "shape_intersection"
+        },
+        {
+          "display": "shape_difference\tShape Difference",
+          "value": "shape_difference"
+        },
+        {
+          "display": "shape_exclusion\tShape Exclusion",
+          "value": "shape_exclusion"
+        }
+      ]
+    },
+    "FieldShapeModify": {
+      "class": "FieldShapeModify",
+      "default_name": "FieldShapeModify1",
+      "values": [
+        {
+          "display": "invert\tInvert",
+          "value": "invert"
+        },
+        {
+          "display": "round\tRound",
+          "value": "round"
+        },
+        {
+          "display": "shell\tShell",
+          "value": "shell"
+        },
+        {
+          "display": "elongate\tElongate",
+          "value": "elongate"
+        },
+        {
+          "display": "twist\tTwist",
+          "value": "twist"
+        },
+        {
+          "display": "bend\tBend",
+          "value": "bend"
+        },
+        {
+          "display": "repeat\tRepeat",
+          "value": "repeat"
+        },
+        {
+          "display": "limited_repeat\tLimited Repeat",
+          "value": "limited_repeat"
+        },
+        {
+          "display": "repeat_polar\tRepeat Polar",
+          "value": "repeat_polar"
+        },
+        {
+          "display": "mirror\tMirror",
+          "value": "mirror"
+        },
+        {
+          "display": "extrude2D\tExtrude2D",
+          "value": "extrude2D"
+        },
+        {
+          "display": "revolve2D\tRevolve2D",
+          "value": "revolve2D"
+        }
+      ]
+    },
+    "GeoFieldSet": {
+      "class": "GeoFieldSet",
+      "default_name": "GeoFieldSet1",
+      "values": [
+        {
+          "display": "Set",
+          "value": "Set"
+        },
+        {
+          "display": "Add",
+          "value": "Add"
+        },
+        {
+          "display": "Subtract",
+          "value": "Subtract"
+        },
+        {
+          "display": "Multiply",
+          "value": "Multiply"
+        }
+      ]
+    },
+    "Keyer": {
+      "class": "Keyer",
+      "default_name": "Keyer1",
+      "values": [
+        {
+          "display": "red keyer",
+          "value": "red keyer"
+        },
+        {
+          "display": "green keyer",
+          "value": "green keyer"
+        },
+        {
+          "display": "blue keyer",
+          "value": "blue keyer"
+        },
+        {
+          "display": "redscreen",
+          "value": "redscreen"
+        },
+        {
+          "display": "greenscreen",
+          "value": "greenscreen"
+        },
+        {
+          "display": "bluescreen",
+          "value": "bluescreen"
+        },
+        {
+          "display": "luminance key",
+          "value": "luminance key"
+        },
+        {
+          "display": "saturation key",
+          "value": "saturation key"
+        },
+        {
+          "display": "max keyer",
+          "value": "max keyer"
+        },
+        {
+          "display": "min keyer",
+          "value": "min keyer"
+        }
+      ]
+    },
+    "Log2Lin": {
+      "class": "Log2Lin",
+      "default_name": "Log2Lin1",
+      "values": [
+        {
+          "display": "log2lin",
+          "value": "log2lin"
+        },
+        {
+          "display": "lin2log",
+          "value": "lin2log"
+        }
+      ]
+    },
+    "Merge": {
+      "class": "Merge",
+      "default_name": "Merge1",
+      "values": [
+        {
+          "display": "over",
+          "value": "over"
+        },
+        {
+          "display": "stencil",
+          "value": "stencil"
+        },
+        {
+          "display": "mask",
+          "value": "mask"
+        },
+        {
+          "display": "xor",
+          "value": "xor"
+        },
+        {
+          "display": "above",
+          "value": "above"
+        },
+        {
+          "display": "below",
+          "value": "below"
+        },
+        {
+          "display": "under",
+          "value": "under"
+        },
+        {
+          "display": "in",
+          "value": "in"
+        },
+        {
+          "display": "out",
+          "value": "out"
+        },
+        {
+          "display": "plus",
+          "value": "plus"
+        },
+        {
+          "display": "scrn",
+          "value": "scrn"
+        },
+        {
+          "display": "diagonal",
+          "value": "diagonal"
+        },
+        {
+          "display": "max",
+          "value": "max"
+        },
+        {
+          "display": "geometric",
+          "value": "geometric"
+        },
+        {
+          "display": "min",
+          "value": "min"
+        },
+        {
+          "display": "mult",
+          "value": "mult"
+        },
+        {
+          "display": "minus",
+          "value": "minus"
+        },
+        {
+          "display": "from",
+          "value": "from"
+        },
+        {
+          "display": "absminus",
+          "value": "absminus"
+        },
+        {
+          "display": "divide",
+          "value": "divide"
+        },
+        {
+          "display": "nl over",
+          "value": "nl over"
+        },
+        {
+          "display": "nl under",
+          "value": "nl under"
+        },
+        {
+          "display": "darken",
+          "value": "darken"
+        },
+        {
+          "display": "color burn",
+          "value": "color burn"
+        },
+        {
+          "display": "soft burn",
+          "value": "soft burn"
+        },
+        {
+          "display": "lighten",
+          "value": "lighten"
+        },
+        {
+          "display": "color dodge",
+          "value": "color dodge"
+        },
+        {
+          "display": "linear dodge",
+          "value": "linear dodge"
+        },
+        {
+          "display": "overlay",
+          "value": "overlay"
+        },
+        {
+          "display": "soft light",
+          "value": "soft light"
+        },
+        {
+          "display": "hard light",
+          "value": "hard light"
+        },
+        {
+          "display": "linear light",
+          "value": "linear light"
+        },
+        {
+          "display": "vivid light",
+          "value": "vivid light"
+        },
+        {
+          "display": "difference",
+          "value": "difference"
+        },
+        {
+          "display": "exclusion",
+          "value": "exclusion"
+        }
+      ]
+    },
+    "Merge2": {
+      "class": "Merge2",
+      "default_name": "Merge1",
+      "values": [
+        {
+          "display": "atop",
+          "value": "atop"
+        },
+        {
+          "display": "average",
+          "value": "average"
+        },
+        {
+          "display": "color-burn",
+          "value": "color-burn"
+        },
+        {
+          "display": "color-dodge",
+          "value": "color-dodge"
+        },
+        {
+          "display": "conjoint-over",
+          "value": "conjoint-over"
+        },
+        {
+          "display": "copy",
+          "value": "copy"
+        },
+        {
+          "display": "difference",
+          "value": "difference"
+        },
+        {
+          "display": "disjoint-over",
+          "value": "disjoint-over"
+        },
+        {
+          "display": "divide",
+          "value": "divide"
+        },
+        {
+          "display": "exclusion",
+          "value": "exclusion"
+        },
+        {
+          "display": "from",
+          "value": "from"
+        },
+        {
+          "display": "geometric",
+          "value": "geometric"
+        },
+        {
+          "display": "hard-light",
+          "value": "hard-light"
+        },
+        {
+          "display": "hypot\t\t\tdiagonal",
+          "value": "hypot"
+        },
+        {
+          "display": "in",
+          "value": "in"
+        },
+        {
+          "display": "mask",
+          "value": "mask"
+        },
+        {
+          "display": "matte",
+          "value": "matte"
+        },
+        {
+          "display": "max",
+          "value": "max"
+        },
+        {
+          "display": "min",
+          "value": "min"
+        },
+        {
+          "display": "minus",
+          "value": "minus"
+        },
+        {
+          "display": "multiply",
+          "value": "multiply"
+        },
+        {
+          "display": "out",
+          "value": "out"
+        },
+        {
+          "display": "over",
+          "value": "over"
+        },
+        {
+          "display": "overlay",
+          "value": "overlay"
+        },
+        {
+          "display": "plus",
+          "value": "plus"
+        },
+        {
+          "display": "screen",
+          "value": "screen"
+        },
+        {
+          "display": "soft-light",
+          "value": "soft-light"
+        },
+        {
+          "display": "stencil",
+          "value": "stencil"
+        },
+        {
+          "display": "under",
+          "value": "under"
+        },
+        {
+          "display": "xor",
+          "value": "xor"
+        }
+      ]
+    },
+    "MergeLayerShader": {
+      "class": "MergeLayerShader",
+      "default_name": "MergeLayerShader1",
+      "values": [
+        {
+          "display": "none",
+          "value": "none"
+        },
+        {
+          "display": "replace",
+          "value": "replace"
+        },
+        {
+          "display": "over",
+          "value": "over"
+        },
+        {
+          "display": "stencil",
+          "value": "stencil"
+        },
+        {
+          "display": "mask",
+          "value": "mask"
+        },
+        {
+          "display": "plus",
+          "value": "plus"
+        },
+        {
+          "display": "max",
+          "value": "max"
+        },
+        {
+          "display": "min",
+          "value": "min"
+        }
+      ]
+    },
+    "MergeMat": {
+      "class": "MergeMat",
+      "default_name": "MergeMat1",
+      "values": [
+        {
+          "display": "none",
+          "value": "none"
+        },
+        {
+          "display": "replace",
+          "value": "replace"
+        },
+        {
+          "display": "over",
+          "value": "over"
+        },
+        {
+          "display": "stencil",
+          "value": "stencil"
+        },
+        {
+          "display": "mask",
+          "value": "mask"
+        },
+        {
+          "display": "plus",
+          "value": "plus"
+        },
+        {
+          "display": "max",
+          "value": "max"
+        },
+        {
+          "display": "min",
+          "value": "min"
+        }
+      ]
+    },
+    "ModifyRIB": {
+      "class": "ModifyRIB",
+      "default_name": "ModifyRIB1",
+      "values": [
+        {
+          "display": "object",
+          "value": "object"
+        },
+        {
+          "display": "shader",
+          "value": "shader"
+        },
+        {
+          "display": "replace",
+          "value": "replace"
+        },
+        {
+          "display": "world",
+          "value": "world"
+        }
+      ]
+    },
+    "OCIOLogConvert": {
+      "class": "OCIOLogConvert",
+      "default_name": "OCIOLogConvert1",
+      "values": [
+        {
+          "display": "log to lin",
+          "value": "log to lin"
+        },
+        {
+          "display": "lin to log",
+          "value": "lin to log"
+        }
+      ]
+    },
+    "PLogLin": {
+      "class": "PLogLin",
+      "default_name": "PLogLin1",
+      "values": [
+        {
+          "display": "log to lin",
+          "value": "log to lin"
+        },
+        {
+          "display": "lin to log",
+          "value": "lin to log"
+        }
+      ]
+    },
+    "PSDMerge": {
+      "class": "PSDMerge",
+      "default_name": "PSDMerge1",
+      "values": [
+        {
+          "display": "normal",
+          "value": "normal"
+        },
+        {
+          "display": "screen",
+          "value": "screen"
+        },
+        {
+          "display": "color dodge",
+          "value": "color dodge"
+        },
+        {
+          "display": "overlay",
+          "value": "overlay"
+        },
+        {
+          "display": "multiply",
+          "value": "multiply"
+        },
+        {
+          "display": "darken",
+          "value": "darken"
+        },
+        {
+          "display": "color burn",
+          "value": "color burn"
+        },
+        {
+          "display": "linear burn",
+          "value": "linear burn"
+        },
+        {
+          "display": "lighten",
+          "value": "lighten"
+        },
+        {
+          "display": "linear dodge",
+          "value": "linear dodge"
+        },
+        {
+          "display": "lighter color",
+          "value": "lighter color"
+        },
+        {
+          "display": "soft light",
+          "value": "soft light"
+        },
+        {
+          "display": "hard light",
+          "value": "hard light"
+        },
+        {
+          "display": "vivid light",
+          "value": "vivid light"
+        },
+        {
+          "display": "linear light",
+          "value": "linear light"
+        },
+        {
+          "display": "pin light",
+          "value": "pin light"
+        },
+        {
+          "display": "hard mix",
+          "value": "hard mix"
+        },
+        {
+          "display": "difference",
+          "value": "difference"
+        },
+        {
+          "display": "exclusion",
+          "value": "exclusion"
+        },
+        {
+          "display": "subtract",
+          "value": "subtract"
+        },
+        {
+          "display": "divide",
+          "value": "divide"
+        },
+        {
+          "display": "hue",
+          "value": "hue"
+        },
+        {
+          "display": "saturation",
+          "value": "saturation"
+        },
+        {
+          "display": "color",
+          "value": "color"
+        },
+        {
+          "display": "luminosity",
+          "value": "luminosity"
+        },
+        {
+          "display": "",
+          "value": ""
+        },
+        {
+          "display": "",
+          "value": ""
+        },
+        {
+          "display": "",
+          "value": ""
+        },
+        {
+          "display": "",
+          "value": ""
+        },
+        {
+          "display": "",
+          "value": ""
+        }
+      ]
+    },
+    "Remove": {
+      "class": "Remove",
+      "default_name": "Remove1",
+      "values": [
+        {
+          "display": "remove",
+          "value": "remove"
+        },
+        {
+          "display": "keep",
+          "value": "keep"
+        }
+      ]
+    },
+    "StabTrack": {
+      "class": "StabTrack",
+      "default_name": "StabTrack1",
+      "values": [
+        {
+          "display": "Stabilize",
+          "value": "Stabilize"
+        },
+        {
+          "display": "Track",
+          "value": "Track"
+        }
+      ]
+    },
+    "Wireframe": {
+      "class": "Wireframe",
+      "default_name": "Wireframe1",
+      "values": [
+        {
+          "display": "opaque",
+          "value": "opaque"
+        },
+        {
+          "display": "see through",
+          "value": "see through"
+        },
+        {
+          "display": "over",
+          "value": "over"
+        },
+        {
+          "display": "multiply",
+          "value": "multiply"
+        },
+        {
+          "display": "modulate",
+          "value": "modulate"
+        }
+      ]
+    },
+    "WireframeShader": {
+      "class": "WireframeShader",
+      "default_name": "WireframeShader1",
+      "values": [
+        {
+          "display": "opaque",
+          "value": "opaque"
+        },
+        {
+          "display": "see through",
+          "value": "see through"
+        },
+        {
+          "display": "over",
+          "value": "over"
+        },
+        {
+          "display": "multiply",
+          "value": "multiply"
+        },
+        {
+          "display": "modulate",
+          "value": "modulate"
+        }
+      ]
+    }
+  },
+  "failures": {}
+}

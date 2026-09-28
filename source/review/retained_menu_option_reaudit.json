@@ -1,0 +1,2168 @@
+{
+  "!=": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "+X": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QLabel:text"
+  ],
+  "+Y": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QLabel:text"
+  ],
+  "+Z": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QLabel:text"
+  ],
+  "-1/Z": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "-X": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "-Y": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QLabel:text"
+  ],
+  "-Z": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QLabel:text"
+  ],
+  "-depth": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "-direct": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  ".3dl": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  ".blut": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  ".cms": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  ".csp": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  ".cub": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  ".cube": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  ".vf": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "1.66:1": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Foundry::UI::StickyMenu:action:text",
+    "Foundry::UI::StickyMenu:action:toolTip"
+  ],
+  "1.85:1": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Foundry::UI::StickyMenu:action:text",
+    "Foundry::UI::StickyMenu:action:toolTip"
+  ],
+  "1/Z": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "AnimatedCheckButton:text"
+  ],
+  "1/depth": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "1/z": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "100px": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "1024x1024": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "14:9": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Foundry::UI::StickyMenu:action:text",
+    "Foundry::UI::StickyMenu:action:toolTip"
+  ],
+  "16:9": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Foundry::UI::StickyMenu:action:text",
+    "Foundry::UI::StickyMenu:action:toolTip"
+  ],
+  "16mm": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "16mm 1.37": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "1:1": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "EnumerationKnobToolbarWidget:text"
+  ],
+  "1:16": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "1:2": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "1:32": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "1:4": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "1:8": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "1D": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "1k HD": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "2.35:1": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Foundry::UI::StickyMenu:action:text",
+    "Foundry::UI::StickyMenu:action:toolTip"
+  ],
+  "200px": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "2048x2048": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "24*": [
+    "NukeStudio::EditableFrameRateChooser:enum"
+  ],
+  "256x256": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "2D": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "QLabel:text",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Foundry::UI::ChoiceButton:text"
+  ],
+  "2k": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "2k 16:9": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "2k 2:1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "2k HD": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "35mm": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "3D": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "NukeToolButton:toolTip",
+    "NukeToolButton:text",
+    "NukeToolButton:action:text",
+    "NukeToolButton:action:toolTip",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "QLabel:text",
+    "Enumeration_Widget:enum"
+  ],
+  "3DEqualizer": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "3dl": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "3k": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "3k 16:9": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "3k 2:1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "3k HD": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "3x2": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "4.5k": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "4096x4096": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "4:3": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Foundry::UI::StickyMenu:action:text",
+    "Foundry::UI::StickyMenu:action:toolTip"
+  ],
+  "4k": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "4k 16:9": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "4k 2:1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "4k HD": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "50px": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "512x512": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "5k": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "5k 2:1": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "5k ANA": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "5k HD": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 1080p": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 1152x896": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 1632x1200": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 256x256": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 2k 1.85": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 2k 2.35": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 4k": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 4k 16:9": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 512x512": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 640x480": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 720p": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 800x600": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65 UHD": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "65mm 2.20": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "6k FF3": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "6x1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "70mm Imax": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "==": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "A": [
+    "QLabel:text",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "A:": [
+    "Foundry::UI::StickyMenu:action:text",
+    "Foundry::UI::StickyMenu:action:toolTip",
+    "Foundry::UI::ChoiceButton:action:text",
+    "Foundry::UI::ChoiceButton:action:toolTip"
+  ],
+  "ACES": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "ACES2065-1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "ACEScg": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "APS-C A3000": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "APS-C A37": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "APS-C A57": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "APS-C A58": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "APS-C A65": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "APS-C A77": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "APSC": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "ARRI Wide Gamut 4": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "ARRILogC4": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Academy": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Alexa 16:9 1.78": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Alexa 16:9 1.85": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Alexa 16:9 2.39 Flat": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Alexa 16:9 2.39 Scope 2x": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Alexa 4:3 1.33": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Alexa 4:3 1.78": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Alexa 4:3 1.85": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Alexa 4:3 2.39 Flat": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Alexa 4:3 2.39 Scope 2x": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "AlexaV3LogC": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Apple": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Arnold": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Arri": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "B": [
+    "QLabel:text",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "B44": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "B44A": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "B:": [
+    "Foundry::UI::StickyMenu:action:text",
+    "Foundry::UI::StickyMenu:action:toolTip",
+    "Foundry::UI::ChoiceButton:action:text",
+    "Foundry::UI::ChoiceButton:action:toolTip"
+  ],
+  "BT1886": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Best RGB": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Beta RGB": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Bitstream Charter": [
+    "QComboBox:enum"
+  ],
+  "Black Magic": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Blackmagic Film Generation 5": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Bruce RGB": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "C": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QLabel:text"
+  ],
+  "C-blue": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "C-green": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "C100": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "C300": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "C500": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "CDL": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "CIE-LCH": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "CIE-XYZ": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "CIE-Yxy": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "CLog": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Canon": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Ccir 601": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Cineon": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "ColorMatch": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Courier 10 Pitch": [
+    "QComboBox:enum"
+  ],
+  "D": [
+    "QLabel:text",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "D21 1.33": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "D21 1.78": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "D21 1.85": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "D21 2.40": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "D50": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "D55": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "D65": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "D75": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "DCI-P3": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "DSLR": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "DSR-400": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "DWAA": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "DWAB": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Distance1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Distance2": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Distance2*1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Distance2+1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Distance2-1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Don RGB 4": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "E": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "ECI RGB": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "EX1": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Ekta Space PS5": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Epic Dragon": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "F35 1.78": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "F35 1.85": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "F35 2.39": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "F360 - H3": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "F360B - H3": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "FS100U": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "FS700": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "FZShuTi": [
+    "QComboBox:enum"
+  ],
+  "FZYaoTi": [
+    "QComboBox:enum"
+  ],
+  "Facebook Surround": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Field3d": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Flex 1080p": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Flex 2.5k": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Flex 640x480": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Flex 720p": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "G": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "GL": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Gamma1.8": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Gamma2.2": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Gamma2.4": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Gamma2.6": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Google Jump": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "HD Gold 1080p": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HD Gold 1152x896": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HD Gold 2k 1.85": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HD Gold 2k 2.35": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HD Gold 512x512": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HD Gold 640x480": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HD Gold 720p": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HD Gold 800x600": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HSL": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HSV": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HSVL": [
+    "QComboBox:enum"
+  ],
+  "Houdini": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "HybridLogGamma": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Jaunt ONE": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Kodak 5217": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "Kodak 5218": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "Kodak 5248": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "Kodak 5279": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "Kodak FX214": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "Kodak GT5274": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "L*a*b*": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "LAB": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "LL-Cross": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Lanczos4": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Lanczos6": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "LiSu": [
+    "QComboBox:enum"
+  ],
+  "Lightwave": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Log3G10": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Log3G12": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Maya": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "MentalRay": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Mirrorless A7": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Mitchell": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Modo": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "NEX-6": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "NVIDIA GeForce RTX 4080": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "TextWidget:text"
+  ],
+  "Nikon": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Nokia OZO": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Nuke": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "QMessageBox:windowTitle"
+  ],
+  "Nuke ScanlineRender": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Nukepedia": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "OCIO": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "QTabWidget:tab"
+  ],
+  "PAL/SECAM": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "PRMan": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "PRO14 - H3": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "PRO6 - H3": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "PRO7 - H3": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Panalog": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Panavision Super 70mm": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Parzen": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Pocket Cinema Camera": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Primatte RT": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Primatte RT+": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "ProPhoto": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Production Camera 4k": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Protune": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Python": [
+    "QTabWidget:tab"
+  ],
+  "QEF": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "R": [
+    "AnimatedCheckButton:text",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "BitmaskButton:text"
+  ],
+  "REDLog": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "REDSpace": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "RLE": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "RTS": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Rec 709": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Rec.2020": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "RenderMan": [
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "Rifman": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "SLT-A37": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "SLT-A57": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "SLT-A99": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "SLog": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "SLog1": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "SLog2": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "SLog3": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "SMPTE-C": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "SRT": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "STCaiyun": [
+    "QComboBox:enum"
+  ],
+  "STFangsong": [
+    "QComboBox:enum"
+  ],
+  "STHupo": [
+    "QComboBox:enum"
+  ],
+  "STKaiti": [
+    "QComboBox:enum"
+  ],
+  "STLiti": [
+    "QComboBox:enum"
+  ],
+  "STSong": [
+    "QComboBox:enum"
+  ],
+  "STXihei": [
+    "QComboBox:enum"
+  ],
+  "STXingkai": [
+    "QComboBox:enum"
+  ],
+  "STXinwei": [
+    "QComboBox:enum"
+  ],
+  "STZhongsong": [
+    "QComboBox:enum"
+  ],
+  "Scene+": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Simon": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Sony": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Sony S-Gamut": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Super 16mm 1.66": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Super 16mm 1.85": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Super35": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "TRS": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "TSR": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "Utopia": [
+    "QComboBox:enum"
+  ],
+  "Viewer1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Viewer_Window:windowTitle"
+  ],
+  "ViperLog": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "Vista Vision": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "W": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QLabel:text"
+  ],
+  "XL1 16:9": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "XL1 4:3": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "XL2 16:9": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "XL2 4:3": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "XY": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "XYZ": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "XZY": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "YCbCr": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "YPbPr": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "YUV": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "YX": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "YXZ": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "YZ": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "YZX": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "YouYuan": [
+    "QComboBox:enum"
+  ],
+  "ZX": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "ZXY": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "ZYX": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "a": [
+    "QComboBox:enum",
+    "QLabel:text",
+    "DynamicBitmaskMenuButton:text"
+  ],
+  "abc": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "alpha_extra": [
+    "QComboBox:enum"
+  ],
+  "angularVelocities": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "b": [
+    "QComboBox:enum",
+    "QLabel:text",
+    "DynamicBitmaskMenuButton:text"
+  ],
+  "blut": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "catmullClark": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "cdf": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "cin": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "cms": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "color3d": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "color3f": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "color3h": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "color4d": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "color4f": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "color4h": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "csp": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "cub": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "d58": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "double2": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "double3": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "double4": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "dpx": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "exr": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "far=-0": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "far=-1": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "far=0": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "far=1": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "fbx": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "fn-nuke_cg-config-v2.2.0_aces-v1.3_ocio-v2.4": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "fn-nuke_cg-config-v3.0.0_aces-v2.0_ocio-v2.4": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "fn-nuke_studio-config-v2.2.0_aces-v1.3_ocio-v2.4": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "fn-nuke_studio-config-v3.0.0_aces-v2.0_ocio-v2.4": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "foundry": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "g": [
+    "QComboBox:enum"
+  ],
+  "gif": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "h": [
+    "QComboBox:enum",
+    "QLabel:text"
+  ],
+  "half2": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "half3": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "half4": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "hdr": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "hiero/clip": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "hiero/clip2": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "hiero/project": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "hiero/reel": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "hiero/sequence": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "hiero/sequence/frame_rate": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "hiero/sequence/timecode": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "hiero/shot": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "hiero/track": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "iZugar Z3X": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "input/filename": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "input/frame": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "input/frame_rate": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "input/timecode": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "jpeg": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "l": [
+    "QComboBox:enum"
+  ],
+  "lin2log": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "m": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "mask_occlusion": [
+    "QComboBox:enum"
+  ],
+  "mask_planartrack": [
+    "QComboBox:enum"
+  ],
+  "mask_splinewarp": [
+    "QComboBox:enum"
+  ],
+  "mov": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "mxf": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "normal3d": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "normal3f": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "normal3h": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "nuke": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "nuke-default": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "opacitiesh": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "orientationsf": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "orientationsh": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "pic": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "ply": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "png": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "point3d": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "point3f": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "point3h": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "positionsf": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "positionsh": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "ppass": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "ppass_map": [
+    "Foundry::UI::Button:text",
+    "QComboBox:enum"
+  ],
+  "prewitt": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "primvars:normal": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "primvars:st": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "primvars:widths": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "quatd": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "quatf": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "quath": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "r": [
+    "QComboBox:enum",
+    "QLabel:text"
+  ],
+  "radiance:sphericalHarmonicsCoefficients": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "radiance:sphericalHarmonicsCoefficientsh": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "rec1886": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "rec709": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip"
+  ],
+  "rotopaint_mask": [
+    "QComboBox:enum"
+  ],
+  "s": [
+    "QComboBox:enum",
+    "QLabel:text"
+  ],
+  "sRGB": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "ViewerProcessKnobWidget:text",
+    "Foundry::UI::Menu:action:text",
+    "Foundry::UI::Menu:action:toolTip",
+    "EnumerationKnobToolbarWidget:text"
+  ],
+  "scalesf": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "scalesh": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "sgi": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "sinc4": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "size2": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum",
+    "QLabel:text"
+  ],
+  "smartvector_f01_v01": [
+    "QComboBox:enum"
+  ],
+  "smooth0": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "smooth1": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "spz": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "st2084": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "stitch_map": [
+    "Foundry::UI::Button:text",
+    "QComboBox:enum"
+  ],
+  "targa": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "texCoord2d": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "texCoord2f": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "texCoord2h": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "texCoord3d": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "texCoord3f": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "texCoord3h": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "tiff": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "uchar": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "usd": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "usda": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "usdc": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "v": [
+    "QComboBox:enum",
+    "ChannelCheckButton:toolTip",
+    "ChannelCheckButton:text",
+    "QLabel:text"
+  ],
+  "vector3d": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "vector3f": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "vector3h": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "vf": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "vfz": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "x1": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "x16": [
+    "QMenu:action:text",
+    "QMenu:action:toolTip",
+    "Enumeration_Widget:enum"
+  ],
+  "x2": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "x4": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "x8": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "xpm": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ],
+  "yuv": [
+    "Enumeration_Widget:enum",
+    "QMenu:action:text",
+    "QMenu:action:toolTip"
+  ]
+}

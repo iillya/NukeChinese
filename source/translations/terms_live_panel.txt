@@ -1,0 +1,23 @@
+# Reviewed labels from the 534-class native GUI sweep. Shortcut letters remain visible.
+Add Correspondence Point C = 添加对应点 C
+Add faces A = 添加面 A
+Add vertices V = 添加顶点 V
+Bezier V = 贝塞尔 V
+Blur X = 模糊 X
+Brush N = 画笔 N
+Clone C = 克隆 C
+Dodge D = 减淡 D
+Eraser = 橡皮擦
+Horizon = 地平线
+Open/Close Curve = 打开/闭合曲线
+Pin Tool P = 固定点工具 P
+Select All S = 全选 S
+Select/Edit E = 选择/编辑 E
+Split X = 沿 X 分割
+Split XY = 沿 X/Y 分割
+Split Y = 沿 Y 分割
+Viewer2 (Node Graph) = 检视器2（节点图）
+hold shadow = 保留阴影
+persistent preview = 持续预览
+This functionality is only available in NukeX. Current license name is nuke. = 此功能仅在 NukeX 中可用。当前许可证名称为 nuke。
+StabTrack1.Transform1.clip: Animated knob has been deprecated = StabTrack1.Transform1.clip：动画参数已弃用
