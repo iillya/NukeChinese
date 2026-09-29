@@ -574,6 +574,36 @@ int main(int argc, char** argv) {
     templates.add(QStringLiteral("The matching name %1 must equal %1."), QStringLiteral("名称 %1 必须等于 %1。"));
     check(templates.translate(QStringLiteral("The matching name A must equal A.")) == QStringLiteral("名称 A 必须等于 A。") &&
           templates.translate(QStringLiteral("The matching name A must equal B.")).isEmpty(), "repeated template argument consistency");
+    templates.addNumbered(QStringLiteral("Locator %1"), QStringLiteral("定位器 %1"));
+    check(templates.translate(QStringLiteral("Locator 078")) == QStringLiteral("定位器 078") &&
+          templates.translate(QStringLiteral("Locator 78 extra")).isEmpty() &&
+          templates.translate(QStringLiteral("Locator abc")).isEmpty(),
+          "numbered display template preserves digits and matches the whole label");
+    check(translated(QStringLiteral("Locator 78")) == QStringLiteral("定位器 78") &&
+          translated(QStringLiteral("locatorVisible79")) == QStringLiteral("定位器 79 可见") &&
+          translated(QStringLiteral("NodeColourSlot16")) == QStringLiteral("节点颜色槽 16"),
+          "reviewed numbered labels survive removal of repeated exact entries");
+    QFile numberedFile(g_plugInDir + QStringLiteral("/translations/dictionary_ui_zh.json"));
+    bool numberedCatalogComplete = numberedFile.open(QIODevice::ReadOnly);
+    const QJsonObject numberedCatalog = numberedCatalogComplete
+        ? QJsonDocument::fromJson(numberedFile.readAll()).object()
+            .value(QStringLiteral("numbered_templates")).toObject()
+        : QJsonObject();
+    numberedCatalogComplete = numberedCatalogComplete && numberedCatalog.size() >= 60;
+    for (auto it = numberedCatalog.constBegin(); it != numberedCatalog.constEnd(); ++it) {
+        for (const QString& digits : {QStringLiteral("0"), QStringLiteral("01"),
+                                      QStringLiteral("79"), QStringLiteral("999999")}) {
+            QString source = it.key();
+            source.replace(QStringLiteral("%1"), digits);
+            QString target = it.value().toString();
+            target.replace(QStringLiteral("%1"), digits);
+            if (translated(source) != target ||
+                (source.startsWith(QStringLiteral("<b>")) &&
+                 translatedRichLabel(source) != target))
+                numberedCatalogComplete = false;
+        }
+    }
+    check(numberedCatalogComplete, "all reviewed numbered templates match in the runtime catalog");
     templates.add(QStringLiteral("The matching name %1 must equal %1."), QStringLiteral("另一译文 %1 %1"));
     check(templates.translate(QStringLiteral("The matching name A must equal A.")).isEmpty(), "ambiguous template rejected");
     check(g_templates.translate(QStringLiteral("C:/When loading a DSON Character :")).isEmpty() &&

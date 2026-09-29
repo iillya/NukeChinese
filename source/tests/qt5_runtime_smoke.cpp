@@ -19,6 +19,10 @@ int main(int argc, char** argv) {
     g_matching.add(QStringLiteral("Parameters"), QStringLiteral("参数"));
     g_matching.finalize();
     if (translated(QStringLiteral("Node Graph")) != QStringLiteral("节点图")) return 1;
+    NukeTemplates::Catalog numbered;
+    numbered.addNumbered(QStringLiteral("Locator %1"), QStringLiteral("定位器 %1"));
+    if (numbered.translate(QStringLiteral("Locator 078")) != QStringLiteral("定位器 078") ||
+        !numbered.translate(QStringLiteral("Locator 078 extra")).isEmpty()) return 10;
 
     QQmlEngine engine;
     QQmlComponent component(&engine);

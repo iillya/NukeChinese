@@ -23,6 +23,28 @@ class Catalog {
     QVector<int> prefixLengths_;
 public:
     void clear() { buckets_.clear(); prefixLengths_.clear(); }
+    void addNumbered(const QString& source, const QString& target) {
+        const QString slot = QStringLiteral("%1");
+        const int position = source.indexOf(slot);
+        const int targetPosition = target.indexOf(slot);
+        if (position < 3 || source.size() > 1024 ||
+            source.contains(QLatin1Char('\n')) ||
+            source.indexOf(slot, position + slot.size()) >= 0 ||
+            targetPosition < 0 || target.indexOf(slot, targetPosition + slot.size()) >= 0)
+            return;
+        const QString prefix = source.left(position);
+        Entry entry;
+        entry.pattern = QRegularExpression(
+            QStringLiteral("\\A") + QRegularExpression::escape(prefix) +
+            QStringLiteral("([0-9]{1,6})") +
+            QRegularExpression::escape(source.mid(position + slot.size())) +
+            QStringLiteral("\\z"));
+        if (!entry.pattern.isValid()) return;
+        entry.segments.append({target.left(targetPosition), 1});
+        entry.tail = target.mid(targetPosition + slot.size());
+        buckets_[prefix].append(entry);
+        if (!prefixLengths_.contains(prefix.size())) prefixLengths_.append(prefix.size());
+    }
     void add(const QString& source, const QString& target) {
         const bool numberedLabel = source == QStringLiteral("Channel Count: %1") ||
             source == QStringLiteral("Playhead %1") ||

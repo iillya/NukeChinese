@@ -349,6 +349,12 @@ static void loadDictionaries() {
         const QJsonObject map = document.object()
                                     .value(QLatin1String("translations"))
                                     .toObject();
+        const QJsonObject numbered = document.object()
+            .value(QLatin1String("numbered_templates")).toObject();
+        for (auto it = numbered.constBegin(); it != numbered.constEnd(); ++it) {
+            if (it.value().isString())
+                g_templates.addNumbered(it.key(), it.value().toString());
+        }
         for (auto it = map.constBegin(); it != map.constEnd(); ++it) {
             if (!it.value().isString()) continue;
             const QString value = it.value().toString();
@@ -648,14 +654,16 @@ static void recordPaintAudit(const QString& source, const QString& result) {
     // A reviewed rich caption such as "center <i>f</i>-stop" contains '/',
     // while paths and knob command identifiers should stay out of this audit.
     if ((source.contains(QLatin1Char('/')) || source.contains(QLatin1Char('\\')) ||
-         source.contains(QLatin1Char('@'))) && dictionaryExact(source).isEmpty()) return;
+         source.contains(QLatin1Char('@'))) && dictionaryExact(source).isEmpty() &&
+        g_templates.translate(source).isEmpty()) return;
     bool hasLetter = false;
     for (QChar c : source) if (c.isLetter()) { hasLetter = true; break; }
     if (!hasLetter) return;
     if (!g_paintAudit.contains(source) && g_paintAudit.size() >= 10000) return;
     auto& entry = g_paintAudit[source];
     if (!result.isEmpty()) ++entry.translated;
-    else if (!dictionaryExact(source.trimmed()).isEmpty()) ++entry.knownButMissed;
+    else if (!dictionaryExact(source.trimmed()).isEmpty() ||
+             !g_templates.translate(source.trimmed()).isEmpty()) ++entry.knownButMissed;
     else ++entry.unknown;
 }
 static void savePaintAudit() {
@@ -815,12 +823,15 @@ static QString translatedRichLabel(const QString& source) {
     if (!g_enabled) return {};
     const QString exact = dictionaryExact(source);
     if (!exact.isEmpty()) return exact;
+    const QString numbered = g_templates.translate(source);
+    if (!numbered.isEmpty()) return numbered;
     if (!source.startsWith(QLatin1String("<b>"))) return {};
     const bool closed = source.endsWith(QLatin1String("</b>"));
     const QString body = source.mid(3, source.size() - 3 - (closed ? 4 : 0));
     if (body.isEmpty() || body.contains(QLatin1Char('<')) ||
         body.contains(QLatin1Char('>'))) return {};
-    const QString display = dictionaryExact(body);
+    QString display = dictionaryExact(body);
+    if (display.isEmpty()) display = g_templates.translate(body);
     return display.isEmpty() ? QString() :
         QStringLiteral("<b>") + display +
         (closed ? QStringLiteral("</b>") : QString());
@@ -837,7 +848,8 @@ static bool isReviewedRichTextWidget(const QLabel* label) {
     return source.startsWith(QLatin1Char('<')) &&
         source.contains(QLatin1Char('>')) &&
         !source.contains(QLatin1String("<a"), Qt::CaseInsensitive) &&
-        !dictionaryExact(source).isEmpty();
+        (!dictionaryExact(source).isEmpty() ||
+         !g_templates.translate(source).isEmpty());
 }
 
 // Nuke caches StickyNote background size across language switches. Reserve

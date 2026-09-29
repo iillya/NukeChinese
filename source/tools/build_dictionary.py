@@ -10,6 +10,13 @@ import subprocess
 import tempfile
 import xml.etree.ElementTree as ET
 
+try:
+    from .numbered_templates import compile_templates, translate_numbered
+except ImportError:  # Direct invocation or isolated import by audit tools.
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from numbered_templates import compile_templates, translate_numbered
+
 ROOT = Path(__file__).resolve().parents[2]
 SDK = ROOT.parent / "_ThirdParty/Qt/6.5.3/msvc2019_64"
 PLACEHOLDER = re.compile(r"%(?:L?[1-9][0-9]*|n|(?:\d+\$)?[sdf])|\$[1-9][0-9]*")
@@ -276,6 +283,12 @@ def viewer_overlay_sources(translations):
 
 def main():
     manual = reviewed_translations()
+    numbered_pairs = read_reviewed_json(
+        ROOT / "source/translations/numbered_patterns.json"
+    )["translations"]
+    for source, target in numbered_pairs.items():
+        checked_pair(source, target, "numbered display templates")
+    numbered_rules = compile_templates(numbered_pairs)
     inventory, priority, categories = collect_display_candidates()
     native_instance = native_node_instance_pattern()
     # The accepted cross-project reuse is frozen within this repository. A
@@ -328,6 +341,12 @@ def main():
     ]:
         accepted.pop(name, None)
         origins.pop(name, None)
+    # Exact overrides remain authoritative. Only omit a repeated entry when
+    # its reviewed numeric rule reproduces the same translation byte for byte.
+    for source, target in list(accepted.items()):
+        if translate_numbered(source, numbered_rules) == target:
+            del accepted[source]
+            origins.pop(source, None)
     qt = {}
     for name in ["qtbase", "qtdeclarative", "qtwebengine"]:
         qm = SDK / f"translations/{name}_zh_CN.qm"
@@ -356,6 +375,7 @@ def main():
         {**schema, "id": "nuke-ui",
          "cached_note_size_sources": cached_note_size_sources(accepted),
          "viewer_overlay_sources": viewer_overlay_sources(accepted),
+         "numbered_templates": dict(sorted(numbered_pairs.items())),
          "translations": dict(sorted(accepted.items()))},
     )
     write(
@@ -364,9 +384,10 @@ def main():
     )
     # The Qt source catalog is reviewed input, not generated output.
     write(ROOT / "source/review/provenance.json", origins)
-    remaining = {
-        s: o for s, o in inventory.items() if s not in accepted and s not in qt
-    }
+    def covered(source):
+        return source in accepted or source in qt or translate_numbered(source, numbered_rules) is not None
+
+    remaining = {s: o for s, o in inventory.items() if not covered(s)}
     # The complete raw PE inventory also contains code/compiler/SDK strings.
     # Keep a bounded review sample; do not ship those internals as translations.
     write(
@@ -378,7 +399,7 @@ def main():
     missing = sorted(
         s
         for s in priority
-        if s not in accepted and s not in qt
+        if not covered(s)
         and not native_instance.fullmatch(s)
         and not is_retained(s, retained)
     )
@@ -395,7 +416,9 @@ def main():
             "raw_uncovered_candidates": len(remaining),
             "retained_priority": sum(is_retained(s, retained) for s in priority),
             "rule_translated_priority": sum(
-                bool(native_instance.fullmatch(s)) for s in priority
+                bool(native_instance.fullmatch(s)) or
+                translate_numbered(s, numbered_rules) is not None
+                for s in priority
             ),
         },
     )
@@ -405,11 +428,11 @@ def main():
             category: {
                 "total": len(texts),
                 "translated": sum(
-                    s in accepted or s in qt or bool(native_instance.fullmatch(s))
+                    covered(s) or bool(native_instance.fullmatch(s))
                     for s in texts
                 ),
                 "retained": sum(
-                    s not in accepted and s not in qt
+                    not covered(s)
                     and not native_instance.fullmatch(s)
                     and is_retained(s, retained)
                     for s in texts
@@ -417,8 +440,7 @@ def main():
                 "missing": sorted(
                     s
                     for s in texts
-                    if s not in accepted
-                    and s not in qt
+                    if not covered(s)
                     and not native_instance.fullmatch(s)
                     and not is_retained(s, retained)
                 ),

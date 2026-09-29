@@ -16,6 +16,7 @@ from tools.build_dictionary import (
     retained_groups,
 )
 import tools.build_dictionary as dictionary_builder
+from tools.numbered_templates import compile_templates, translate_numbered
 
 TOKENS = re.compile(r"%(?:L?[1-9][0-9]*|n|(?:\d+\$)?[sdf])|\$[1-9][0-9]*")
 
@@ -36,10 +37,29 @@ def read(path):
 def main():
     ui_document = read(ROOT / "source/translations/dictionary_ui_zh.json")
     ui = ui_document["translations"]
+    numbered = read(ROOT / "source/translations/numbered_patterns.json")["translations"]
+    assert len(numbered) == 60
+    assert ui_document["numbered_templates"] == numbered
+    numbered_rules = compile_templates(numbered)
+    def display_for(source):
+        return ui.get(source) or translate_numbered(source, numbered_rules)
+    for source, target in {
+        "Locator 78": "定位器 78",
+        "locatorVisible79": "定位器 79 可见",
+        "NodeColourSlot16": "节点颜色槽 16",
+        "Playhead 10": "播放头 10",
+    }.items():
+        assert source not in ui and display_for(source) == target, source
+    assert display_for("Locator 78 extra") is None
+    assert display_for("locatorVisibleabc") is None
+    assert ui["<b>user1</b>"] == "<b>用户 1</b>"
+    assert ui["<b>user3</b>"] == "<b>用户3</b>"
+    assert ui["Channel Count: 25"] == "通道数量：25"
+    assert translate_numbered("Nikon/DSLR/D777 DX Still", numbered_rules) is None
     qt = read(ROOT / "source/translations/dictionary_qm_zh.json")["translations"]
     # Reviewed dynamic menu aliases must remain translated across rebuilds.
     for label, translated in read(ROOT / "source/review/node_menu_labels_20260928.json").items():
-        assert ui.get(label) == translated, label
+        assert display_for(label) == translated, label
 
     furnace = read(ROOT / "source/review/furnace_panel_capture.json")
     for source in furnace["reviewed_sources"]:
@@ -179,7 +199,7 @@ def main():
     expected_missing = sorted(
         text
         for text in priority
-        if text not in ui and text not in qt
+        if display_for(text) is None and text not in qt
         and not native_instance.fullmatch(text)
         and not is_retained(text, retained)
     )
@@ -193,10 +213,12 @@ def main():
         "candidate_strings": len(inventory),
         "priority_strings": len(priority),
         "uncovered_priority": len(expected_missing),
-        "raw_uncovered_candidates": sum(s not in ui and s not in qt for s in inventory),
+        "raw_uncovered_candidates": sum(display_for(s) is None and s not in qt for s in inventory),
         "retained_priority": sum(is_retained(s, retained) for s in priority),
         "rule_translated_priority": sum(
-            bool(native_instance.fullmatch(s)) for s in priority
+            bool(native_instance.fullmatch(s)) or
+            translate_numbered(s, numbered_rules) is not None
+            for s in priority
         ),
     }
     assert coverage == expected_coverage, "Stale or misleading coverage totals"
@@ -206,11 +228,11 @@ def main():
         assert report == {
             "total": len(texts),
             "translated": sum(
-                s in ui or s in qt or bool(native_instance.fullmatch(s))
+                display_for(s) is not None or s in qt or bool(native_instance.fullmatch(s))
                 for s in texts
             ),
             "retained": sum(
-                s not in ui and s not in qt
+                display_for(s) is None and s not in qt
                 and not native_instance.fullmatch(s)
                 and is_retained(s, retained)
                 for s in texts
@@ -218,7 +240,7 @@ def main():
             "missing": sorted(
                 s
                 for s in texts
-                if s not in ui and s not in qt
+                if display_for(s) is None and s not in qt
                 and not native_instance.fullmatch(s)
                 and not is_retained(s, retained)
             ),
@@ -237,7 +259,7 @@ def main():
     assert frozen["schema"] == "nuke-frozen-display-reuse-v1"
     assert len(frozen["translations"]) == 7862
     assert set(frozen["translations"]) == set(frozen["provenance"])
-    assert all(ui.get(source) == target for source, target in frozen["translations"].items())
+    assert all(display_for(source) == target for source, target in frozen["translations"].items())
     generated = {}
     original_write = dictionary_builder.write
 
