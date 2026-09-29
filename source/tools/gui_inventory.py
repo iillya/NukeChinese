@@ -69,26 +69,51 @@ def record_width(widget, source, available, kind):
     if not width_audit or not isinstance(source, str) or len(source) > 250:
         return
     target = translations.get(source)
+    if not target and source.startswith("<b>"):
+        body = source[3:]
+        if "<" not in body and ">" not in body and body in translations:
+            target = "<b>" + translations[body]
     if not target or target == source:
         return
-    if source.startswith("<"):
-        source_doc, target_doc = QtGui.QTextDocument(), QtGui.QTextDocument()
-        source_doc.setHtml(source)
+    if isinstance(widget, QtWidgets.QLabel) and (widget.wordWrap() or "\n" in source):
+        return  # A wrapped paragraph needs height review, not single-line width.
+    rich = (source.startswith("<") or
+            (isinstance(widget, QtWidgets.QLabel) and
+             widget.textFormat() == QtCore.Qt.RichText) or
+            (widget.metaObject().className() == "KnobScriptButton" and
+             "<i>" in source and "</i>" in source))
+    if rich:
+        target_doc = QtGui.QTextDocument()
+        target_doc.setDocumentMargin(0)
+        target_doc.setDefaultFont(widget.font())
         target_doc.setHtml(target)
-        source = source_doc.toPlainText()
-        target = target_doc.toPlainText()
-    fm = widget.fontMetrics()
-    required = fm.horizontalAdvance(target)
+        required = int(target_doc.idealWidth() + 0.999)
+    else:
+        required = widget.fontMetrics().horizontalAdvance(target)
     if required <= available:
         return
-    key = (owned_node.Class() if owned_node else "base", kind,
-           widget.metaObject().className(), source, target)
-    if key not in width_rows:
-        width_rows[key] = {"node": key[0], "kind": kind, "class": key[2],
-                           "parent": widget.parentWidget().metaObject().className()
-                           if widget.parentWidget() else "", "source": source,
-                           "translation": target, "available": available,
-                           "required": required, "shortfall": required - available}
+    parent = (widget.parentWidget().metaObject().className()
+              if widget.parentWidget() else "")
+    key = (kind, widget.metaObject().className(), parent, source, target)
+    if key not in width_rows or required - available > width_rows[key]["shortfall"]:
+        width_rows[key] = {"node": owned_node.Class() if owned_node else "base",
+                           "kind": kind, "class": key[1], "parent": parent,
+                           "source": source, "translation": target,
+                           "available": available, "required": required,
+                           "shortfall": required - available}
+
+
+def button_paints_text(widget):
+    if isinstance(widget, QtWidgets.QToolButton) and widget.toolButtonStyle() == QtCore.Qt.ToolButtonIconOnly:
+        return False
+    # Some Nuke icon controls expose their tooltip as text(). A tiny button
+    # that cannot fit even its English caption is not a text-width shortfall.
+    if (widget.metaObject().className() != "KnobScriptButton"
+            and widget.contentsRect().width() <= 36
+            and widget.fontMetrics().horizontalAdvance(widget.text()) >
+                widget.contentsRect().width() + 8):
+        return False
+    return True
 
 
 def capture():
@@ -97,7 +122,7 @@ def capture():
         if width_audit and widget.isVisible():
             if isinstance(widget, QtWidgets.QLabel):
                 record_width(widget, widget.text(), widget.contentsRect().width(), "label")
-            elif isinstance(widget, QtWidgets.QAbstractButton):
+            elif isinstance(widget, QtWidgets.QAbstractButton) and button_paints_text(widget):
                 record_width(widget, widget.text(), widget.contentsRect().width(), "button")
             elif isinstance(widget, QtWidgets.QGroupBox):
                 record_width(widget, widget.title(), widget.contentsRect().width(), "group")
@@ -109,8 +134,9 @@ def capture():
                                  widget.tabRect(index).width() - 16, "tab")
             if isinstance(widget, QtWidgets.QMenuBar):
                 for action in widget.actions():
-                    record_width(widget, action.text(),
-                                 widget.actionGeometry(action).width() - 8, "menu")
+                    geometry = widget.actionGeometry(action)
+                    if action.isVisible() and geometry.width() > 8:
+                        record_width(widget, action.text(), geometry.width() - 8, "menu")
         cls = widget.metaObject().className()
         for prop in ("toolTip", "statusTip", "whatsThis", "windowTitle", "placeholderText"):
             add(widget.property(prop), cls + ":" + prop)
@@ -143,10 +169,37 @@ def require_disposable_session():
         )
 
 
+def capture_panel_tabs():
+    """Visit lazy property pages; Viewer needs showControlPanel explicitly."""
+    app = QtWidgets.QApplication.instance()
+    if owned_node is None:
+        capture()
+        return
+    panels = [widget for widget in app.allWidgets()
+              if widget.metaObject().className() == "NodePanel"
+              and widget.windowTitle() == owned_node.name()]
+    if not panels:
+        capture()
+        return
+    for panel in panels:
+        tab_widgets = panel.findChildren(QtWidgets.QTabWidget)
+        if not tab_widgets:
+            capture()
+        for tabs in tab_widgets:
+            original = tabs.currentIndex()
+            try:
+                for index in range(tabs.count()):
+                    tabs.setCurrentIndex(index)
+                    app.processEvents()
+                    capture()
+            finally:
+                tabs.setCurrentIndex(original)
+
+
 def step():
     global owned_node, finished
     require_disposable_session()
-    capture()
+    capture_panel_tabs()
     if owned_node is not None:
         if owned_node in nuke.allNodes():
             nuke.delete(owned_node)
@@ -160,11 +213,14 @@ def step():
         print("GUI_INVENTORY_COMPLETE", len(words), flush=True)
         if os.environ.get("NUKE_CHINESE_INVENTORY_AUTOCLOSE") == "1":
             require_disposable_session()
-            QtCore.QTimer.singleShot(1000, QtWidgets.QApplication.instance().quit)
+            nuke.root().setModified(False)
+            QtCore.QTimer.singleShot(1000, nuke.scriptExit)
         return
     try:
         node = nuke.createNode(cls, inpanel=True)
         owned_node = node
+        if node.Class() == "Viewer":
+            node.showControlPanel()
         report["nodes"].append(node.Class())
     except Exception as error:
         report["errors"].append([cls, str(error)])

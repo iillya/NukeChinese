@@ -644,9 +644,11 @@ static void recordPaintAudit(const QString& source, const QString& result) {
         !result.isEmpty()) ++g_paintTranslationHits[source];
 #endif
     if (!paintAuditEnabled() || !onGuiThread() || !g_enabled ||
-        source.size() < 3 || source.size() > 256 || containsCjk(source) ||
-        source.contains(QLatin1Char('/')) || source.contains(QLatin1Char('\\')) ||
-        source.contains(QLatin1Char('@'))) return;
+        source.size() < 3 || source.size() > 256 || containsCjk(source)) return;
+    // A reviewed rich caption such as "center <i>f</i>-stop" contains '/',
+    // while paths and knob command identifiers should stay out of this audit.
+    if ((source.contains(QLatin1Char('/')) || source.contains(QLatin1Char('\\')) ||
+         source.contains(QLatin1Char('@'))) && dictionaryExact(source).isEmpty()) return;
     bool hasLetter = false;
     for (QChar c : source) if (c.isLetter()) { hasLetter = true; break; }
     if (!hasLetter) return;
@@ -805,6 +807,23 @@ static QString cachedTranslation(const QString& raw) {
 
 static QString translated(const QString& raw) {
     return g_enabled ? cachedTranslation(raw) : QString();
+}
+
+// Nuke prefixes section headings with an unclosed <b> tag. Keep that display
+// markup while looking up only the exact, reviewed heading text.
+static QString translatedRichLabel(const QString& source) {
+    if (!g_enabled) return {};
+    const QString exact = dictionaryExact(source);
+    if (!exact.isEmpty()) return exact;
+    if (!source.startsWith(QLatin1String("<b>"))) return {};
+    const bool closed = source.endsWith(QLatin1String("</b>"));
+    const QString body = source.mid(3, source.size() - 3 - (closed ? 4 : 0));
+    if (body.isEmpty() || body.contains(QLatin1Char('<')) ||
+        body.contains(QLatin1Char('>'))) return {};
+    const QString display = dictionaryExact(body);
+    return display.isEmpty() ? QString() :
+        QStringLiteral("<b>") + display +
+        (closed ? QStringLiteral("</b>") : QString());
 }
 
 // Nuke caches StickyNote background size across language switches. Reserve
@@ -1111,15 +1130,39 @@ static void syncControlDisplayWidth(QWidget* widget, const QString& source,
         widget->setMaximumWidth(nativeMaximum);
         if (!lifetime) return;
     }
-    const QString display = g_enabled && source.size() >= 2 && source.size() <= 128 &&
-        !source.contains(QLatin1Char('<')) && !source.contains(QLatin1Char('\n'))
-            ? translated(source) : QString();
+    const auto* richLabel = qobject_cast<QLabel*>(widget);
+    // Nuke's TimeWarp script button paints its caption as rich text too.
+    // The generic button path deliberately rejects markup, so reserve its
+    // reviewed display text here without changing QAbstractButton::text().
+    const bool richButton = qobject_cast<QAbstractButton*>(widget) &&
+        QLatin1String(widget->metaObject()->className()) ==
+            QLatin1String("KnobScriptButton") &&
+        source.contains(QLatin1String("<i>")) &&
+        source.contains(QLatin1String("</i>"));
+    const bool richText = (richLabel && richLabel->textFormat() == Qt::RichText) ||
+                          richButton;
+    const QString display = g_enabled && source.size() >= 2 &&
+        source.size() <= (richLabel ? 5000 : 128) &&
+        (richText || !source.contains(QLatin1Char('<'))) &&
+        !source.contains(QLatin1Char('\n')) ?
+            (richText ? translatedRichLabel(source) :
+             source.size() > 128 ? dictionaryExact(source) : translated(source)) : QString();
     const int originalMinimum = existing == g_controlWidths.end() ?
         widget->minimumWidth() : existing->originalMinimum;
     const int originalMaximum = existing == g_controlWidths.end() ?
         widget->maximumWidth() : existing->originalMaximum;
-    const int targetWidth = display.isEmpty() ? 0 :
-        QFontMetrics(widget->font()).horizontalAdvance(display);
+    int targetWidth = 0;
+    if (!display.isEmpty()) {
+        if (richText) {
+            QTextDocument document;
+            document.setDocumentMargin(0);
+            document.setDefaultFont(widget->font());
+            document.setHtml(display);
+            targetWidth = static_cast<int>(std::ceil(document.idealWidth()));
+        } else {
+            targetWidth = QFontMetrics(widget->font()).horizontalAdvance(display);
+        }
+    }
     // Measure against the geometry that preceded our first reservation. A
     // constrained layout can keep reporting its old text field even after we
     // raise minimumWidth(); adding that same deficit to appliedMinimum on
@@ -1511,11 +1554,14 @@ static QString richLabelTranslation(QLabel* label) {
     if (!g_enabled || !label ||
         (!isMessageBoxLabel(label) && label->textFormat() == Qt::PlainText)) return {};
     const QString source = label->text();
-    if ((!isMessageBoxLabel(label) && !source.startsWith(QLatin1Char('<'))) ||
-        !source.contains(QLatin1Char('<')) ||
-        !source.contains(QLatin1Char('>')) ||
+    const bool explicitRichText = label->textFormat() == Qt::RichText;
+    const bool hasMarkup = source.contains(QLatin1Char('<')) &&
+                           source.contains(QLatin1Char('>'));
+    if ((!explicitRichText && !hasMarkup) ||
+        (!explicitRichText && !isMessageBoxLabel(label) &&
+         !source.startsWith(QLatin1Char('<'))) ||
         source.contains(QLatin1String("<a"), Qt::CaseInsensitive)) return {};
-    return dictionaryExact(source);
+    return translatedRichLabel(source);
 }
 
 static void setupRichMessageDocument(QTextDocument& document, QLabel* label,

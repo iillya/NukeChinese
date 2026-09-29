@@ -1,10 +1,16 @@
 # Parameters collected from Nuke's own Knob API.
 3D View = 三维视图
+MonitorOut = 监视器输出
 Input Setup = 输入设置
 Input Process = 输入处理
 Output Setup = 输出设置
 &lt;&lt; &gt;&gt; increment = &lt;&lt; &gt;&gt; 步进
 << >> increment = << >> 步进
+center <i>f</i>-stop = 中心光圈值
+center f-stop = 中心光圈值
+<b>Colorimetry Metadata Options = <b>色度测量元数据选项
+Audio scrubbing output is currently only supported through internal audio output devices, and will not be heard through external monitor out devices. = 音频拖动预览目前仅支持内部音频输出设备，外部监视器输出设备不会播放声音。
+Floating Window = 浮动窗口
 Deep = 深度图像
 deep = 深度图像
 offset1 = 偏移 1

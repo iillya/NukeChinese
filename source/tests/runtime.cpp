@@ -638,7 +638,8 @@ int main(int argc, char** argv) {
           "unreviewed host title stays unchanged");
     for (const QString& text : {QStringLiteral("Curve Editor"), QStringLiteral("Dope Sheet"),
          QStringLiteral("Project Settings"), QStringLiteral("Color Management"),
-         QStringLiteral("Render in Background"), QStringLiteral("Node Graph")})
+         QStringLiteral("Render in Background"), QStringLiteral("Node Graph"),
+         QStringLiteral("MonitorOut")})
         check(containsCjk(translated(text)), "Nuke core panel display text");
     const QString html = QStringLiteral("<a href='https://example.com'>Help</a>");
     const QString htmlZh = QStringLiteral("<a href='https://example.com'>帮助</a>");
@@ -708,6 +709,54 @@ int main(int argc, char** argv) {
     check(groupChinese != groupEnglish && groupLabel.text() == groupSource,
           "ordinary rich QLabel paints Chinese without changing source");
     toggleTranslation();
+    for (const auto& entry : {
+             std::pair<QString, QString>{QStringLiteral("&lt;&lt; &gt;&gt; increment"),
+                                         QStringLiteral("&lt;&lt; &gt;&gt; 步进")},
+             {QStringLiteral("center <i>f</i>-stop"), QStringLiteral("中心光圈值")},
+             {QStringLiteral("<b>Input Setup"), QStringLiteral("<b>输入设置")},
+             {QStringLiteral("<b>Input Process"), QStringLiteral("<b>输入处理")},
+             {QStringLiteral("<b>Output Setup"), QStringLiteral("<b>输出设置")}}) {
+        QLabel richCaption(entry.first);
+        richCaption.setTextFormat(Qt::RichText);
+        richCaption.resize(180, 28);
+        auto renderCaption = [&] {
+            QImage image(richCaption.size(), QImage::Format_ARGB32_Premultiplied);
+            image.fill(Qt::transparent);
+            richCaption.render(&image);
+            return image;
+        };
+        const QString display = richLabelTranslation(&richCaption);
+        const QImage chinese = renderCaption();
+        toggleTranslation();
+        const QImage english = renderCaption();
+        toggleTranslation();
+        check(display == entry.second && chinese != english &&
+              richCaption.text() == entry.first,
+              "Nuke explicit-rich knob caption paints Chinese and retains source");
+    }
+    g_translations["Short"] = QStringLiteral("这是一段较长的中文控件标题").toUtf8().toStdString();
+    QWidget captionParent;
+    QLabel wideCaption(QStringLiteral("<b>Short"), &captionParent);
+    wideCaption.setTextFormat(Qt::RichText);
+    wideCaption.resize(40, 24);
+    syncLabelDisplayWidth(&wideCaption);
+    check(wideCaption.minimumWidth() > 40 &&
+          wideCaption.text() == QStringLiteral("<b>Short"),
+          "Nuke rich knob caption reserves measured Chinese width without source mutation");
+    g_translations.erase("Short");
+    const QString proseSource = QStringLiteral(
+        "Click the above check mark if you want the operator to read your mind "
+        "and do the comp automatically. Uncheck, if you prefer manual labor.");
+    const QString proseDisplay = dictionaryExact(proseSource);
+    QWidget proseParent;
+    QLabel proseLabel(proseSource, &proseParent);
+    const int proseTargetWidth = proseLabel.fontMetrics().horizontalAdvance(proseDisplay);
+    proseLabel.resize(qMax(20, proseTargetWidth - 3), 28);
+    syncLabelDisplayWidth(&proseLabel);
+    check(proseSource.size() > 128 && !proseDisplay.isEmpty() &&
+          proseLabel.minimumWidth() >= proseTargetWidth + 2 &&
+          proseLabel.text() == proseSource,
+          "long reviewed node caption reserves Chinese width without mutating the label");
     HostPaintLabel hostLabel(QStringLiteral("Node Graph"));
     hostLabel.resize(220, 48);
     QImage hostPixels(hostLabel.size(), QImage::Format_ARGB32_Premultiplied);
