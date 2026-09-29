@@ -826,6 +826,20 @@ static QString translatedRichLabel(const QString& source) {
         (closed ? QStringLiteral("</b>") : QString());
 }
 
+// Nuke uses a QLabel subclass for a few rich preference and node notices.
+// Their reviewed HTML can be painted without touching the host's text value;
+// other subclasses may draw extra content and remain under native painting.
+static bool isReviewedRichTextWidget(const QLabel* label) {
+    if (!label || label->textFormat() == Qt::PlainText ||
+        QLatin1String(label->metaObject()->className()) !=
+            QLatin1String("TextWidget")) return false;
+    const QString source = label->text();
+    return source.startsWith(QLatin1Char('<')) &&
+        source.contains(QLatin1Char('>')) &&
+        !source.contains(QLatin1String("<a"), Qt::CaseInsensitive) &&
+        !dictionaryExact(source).isEmpty();
+}
+
 // Nuke caches StickyNote background size across language switches. Reserve
 // both languages for reviewed complete annotations; ordinary control sizes and
 // every line's horizontal advance continue to follow the displayed language.
@@ -1083,6 +1097,104 @@ struct ControlWidthState {
 };
 static QHash<QWidget*, ControlWidthState> g_controlWidths;
 
+struct RichTextHeightState {
+    int originalMinimum = 0;
+    int originalMaximum = QWIDGETSIZE_MAX;
+    int appliedMinimum = 0;
+    int appliedMaximum = QWIDGETSIZE_MAX;
+    int originalHeight = 0;
+    int originalAvailable = 0;
+    QString source;
+};
+static QHash<QWidget*, RichTextHeightState> g_richTextHeights;
+
+static void syncRichDisplayHeight(QLabel* label, const QString& display) {
+    if (!label || !label->parentWidget()) return;
+    static QSet<QLabel*> sizing;
+    if (sizing.contains(label)) return;
+    sizing.insert(label);
+    struct SizingGuard {
+        QSet<QLabel*>& active;
+        QLabel* label;
+        ~SizingGuard() { active.remove(label); }
+    } guard{sizing, label};
+    QPointer<QLabel> lifetime(label);
+    const QString source = label->text();
+    auto existing = g_richTextHeights.find(label);
+    if (existing != g_richTextHeights.end() &&
+        (existing->source != source ||
+         label->minimumHeight() != existing->appliedMinimum ||
+         label->maximumHeight() != existing->appliedMaximum || display.isEmpty())) {
+        const RichTextHeightState old = *existing;
+        g_richTextHeights.erase(existing);
+        existing = g_richTextHeights.end();
+        if (label->minimumHeight() == old.appliedMinimum)
+            label->setMinimumHeight(qMin(old.originalMinimum, label->maximumHeight()));
+        if (!lifetime) return;
+        if (label->maximumHeight() == old.appliedMaximum)
+            label->setMaximumHeight(qMax(old.originalMaximum, label->minimumHeight()));
+        if (!lifetime) return;
+        label->updateGeometry();
+    }
+    if (display.isEmpty()) return;
+    const int margin = label->margin();
+    const int available = qMax(0, label->contentsRect().height() - 2 * margin);
+    const int textWidth = qMax(1, label->contentsRect().width() - 2 * margin);
+    QTextDocument document;
+    document.setDocumentMargin(0);
+    document.setDefaultFont(label->font());
+    document.setHtml(display);
+    document.setTextWidth(textWidth);
+    const int baseHeight = existing == g_richTextHeights.end() ?
+        label->height() : existing->originalHeight;
+    const int baseAvailable = existing == g_richTextHeights.end() ?
+        available : existing->originalAvailable;
+    const int shortfall = qMax(0, static_cast<int>(std::ceil(document.size().height())) -
+                               baseAvailable);
+    const int originalMinimum = existing == g_richTextHeights.end() ?
+        label->minimumHeight() : existing->originalMinimum;
+    const int originalMaximum = existing == g_richTextHeights.end() ?
+        label->maximumHeight() : existing->originalMaximum;
+    const int required = shortfall ? baseHeight + shortfall : originalMinimum;
+    if (required <= originalMinimum) {
+        if (existing != g_richTextHeights.end()) {
+            const RichTextHeightState old = *existing;
+            g_richTextHeights.erase(existing);
+            if (label->minimumHeight() == old.appliedMinimum)
+                label->setMinimumHeight(old.originalMinimum);
+            if (!lifetime) return;
+            if (label->maximumHeight() == old.appliedMaximum)
+                label->setMaximumHeight(old.originalMaximum);
+            if (!lifetime) return;
+            label->updateGeometry();
+        }
+        return;
+    }
+    const int requiredMaximum = qMax(originalMaximum, required);
+    if (existing == g_richTextHeights.end()) {
+        g_richTextHeights.insert(label, {originalMinimum, originalMaximum,
+            required, requiredMaximum, baseHeight, baseAvailable, source});
+        trackWidthLifetime(label);
+    } else {
+        existing->appliedMinimum = required;
+        existing->appliedMaximum = requiredMaximum;
+    }
+    if (label->maximumHeight() < requiredMaximum) label->setMaximumHeight(requiredMaximum);
+    if (!lifetime) return;
+    if (label->minimumHeight() != required) label->setMinimumHeight(required);
+    if (!lifetime) return;
+    if (label->maximumHeight() > requiredMaximum) label->setMaximumHeight(requiredMaximum);
+    if (!lifetime) return;
+    label->updateGeometry();
+}
+
+static void syncRichTextWidgetHeight(QLabel* label) {
+    if (!label) return;
+    const QString display = g_enabled && isReviewedRichTextWidget(label) ?
+        translatedRichLabel(label->text()) : QString();
+    syncRichDisplayHeight(label, display);
+}
+
 // All QWidget text controls share this display-only sizing rule: compare the
 // glyph run with the actual text field, reserve the measured shortfall, and
 // restore both host constraints when English is selected or the source changes.
@@ -1139,7 +1251,8 @@ static void syncControlDisplayWidth(QWidget* widget, const QString& source,
             QLatin1String("KnobScriptButton") &&
         source.contains(QLatin1String("<i>")) &&
         source.contains(QLatin1String("</i>"));
-    const bool richText = (richLabel && richLabel->textFormat() == Qt::RichText) ||
+    const bool richText = (richLabel && (richLabel->textFormat() == Qt::RichText ||
+                          isReviewedRichTextWidget(richLabel))) ||
                           richButton;
     const QString display = g_enabled && source.size() >= 2 &&
         source.size() <= (richLabel ? 5000 : 128) &&
@@ -1222,7 +1335,9 @@ static void syncControlDisplayWidth(QWidget* widget, const QString& source,
 
 static void syncLabelDisplayWidth(QLabel* label) {
     if (!label) return;
+    QPointer<QLabel> lifetime(label);
     syncControlDisplayWidth(label, label->text(), label->contentsRect().width());
+    if (lifetime) syncRichTextWidgetHeight(lifetime.data());
 }
 
 static void syncButtonDisplayWidth(QAbstractButton* button) {
@@ -1637,7 +1752,8 @@ static bool paintRichLabel(QLabel* label) {
 // a subclass may draw its own content even without Q_OBJECT. Ordinary
 // selectable labels need QLabel's text control to paint.
 static bool canPaintLabelDirectly(const QLabel* label) {
-    if (!label || typeid(*label) != typeid(QLabel)) return false;
+    if (!label || (typeid(*label) != typeid(QLabel) &&
+                   !isReviewedRichTextWidget(label))) return false;
     if (!label->selectedText().isEmpty()) return false;
     // QMessageBox deliberately makes its stock text label selectable. Keep
     // reviewed message translation while idle, but let QLabel paint the
@@ -2130,6 +2246,7 @@ static void trackWidthLifetime(QWidget* widget) {
         [widget, menu] {
             g_widthRefreshLifetimes.remove(widget);
             g_controlWidths.remove(widget);
+            g_richTextHeights.remove(widget);
             g_comboPopupWidths.remove(widget);
             if (menu) g_menuWidths.remove(menu);
             g_pendingMenuWidthRefreshes.remove(widget);
@@ -2247,6 +2364,13 @@ static void refreshComboPopupWidthNow(QWidget* popup) {
 // minimum width in place. Paint is the next reliable event for those controls;
 // only controls with an active reservation need a source comparison.
 static void refreshReservedControlWidthOnSourceChange(QWidget* widget) {
+    if (g_controlWidths.isEmpty() && g_richTextHeights.isEmpty()) return;
+    const auto height = g_richTextHeights.constFind(widget);
+    if (height != g_richTextHeights.constEnd()) {
+        if (auto* label = qobject_cast<QLabel*>(widget);
+            label && label->text() != height->source)
+            syncRichTextWidgetHeight(label);
+    }
     const auto state = g_controlWidths.constFind(widget);
     if (state == g_controlWidths.constEnd()) return;
     if (auto* label = qobject_cast<QLabel*>(widget)) {

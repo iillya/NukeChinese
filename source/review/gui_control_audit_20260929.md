@@ -4,18 +4,18 @@
 
 | 分类 | 不同原文数 |
 | --- | ---: |
-| 采集到的显示控件文字 | 6,648 |
-| 至少一次实际绘制为中文 | 3,061 |
-| 已有词条但本次绘制记录未观察到 | 2,629 |
+| 采集到的显示控件文字 | 6,636 |
+| 至少一次实际绘制为中文 | 3,063 |
+| 已有词条但本次绘制记录未观察到 | 2,627 |
 | 按清单保留的技术标识 | 644 |
-| 数值、路径、实时状态、快捷键等显示数据 | 286 |
+| 数值、路径、实时状态、快捷键等显示数据 | 274 |
 | 本身已是中文 | 28 |
 | 待审固定文案 | 0 |
 
-两轮绘制记录合计出现 3,887 种原文，已知词条的绘制漏命中次数为 0。词典命中不等于已观察到中文，因此 2,629 项单独列出；这个结果只覆盖本次打开的原生界面，不能推断尚未出现的条件界面或第三方插件。
+三轮绘制记录合计出现 3,889 种原文，已知词条的绘制漏命中次数为 0。词典命中不等于已观察到中文，因此 2,627 项单独列出；这个结果只覆盖本次打开的原生界面，不能推断尚未出现的条件界面或第三方插件。各轮生成的实时状态值可能不同，因此不同批次的原文总数会有小幅变化。
 
-同一批 534 类节点及基础窗口的中文宽度扫描，在排除确实只绘制图标的工具按钮、隐藏菜单项和自动换行段落后，单行控件短缺数为 **0**。Viewer 富文本标签、MonitorOut 分组标题、TimeWarp 的富文本按钮和 MindRead 长标签已通过安装版接口核对。中英文切换时这些控件的实际绘制像素改变，原始 Qt `text()`、Nuke knob 标签及工程修改状态保持不变。
+同一批 534 类节点及基础窗口的中文宽度与已审校富文本高度扫描，在排除确实只绘制图标的工具按钮、隐藏菜单项和自动换行段落后，宽度短缺和富文本高度短缺均为 **0**。Viewer 富文本标签、MonitorOut 分组标题、TimeWarp 的富文本按钮、MindRead 长标签与 GPU 重启提示已通过安装版接口核对。GPU 提示原有 14 像素高，中文需要 15 像素；中文模式扩到 15 像素，切回英文恢复 14 像素。中英文切换时这些控件的实际绘制像素改变，原始 Qt `text()`、Nuke knob 标签及工程修改状态保持不变。
 
-重跑方法：先在独立空白 GUI 会话中设置 `NUKE_CHINESE_INVENTORY=1`、`NUKE_CHINESE_WIDTH_AUDIT=1`，以单独的 `NUKE_PATH` 加载 `source/tools/gui_inventory.py`；再用 `source/tools/audit_gui_controls.py --inventory ... --paint ... --output ...` 合并词库和绘制记录。完整的本机 CSV、JSON、宽度结果和实机探针保存在 `build/extraction/`、`build/production_controls_check4/`、`build/button_width_probe/`、`build/mindread_width_check2/`。自动审计工具会对新增的固定文案保留 `needs_review` 状态，不把词典命中冒充实际绘制。
+重跑方法：先在独立空白 GUI 会话中设置 `NUKE_CHINESE_INVENTORY=1`、`NUKE_CHINESE_WIDTH_AUDIT=1`，以单独的 `NUKE_PATH` 加载 `source/tools/gui_inventory.py`；再用 `source/tools/audit_gui_controls.py --inventory ... --paint ... --output ...` 合并词库和绘制记录。完整的本机 CSV、JSON、宽高结果和实机探针保存在 `build/extraction/`、`build/production_controls_check4/`、`build/button_width_probe/`、`build/mindread_width_check2/`、`build/gpu_text_probe/`。自动审计工具会对新增的固定文案保留 `needs_review` 状态，不把词典命中冒充实际绘制。
 
-构建同时通过 Qt 5.15.2 与 6.5.3 ABI 检查及运行时回归；Nuke 15/16 宿主尚未安装，本次实机结果限于 Nuke 17.1v2。
+构建同时通过 Qt 5.15.2 与 6.5.3 ABI 检查及运行时回归；普通版、NukeX、Nuke Studio 的 GPU 提示均经 Nuke 17.1v2 实机接口验证。Nuke 15/16 宿主尚未安装。

@@ -37,6 +37,7 @@ if width_audit:
 translations = (json.loads((root / "source/translations/dictionary_ui_zh.json").read_text(encoding="utf-8"))
                 ["translations"] if width_audit else {})
 width_rows = {}
+height_rows = {}
 owned_node = None
 finished = False
 classes = iter(
@@ -61,6 +62,10 @@ def save():
     if width_audit:
         (work / "gui_width_audit.json").write_text(
             json.dumps({"rows": list(width_rows.values()), "count": len(width_rows)},
+                       ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        (work / "gui_height_audit.json").write_text(
+            json.dumps({"rows": list(height_rows.values()), "count": len(height_rows)},
                        ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
 
@@ -116,12 +121,44 @@ def button_paints_text(widget):
     return True
 
 
+def record_rich_height(label):
+    source = label.text()
+    if (not width_audit or not source or len(source) > 5000 or
+            not (source.startswith("<") or label.textFormat() == QtCore.Qt.RichText)):
+        return
+    target = translations.get(source)
+    if not target and source.startswith("<b>"):
+        body = source[3:]
+        if "<" not in body and ">" not in body:
+            target = "<b>" + translations[body] if body in translations else None
+    if not target or target == source:
+        return
+    document = QtGui.QTextDocument()
+    document.setDocumentMargin(0)
+    document.setDefaultFont(label.font())
+    document.setHtml(target)
+    document.setTextWidth(max(1, label.contentsRect().width() - 2 * label.margin()))
+    required = int(document.size().height() + 0.999)
+    available = max(0, label.contentsRect().height() - 2 * label.margin())
+    if required <= available:
+        return
+    key = (label.metaObject().className(), source)
+    if key not in height_rows or required - available > height_rows[key]["shortfall"]:
+        height_rows[key] = {
+            "node": owned_node.Class() if owned_node else "base",
+            "class": key[0], "source": source, "translation": target,
+            "available": available, "required": required,
+            "shortfall": required - available,
+        }
+
+
 def capture():
     app = QtWidgets.QApplication.instance()
     for widget in app.allWidgets():
         if width_audit and widget.isVisible():
             if isinstance(widget, QtWidgets.QLabel):
                 record_width(widget, widget.text(), widget.contentsRect().width(), "label")
+                record_rich_height(widget)
             elif isinstance(widget, QtWidgets.QAbstractButton) and button_paints_text(widget):
                 record_width(widget, widget.text(), widget.contentsRect().width(), "button")
             elif isinstance(widget, QtWidgets.QGroupBox):

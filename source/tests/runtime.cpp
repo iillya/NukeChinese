@@ -715,7 +715,15 @@ int main(int argc, char** argv) {
              {QStringLiteral("center <i>f</i>-stop"), QStringLiteral("中心光圈值")},
              {QStringLiteral("<b>Input Setup"), QStringLiteral("<b>输入设置")},
              {QStringLiteral("<b>Input Process"), QStringLiteral("<b>输入处理")},
-             {QStringLiteral("<b>Output Setup"), QStringLiteral("<b>输出设置")}}) {
+             {QStringLiteral("<b>Output Setup"), QStringLiteral("<b>输出设置")},
+             {QStringLiteral("<i>Changing the selected GPU device requires a restart to take effect</i>"),
+              QStringLiteral("<i>更改所选 GPU 设备后须重启才能生效。</i>")},
+             {QStringLiteral("<span style=\"color: #ffba63\">Non-uniform scaling or skew is invalid for SDFs</span>"),
+              QStringLiteral("<span style=\"color: #ffba63\">有符号距离场不支持非均匀缩放或倾斜</span>")},
+             {QStringLiteral("<i>Ctrl+Alt+Left Mouse Drag in Viewer</i>"),
+              QStringLiteral("<i>在查看器中 Ctrl+Alt+鼠标左键拖动</i>")},
+             {QStringLiteral("<p>This ViewerProcess is a pass-through, it has no effect on the image."),
+              QStringLiteral("<p>此 ViewerProcess 直接传递图像，不产生影响。")}}) {
         QLabel richCaption(entry.first);
         richCaption.setTextFormat(Qt::RichText);
         richCaption.resize(180, 28);
@@ -743,6 +751,30 @@ int main(int argc, char** argv) {
     check(wideCaption.minimumWidth() > 40 &&
           wideCaption.text() == QStringLiteral("<b>Short"),
           "Nuke rich knob caption reserves measured Chinese width without source mutation");
+    QLabel richHeightCaption(QStringLiteral("<i>Height Probe</i>"), &captionParent);
+    richHeightCaption.setTextFormat(Qt::RichText);
+    richHeightCaption.setFixedHeight(10);
+    richHeightCaption.resize(240, 10);
+    const QString heightDisplay = QStringLiteral("<i>中文高度测试</i>");
+    QTextDocument heightDocument;
+    heightDocument.setDocumentMargin(0);
+    heightDocument.setDefaultFont(richHeightCaption.font());
+    heightDocument.setHtml(heightDisplay);
+    heightDocument.setTextWidth(richHeightCaption.contentsRect().width());
+    const int heightRequired = static_cast<int>(std::ceil(heightDocument.size().height()));
+    syncRichDisplayHeight(&richHeightCaption, heightDisplay);
+    const int firstHeight = richHeightCaption.minimumHeight();
+    for (int i = 0; i < 8; ++i)
+        syncRichDisplayHeight(&richHeightCaption, heightDisplay);
+    check(firstHeight >= heightRequired &&
+          richHeightCaption.minimumHeight() == firstHeight &&
+          richHeightCaption.text() == QStringLiteral("<i>Height Probe</i>"),
+          "reviewed rich caption height follows Chinese glyphs without accumulation");
+    syncRichDisplayHeight(&richHeightCaption, {});
+    check(richHeightCaption.minimumHeight() == 10 &&
+          richHeightCaption.maximumHeight() == 10 &&
+          richHeightCaption.text() == QStringLiteral("<i>Height Probe</i>"),
+          "English rich caption restores host height and source");
     g_translations.erase("Short");
     const QString proseSource = QStringLiteral(
         "Click the above check mark if you want the operator to read your mind "
