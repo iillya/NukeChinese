@@ -96,6 +96,9 @@
 #include <QtGui/QColor>
 #include <QtGui/QFontMetrics>
 #include "viewer_warning_layout.h"
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+#include "viewer_warning_gl.h"
+#endif
 #include <QtGui/QTextDocument>
 #include <QtGui/QTextOption>
 #include <QtGui/QKeyEvent>
@@ -317,7 +320,9 @@ static std::wstring SelfDirW() {
     return L"";
 }
 
+static void clearViewerWarningMasks();
 static void loadDictionaries() {
+    clearViewerWarningMasks();
     g_translations.clear();
     g_matching.clear();
     g_templates.clear();
@@ -1608,6 +1613,7 @@ static void toggleTranslation() {
     if (switching) return;
     QScopedValueRollback<bool> toggleGuard(switching, true);
     g_enabled = !g_enabled;
+    clearViewerWarningMasks();
     syncOfficialQtTranslator(qobject_cast<QApplication*>(QCoreApplication::instance()));
     const auto widgets = guardedObjects(QApplication::allWidgets());
     if (g_enabled) applyTranslations(widgets);
@@ -2553,6 +2559,67 @@ private:
     QPainter* painter_;
 };
 
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+static thread_local NukeViewerWarningUpload::GlMasks g_viewerWarningMasks;
+static NukeViewerWarningUpload::GlMasks::Upload g_viewerTexImage = nullptr;
+static NukeViewerWarningUpload::GlMasks::Draw g_viewerDrawArrays = nullptr;
+#ifdef NUKE_LOCALIZER_PROBE_BUILD
+static int g_viewerUploadPatchCount = 0;
+static int g_viewerGuardDrawCount = 0;
+static int g_viewerMasksRemembered = 0;
+#endif
+
+static QWindow* currentViewerWarningSurface() {
+    if (!onGuiThread() || !g_enabled) return nullptr;
+    auto* context = QOpenGLContext::currentContext();
+    auto* surface = context ? dynamic_cast<QWindow*>(context->surface()) : nullptr;
+    if (!surface || !surface->isVisible() ||
+        qstrcmp(surface->metaObject()->className(), "Foundry::UI::GLWindow") != 0) return nullptr;
+    const QRect bounds(surface->mapToGlobal(QPoint()), surface->size());
+    for (QWidget* widget : QApplication::allWidgets())
+        if (widget->isVisible() && widget->inherits("Viewer_Window") &&
+            QRect(widget->mapToGlobal(QPoint()), widget->size()).contains(bounds)) return surface;
+    return nullptr;
+}
+
+static void APIENTRY hookedViewerTexImage(GLenum target, GLint level, GLint internal,
+    GLsizei width, GLsizei height, GLint border, GLenum format, GLenum type, const void* bytes) {
+    try {
+        if (onGuiThread() && g_viewerWarningMasks.hasWork(GetTickCount64())) {
+            if (QWindow* surface = currentViewerWarningSurface())
+                g_viewerWarningMasks.uploaded(QOpenGLContext::currentContext(), surface, target, level,
+                    internal, width, height, border, format, type, bytes, GetTickCount64());
+            else g_viewerWarningMasks.clear();
+        }
+    } catch (...) { g_viewerWarningMasks.clear(); }
+    if (g_viewerTexImage) g_viewerTexImage(target, level, internal, width, height, border, format, type, bytes);
+}
+
+static void APIENTRY hookedViewerDrawArrays(GLenum mode, GLint first, GLsizei count) {
+    bool drawIssued = false;
+    try {
+        if (onGuiThread() && g_viewerWarningMasks.hasWork(GetTickCount64()) && g_viewerWarningMasks.hasTextures()) {
+            if (QWindow* surface = currentViewerWarningSurface()) {
+                if (g_viewerWarningMasks.draw(QOpenGLContext::currentContext(), surface, mode, first, count,
+                    GetTickCount64(), g_viewerTexImage, g_viewerDrawArrays, drawIssued)) {
+#ifdef NUKE_LOCALIZER_PROBE_BUILD
+                    ++g_viewerGuardDrawCount;
+#endif
+                    return;
+                }
+            } else g_viewerWarningMasks.clear();
+        }
+    } catch (...) { g_viewerWarningMasks.clear(); }
+    if (!drawIssued && g_viewerDrawArrays) g_viewerDrawArrays(mode, first, count);
+}
+#endif
+
+static void clearViewerWarningMasks() {
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+    g_viewerWarningMasks.clear();
+#endif
+}
+
 #ifdef NUKE_LOCALIZER_PROBE_BUILD
 struct PaintDeviceProbeEntry {
     QString source;
@@ -2692,8 +2759,15 @@ static void savePaintDeviceProbe() {
             metricCalls.append(QJsonObject{{"operation", it.key().left(separator)},
                 {"source", it.key().mid(separator + 1)}, {"count", it.value()}});
         }
-        output.write(QJsonDocument(QJsonObject{{"rows", rows},
-            {"dag_points", dagPoints}, {"metrics_calls", metricCalls}}).toJson());
+        QJsonObject report{{"rows", rows}, {"dag_points", dagPoints}, {"metrics_calls", metricCalls}};
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+        report.insert("viewer_upload_iat_slots", g_viewerUploadPatchCount);
+        report.insert("viewer_guard_draws", g_viewerGuardDrawCount);
+        report.insert("viewer_masks_remembered", g_viewerMasksRemembered);
+        report.insert("viewer_upload_stage", g_viewerWarningMasks.uploadStage);
+        report.insert("viewer_draw_stage", g_viewerWarningMasks.drawStage);
+#endif
+        output.write(QJsonDocument(report).toJson());
         output.commit();
     }
 }
@@ -2961,6 +3035,24 @@ static void hookedDrawXY(QPainter* p, int x, int y, const QString& t) {
     const QPoint position = warningFont.fitPoint(QPoint(x, y), tr.isEmpty() ? t : tr);
     if (isDisplayPainter(p, t)) recordPaintAudit(t, tr);
     if (g_drawXY) g_drawXY(p, position.x(), position.y(), tr.isEmpty() ? t : tr);
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+    if (g_enabled && (g_viewerOverlaySources.contains(t) || g_viewerOverlayTranslations.contains(t)) &&
+        isViewerWarningImagePainter(p)) {
+        auto* context = QOpenGLContext::currentContext();
+        auto* surface = dynamic_cast<QWindow*>(context->surface());
+        try {
+            if (surface && std::abs(surface->devicePixelRatio() - 1.5) < 0.001) {
+                const bool remembered = g_viewerWarningMasks.pending.remember(context, surface,
+                    *static_cast<const QImage*>(p->device()), GetTickCount64());
+#ifdef NUKE_LOCALIZER_PROBE_BUILD
+                if (remembered) ++g_viewerMasksRemembered;
+#else
+                (void)remembered;
+#endif
+            }
+        } catch (...) { g_viewerWarningMasks.clear(); }
+    }
+#endif
 }
 static void hookedDrawXYWH(QPainter* p, int x, int y, int w, int h, int f, const QString& t, QRect* br) {
     PluginLabelPen color(p, t);
@@ -2997,7 +3089,8 @@ private:
 // The original address comparison remains atomic, so another patcher cannot
 // make us overwrite an import that changed during inspection.
 static void patchModuleImports(HMODULE module, size_t imageSize,
-                               const std::unordered_map<void*, void*>& replacements) {
+                               const std::unordered_map<void*, void*>& replacements,
+                               bool viewerImports = false) {
     if (!module || imageSize < sizeof(IMAGE_DOS_HEADER)) return;
     auto* base = reinterpret_cast<unsigned char*>(module);
     const auto inImage = [imageSize](size_t rva, size_t size) {
@@ -3025,7 +3118,9 @@ static void patchModuleImports(HMODULE module, size_t imageSize,
         // Every target in this layer belongs to QtGui. Skip unrelated import
         // tables before walking thousands of OS/plugin functions on each Show
         // batch.
-        if (!moduleName || _stricmp(moduleName, kGuiImportModule) != 0)
+        const bool qtImports = moduleName && _stricmp(moduleName, kGuiImportModule) == 0;
+        const bool glImports = viewerImports && moduleName && _stricmp(moduleName, "OPENGL32.dll") == 0;
+        if (!qtImports && !glImports)
             continue;
         if (!desc->FirstThunk || !inImage(desc->FirstThunk, sizeof(IMAGE_THUNK_DATA))) continue;
         auto* thunk = reinterpret_cast<IMAGE_THUNK_DATA*>(base + desc->FirstThunk);
@@ -3034,12 +3129,25 @@ static void patchModuleImports(HMODULE module, size_t imageSize,
             void** slot = reinterpret_cast<void**>(&thunk[i].u1.Function);
             void* original = *slot;
             void* replacement = nullptr;
-            const auto found = replacements.find(original);
-            if (found != replacements.end()) replacement = found->second;
+            if (qtImports) {
+                const auto found = replacements.find(original);
+                if (found != replacements.end()) replacement = found->second;
+            }
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+            if (glImports && original == reinterpret_cast<void*>(g_viewerTexImage))
+                replacement = reinterpret_cast<void*>(&hookedViewerTexImage);
+            if (glImports && original == reinterpret_cast<void*>(g_viewerDrawArrays))
+                replacement = reinterpret_cast<void*>(&hookedViewerDrawArrays);
+#endif
             if (!replacement) continue;
             DWORD old = 0;
             if (!VirtualProtect(slot, sizeof(void*), PAGE_READWRITE, &old)) continue;
-            InterlockedCompareExchangePointer(reinterpret_cast<PVOID volatile*>(slot), replacement, original);
+            void* replaced = InterlockedCompareExchangePointer(reinterpret_cast<PVOID volatile*>(slot), replacement, original);
+#if defined(NUKE_LOCALIZER_PROBE_BUILD) && QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+            if (glImports && replaced == original) ++g_viewerUploadPatchCount;
+#else
+            (void)replaced;
+#endif
             DWORD ignored = 0;
             VirtualProtect(slot, sizeof(void*), old, &ignored);
         }
@@ -3088,6 +3196,14 @@ static bool isFontMetricsDisplayModule(const MODULEENTRY32W& module) {
 static void patchLoadedModuleImports(bool forceFullScan) {
     struct Symbol { void* original; void* replacement; };
     std::unordered_map<void*, void*> replacements;
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+    if (!g_viewerTexImage) {
+        if (HMODULE gl = GetModuleHandleW(L"opengl32.dll")) {
+            g_viewerTexImage = reinterpret_cast<NukeViewerWarningUpload::GlMasks::Upload>(GetProcAddress(gl, "glTexImage2D"));
+            g_viewerDrawArrays = reinterpret_cast<NukeViewerWarningUpload::GlMasks::Draw>(GetProcAddress(gl, "glDrawArrays"));
+        }
+    }
+#endif
     replacements.reserve(8);
     if (g_hooksInstalled) {
         const Symbol symbols[] = {
@@ -3133,7 +3249,8 @@ static void patchLoadedModuleImports(bool forceFullScan) {
             LoadedModuleReference reference(module.modBaseAddr);
             if (auto handle = reference.get()) {
                 patchModuleImports(handle, module.modBaseSize,
-                    isFontMetricsDisplayModule(module) ? uiReplacements : replacements);
+                    isFontMetricsDisplayModule(module) ? uiReplacements : replacements,
+                    _wcsicmp(module.szModule, L"UI.dll") == 0);
 #ifdef NUKE_LOCALIZER_MODULE_CACHE_TEST
                 ++g_moduleImportScanCount;
 #endif
