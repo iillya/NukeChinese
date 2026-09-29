@@ -184,6 +184,7 @@ static QHash<QString, QString> g_nodeCaptionOperations;
 static QHash<QString, QString> g_nodeCaptionStates;
 static QSet<QString> g_cachedNoteSizeSources;
 static QSet<QString> g_viewerOverlaySources;
+static QSet<QString> g_viewerOverlayTranslations;
 // Lower-cased dictionary keys sorted for O(log N) elided-text lookups.
 static std::vector<std::pair<std::string, std::string>> g_sortedKeys;     // lowercased -> original
 // Cache complete results, including misses, in Qt's native string format.
@@ -325,6 +326,7 @@ static void loadDictionaries() {
     g_nodeCaptionStates.clear();
     g_cachedNoteSizeSources.clear();
     g_viewerOverlaySources.clear();
+    g_viewerOverlayTranslations.clear();
     g_sortedKeys.clear();
     // Loading is a startup/idle operation, never concurrent with lookups.
     // Invalidate every thread's cache lazily, including when the folder is gone.
@@ -399,6 +401,11 @@ static void loadDictionaries() {
         if (found != g_translations.end())
             g_nodeCaptionStates.insert(QString::fromUtf8(source),
                 QString::fromUtf8(found->second.c_str()));
+    }
+    for (const QString& source : g_viewerOverlaySources) {
+        const auto found = g_translations.find(source.toUtf8().toStdString());
+        if (found != g_translations.end())
+            g_viewerOverlayTranslations.insert(QString::fromUtf8(found->second.c_str()));
     }
     // Build the sorted, lower-cased key table for O(log N) elided-text lookups.
     g_sortedKeys.reserve(g_translations.size());
@@ -2467,9 +2474,8 @@ static bool isUiPainter(const QPainter* painter) {
 // painting its visible GL surface. Admit reviewed messages only when
 // the current GL window lies inside a visible Viewer panel. General QImages
 // remain untouched, including rendered frames and exported pixels.
-static bool isViewerWarningPainter(const QPainter* painter, const QString& source) {
-    if (!g_viewerOverlaySources.contains(source) ||
-        !onGuiThread() || !painter || !painter->isActive() ||
+static bool isViewerWarningImagePainter(const QPainter* painter) {
+    if (!onGuiThread() || !painter || !painter->isActive() ||
         !dynamic_cast<const QImage*>(painter->device())) return false;
     const QOpenGLContext* context = QOpenGLContext::currentContext();
     const QWindow* surface = context ? dynamic_cast<const QWindow*>(context->surface()) : nullptr;
@@ -2484,6 +2490,10 @@ static bool isViewerWarningPainter(const QPainter* painter, const QString& sourc
     return false;
 }
 
+static bool isViewerWarningPainter(const QPainter* painter, const QString& source) {
+    return g_viewerOverlaySources.contains(source) && isViewerWarningImagePainter(painter);
+}
+
 static bool isDisplayPainter(const QPainter* painter, const QString& source) {
     return isUiPainter(painter) || isViewerWarningPainter(painter, source);
 }
@@ -2491,14 +2501,16 @@ static bool isDisplayPainter(const QPainter* painter, const QString& source) {
 // Furnace Viewer warnings can be painted either into a temporary QImage or
 // directly onto a visible UI paint device. Both paths need a CJK-capable font:
 // the host's Latin UI font falls back to a tiny bitmap face with missing-looking
-// strokes. translatePaint has already checked the display boundary before this
-// helper sees a nonempty translation; avoid repeating the context-sensitive
-// check here. Save/restore leaves subsequent drawing and data untouched.
+// strokes. QFontMetrics::elidedText can hand an already translated warning to
+// QPainter, so recognize that exact reviewed output on a visible Viewer image
+// too. Save/restore leaves subsequent drawing and data untouched.
 class ViewerWarningFont final {
 public:
     ViewerWarningFont(QPainter* painter, const QString& source, const QString& translation)
-        : painter_(painter && !translation.isEmpty() &&
-                   g_viewerOverlaySources.contains(source) ? painter : nullptr) {
+        : painter_(painter &&
+                   ((!translation.isEmpty() && g_viewerOverlaySources.contains(source)) ||
+                    (g_viewerOverlayTranslations.contains(source) &&
+                     isViewerWarningImagePainter(painter))) ? painter : nullptr) {
         if (!painter_) return;
         painter_->save();
         QFont font = painter_->font();
@@ -2925,7 +2937,7 @@ static void hookedDrawXY(QPainter* p, int x, int y, const QString& t) {
     PluginLabelPen color(p, t);
     QString tr = translatePaint(p, t, "drawXY");
     ViewerWarningFont warningFont(p, t, tr);
-    const QPoint position = warningFont.fitPoint(QPoint(x, y), tr);
+    const QPoint position = warningFont.fitPoint(QPoint(x, y), tr.isEmpty() ? t : tr);
     if (isDisplayPainter(p, t)) recordPaintAudit(t, tr);
     if (g_drawXY) g_drawXY(p, position.x(), position.y(), tr.isEmpty() ? t : tr);
 }

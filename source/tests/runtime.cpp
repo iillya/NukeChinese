@@ -1343,17 +1343,28 @@ int main(int argc, char** argv) {
         image.fill(Qt::transparent);
         QPainter painter(&image);
         painter.setPen(Qt::white);
-        painter.setFont(QFont(QStringLiteral("Microsoft YaHei UI"), 11));
+        painter.setFont(QFont(QStringLiteral("Verdana"), 11));
         painter.setClipRect(QRect(0, 0, image.width(), 5));
         const QRectF originalClip = painter.clipBoundingRect();
-        painter.save();
+        const QString source = QStringLiteral(
+            "The source clip is a static frame, no useful analysis will be possible.");
         const QString warning = QStringLiteral("源片段为静止帧，无法进行有效分析。");
-        const QPoint at = NukeViewerWarningLayout::fit(
-            painter, image, QPoint(0, 1), warning);
-        const QRectF ink = QFontMetricsF(painter.font(), &image)
-            .tightBoundingRect(warning).translated(at);
-        painter.drawText(at, warning);
-        painter.restore();
+        check(g_viewerOverlayTranslations.contains(warning) &&
+              !g_viewerOverlayTranslations.contains(QStringLiteral("用户输入的中文")),
+              "only reviewed Viewer warning translations may receive CJK font adaptation");
+        const bool previous = g_viewerOverlaySources.contains(source);
+        g_viewerOverlaySources.insert(source);
+        QRectF ink;
+        {
+            ViewerWarningFont warningFont(&painter, source, warning);
+            const QPoint at = warningFont.fitPoint(QPoint(0, 1), warning);
+            ink = QFontMetricsF(painter.font(), &image)
+                .tightBoundingRect(warning).translated(at);
+            painter.drawText(at, warning);
+            check(painter.font().family() == QStringLiteral("Microsoft YaHei UI"),
+                  "reviewed Viewer QImage warning uses CJK font");
+        }
+        if (!previous) g_viewerOverlaySources.remove(source);
         int top = image.height(), bottom = -1;
         for (int y = 0; y < image.height(); ++y)
             for (int x = 0; x < image.width(); ++x)
@@ -1364,7 +1375,8 @@ int main(int argc, char** argv) {
         check(ink.left() >= 0 && ink.right() < image.width() &&
               ink.top() >= 0 && ink.bottom() < image.height() &&
               top > 0 && bottom < image.height() - 1 &&
-              painter.clipBoundingRect() == originalClip,
+              painter.clipBoundingRect() == originalClip &&
+              painter.font().family() == QStringLiteral("Verdana"),
               "Viewer warning fits CJK ink inside image and restores host clip");
     }
     auto drawUi = [](const QString& text) {
