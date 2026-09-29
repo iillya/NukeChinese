@@ -186,15 +186,22 @@ def main():
             else:
                 raise AssertionError("Changed reviewed HTML tags were accepted")
             reviewed.write_text(json.dumps({"translations": {}}), encoding="utf-8")
-            terms = root / "source/translations/terms_fixture.txt"
-            terms.write_text("Broken term without delimiter\n", encoding="utf-8")
+            terms = root / "source/translations/reviewed_terms_zh.json"
+            terms.write_text('{"translations": {"Open": "打开", "Open": "开启"}}', encoding="utf-8")
             try:
                 dictionary_builder.reviewed_translations()
             except ValueError as error:
-                assert "Malformed reviewed term" in str(error)
+                assert "Duplicate JSON key" in str(error)
             else:
-                raise AssertionError("Malformed reviewed term was accepted")
-            terms.write_text("Open = 打开\n", encoding="utf-8")
+                raise AssertionError("Duplicate reviewed term was accepted")
+            terms.write_text('{"translations": {"Open": ""}}', encoding="utf-8")
+            try:
+                dictionary_builder.reviewed_translations()
+            except ValueError as error:
+                assert "Invalid reviewed translation" in str(error)
+            else:
+                raise AssertionError("Empty reviewed term was accepted")
+            terms.write_text('{"translations": {"Open": "打开"}}', encoding="utf-8")
             assert dictionary_builder.reviewed_translations() == {"Open": "打开"}
 
         (extraction / "knobs.json").write_text(

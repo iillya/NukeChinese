@@ -83,6 +83,7 @@ def main():
     for name in (
         "resource_pairs_zh.json", "official_documentation_notes_zh.json",
         "official_toolset_notes_zh.json", "live_tooltip_wrappers_zh.json",
+        "reviewed_terms_zh.json",
     ):
         path = DEST.with_name(name)
         earlier_reviews.update(json.loads(path.read_text(encoding="utf-8"))["translations"])

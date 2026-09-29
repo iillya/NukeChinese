@@ -95,6 +95,7 @@ def reviewed_translations():
         ROOT / "source/translations/live_tooltip_wrappers_zh.json",
         ROOT / "source/translations/live_gui_review_zh.json",
         ROOT / "source/translations/furnace_tooltips_zh.json",
+        ROOT / "source/translations/reviewed_terms_zh.json",
     )
     for path in reviewed_paths:
         if not path.is_file():
@@ -104,17 +105,6 @@ def reviewed_translations():
             raise ValueError(f"Missing reviewed translation map: {path}")
         for source, target in entries.items():
             checked_pair(source, target, path)
-            if source in manual and manual[source] != target:
-                raise ValueError(f"Conflicting reviewed translation: {source!r}")
-            manual[source] = target
-    for path in sorted((ROOT / "source/translations").glob("terms_*.txt")):
-        for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-            if not line.strip() or line.startswith("#"):
-                continue
-            if " = " not in line:
-                raise ValueError(f"Malformed reviewed term in {path}:{number}")
-            source, target = line.split(" = ", 1)
-            checked_pair(source, target, f"{path}:{number}")
             if source in manual and manual[source] != target:
                 raise ValueError(f"Conflicting reviewed translation: {source!r}")
             manual[source] = target
