@@ -318,3 +318,11 @@ Qt 5.15.2 和 Qt 6.5.3 发布构建、Qt 5 烟雾测试、Qt 6 SDK 与 Nuke Qt �
 前一版正式 NukeX 会话对 `F_Align` 的分析调用没有 Python 异常，但未能定位警告字形；上述针对 `elidedText` 与临时 `QImage` 的诊断取代了那次不充分的判断。
 
 最终正式包再次安装到 Nuke 17.1v2，`ChineseLauncher` 中 12 项实际载荷哈希全部与发布清单一致；正式 NukeX 中文启动器的一次性会话实际加载安装目录中的 Hook。`QDialogButtonBox/OK` 随中文→英文→中文切换为“确定”→`OK`→“确定”；`Nuke/Cache` 始终返回 `Cache`，宿主 `nuke.menu("Nuke").menu("Cache")` 查找成功。测试节点及根节点的全部 knob 序列化在切换前后逐项相同，GUI 报告无 Python 异常。探针创建节点使 root.modified 为 true，该值不用于证明用户工程未修改；会话已清理退出。报告：`build/analysis_controls_probe/production_postinstall_toggle/production_toggle.json`。字体图层的像素验证使用同一源代码构建的诊断 DLL；正式 DLL 保持无图像采集代码。
+
+## 2026-09-29 Nuke 代码与工作区复审
+
+逐项审阅运行时 Hook、启动器、安装器、词典生成与审校输入、Qt 5/6 兼容层和回归代码。修复了尺寸同步回调关闭控件后继续使用旧指针的问题：模型读取时销毁下拉面板的 Qt 夹具在未修补的临时副本中复现 `0xC0000005`，修补后事件过滤、布局刷新及弹窗宽度恢复均用弱引用复核存活状态。删去无效的 `QMenuBar` 菜单宽度调用，并避免在布局刷新时对非菜单控件调用菜单宽度函数。终端模式启动器现在等待原版 Nuke 结束并传回其退出码；安装器在文件关联的描述或图标写入后失败时可分别清理安装器自己的值，同时保留用户改写的命令。
+
+Qt 5.15.2、Qt 6.5.3 发布构建和烟雾回归、两版字体度量 ABI、兼容性测试、10 项 Python 单元测试、词典覆盖与文件关联 7 种状态均通过。Qt 生命周期回归在 Qt 6 SDK 离屏平台和 Nuke 17.1v2 自带 Qt 的 Windows 平台通过。与初始提交 `36fdd58` 的 25,191 条 Nuke UI 译文逐项比较，现有 25,325 条中新增 134 条，旧键值删除 0、改变 0。最终正式安装包 SHA-256：`ed11ab574cb47c4f946412b3a7adb6b2313008730bdb5bf497e906480a87387b`；本机 Nuke 17.1v2 安装目录的 12 项载荷与发布清单哈希一致。正式 NukeX 再次通过接口确认加载安装目录 Hook、中文→英文→中文切换、`Nuke/Cache` 原名查找、测试节点与根节点的 knob 序列化不变、无 Python 异常；报告为 `build/analysis_controls_probe/audit_production_final/production_toggle.json`。
+
+仅删除五个可再生、无引用的单文件编译或词库检查副本，共 1,183,146 字节。`source/review` 的审校记录和 `build/extraction` 的词典构建输入仍被代码、测试或人工复核使用，未作为死文件删除。约 984 MiB 的隔离探针缓存属于可再生数据，但递归清理被运行环境的自动审批以 `blocked by policy` 拒绝，未执行。Nuke 15/16 尚无实际宿主，因此其结论限于 Foundry 官方 Qt 版本、静态宿主检查及 Qt 5/6 SDK 回归；第三方动态界面仍不能用词条数量证明完全覆盖。审计还标记了未复现的低风险路径：工厂代理样式的独立离屏绘制、富文本消息框切回英文时已扩张的最小高度，以及非 `drawXY` 的 Viewer 警告绘制重载；本轮未在缺乏对应宿主证据时改动这些显示行为。

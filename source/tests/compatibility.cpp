@@ -41,6 +41,26 @@ bool checkGuiReadiness() {
     return exited;
 }
 
+bool checkOriginalExitStatus() {
+    if (WaitForOriginalExit(nullptr) != 3) return false;
+    const std::wstring executable = ExePath();
+    for (const int expected : {0, 37}) {
+        std::wstring command = L"\"" + executable + L"\" --exit-child " +
+            std::to_wstring(expected) + L" 150";
+        STARTUPINFOW startup{};
+        startup.cb = sizeof(startup);
+        PROCESS_INFORMATION child{};
+        if (!CreateProcessW(executable.c_str(), command.data(), nullptr, nullptr,
+                FALSE, CREATE_NO_WINDOW, nullptr, nullptr, &startup, &child)) return false;
+        const int actual = WaitForOriginalExit(child.hProcess);
+        const bool stopped = WaitForSingleObject(child.hProcess, 0) == WAIT_OBJECT_0;
+        CloseHandle(child.hThread);
+        CloseHandle(child.hProcess);
+        if (!stopped || actual != expected) return false;
+    }
+    return true;
+}
+
 bool checkHostMappings(const std::wstring& image, const std::wstring& directory) {
     if (!CreateDirectoryW(directory.c_str(), nullptr)) return false;
     bool passed = true;
@@ -109,7 +129,10 @@ bool checkQtFamilyFixtures(const std::wstring& version0, const std::wstring& ver
 
 int wmain(int argc, wchar_t** argv) {
     SetErrorMode(SEM_FAILCRITICALERRORS | SEM_NOOPENFILEERRORBOX);
-    if (argc == 2 && wcscmp(argv[1], L"--exit-child") == 0) return 0;
+    if (argc >= 2 && wcscmp(argv[1], L"--exit-child") == 0) {
+        if (argc > 3) Sleep(static_cast<DWORD>(_wtoi(argv[3])));
+        return argc > 2 ? _wtoi(argv[2]) : 0;
+    }
     if (argc != 12) return 2;
     const std::wstring hostRoot(argv[2]);
     if (FindNukeHost(hostRoot + L"\\ChineseLauncher").root != hostRoot ||
@@ -148,6 +171,8 @@ int wmain(int argc, wchar_t** argv) {
          L"--studio --script=tool.py -t"})
         if (IsNonInteractiveInvocation(args)) return 6;
     std::wcout << L"GUI/render/script invocation separation=PASS\n";
+    if (!checkOriginalExitStatus()) return 17;
+    std::wcout << L"terminal invocation waits and preserves original success/failure exit codes=PASS\n";
     const auto localLoadLibrary = GetProcAddress(GetModuleHandleW(L"kernel32.dll"), "LoadLibraryW");
     if (ResolveLoadLibrary(GetCurrentProcessId()) !=
         reinterpret_cast<LPTHREAD_START_ROUTINE>(localLoadLibrary) ||

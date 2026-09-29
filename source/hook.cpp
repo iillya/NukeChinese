@@ -1255,12 +1255,16 @@ static void syncComboPopupWidth(QWidget* popup) {
         if (popup->maximumWidth() != state->appliedMaximum)
             state->originalMaximum = state->appliedMaximum = popup->maximumWidth();
         if (state->view != view) {
-            if (state->view) {
-                state->view->setMinimumWidth(state->originalViewMinimum);
-                state->view->setMaximumWidth(state->originalViewMaximum);
-            }
+            const ComboPopupWidthState original = *state;
             g_comboPopupWidths.erase(state);
             state = g_comboPopupWidths.end();
+            if (original.view) {
+                original.view->setMinimumWidth(original.originalViewMinimum);
+                if (!view || !lifetime) return;
+                if (original.view)
+                    original.view->setMaximumWidth(original.originalViewMaximum);
+                if (!view || !lifetime) return;
+            }
         } else {
             if (view->minimumWidth() != state->appliedViewMinimum)
                 state->originalViewMinimum = state->appliedViewMinimum =
@@ -1276,7 +1280,10 @@ static void syncComboPopupWidth(QWidget* popup) {
             g_comboPopupWidths.erase(state);
             if (original.view) {
                 original.view->setMinimumWidth(original.originalViewMinimum);
-                original.view->setMaximumWidth(original.originalViewMaximum);
+                if (!view || !lifetime) return;
+                if (original.view)
+                    original.view->setMaximumWidth(original.originalViewMaximum);
+                if (!view || !lifetime) return;
             }
             popup->setMinimumWidth(original.originalMinimum);
             if (!lifetime) return;
@@ -1285,9 +1292,10 @@ static void syncComboPopupWidth(QWidget* popup) {
             if (popup->isVisible() && popup->width() > original.originalWidth)
                 popup->resize(qBound(original.originalMinimum,
                     original.originalWidth, original.originalMaximum), popup->height());
-            if (QLayout* layout = popup->layout()) {
+            if (!lifetime) return;
+            if (QPointer<QLayout> layout = popup->layout()) {
                 layout->invalidate();
-                layout->activate();
+                if (layout) layout->activate();
             }
         }
         return;
@@ -1307,6 +1315,7 @@ static void syncComboPopupWidth(QWidget* popup) {
             display.isEmpty() ? source : display));
     }
     if (!safeCombo || !lifetime) return;
+    state = g_comboPopupWidths.find(popup);
     const int nativeMinimum = state == g_comboPopupWidths.end() ?
         popup->minimumWidth() : state->originalMinimum;
     const int nativeMaximum = state == g_comboPopupWidths.end() ?
@@ -1325,6 +1334,7 @@ static void syncComboPopupWidth(QWidget* popup) {
     int required = widestDisplay ? safeCombo->width() : 0;
     const int displayedItemWidth = view->sizeHintForColumn(0);
     if (!view || !lifetime) return;
+    state = g_comboPopupWidths.find(popup);
     const int targetViewport = qMax(widestDisplay, displayedItemWidth);
     const int requiredView = targetViewport + viewFrame;
     required = qMax(required, targetViewport + outerOverhead);
@@ -1351,9 +1361,10 @@ static void syncComboPopupWidth(QWidget* popup) {
         if (!lifetime) return;
         if (popup->isVisible() && popup->width() > nativeCapacity)
             popup->resize(nativeCapacity, popup->height());
-        if (QLayout* layout = popup->layout()) {
+        if (!lifetime) return;
+        if (QPointer<QLayout> layout = popup->layout()) {
             layout->invalidate();
-            layout->activate();
+            if (layout) layout->activate();
         }
         return;
     }
@@ -1386,9 +1397,11 @@ static void syncComboPopupWidth(QWidget* popup) {
         state->appliedViewMaximum = qMax(state->originalViewMaximum, requiredView);
     }
     state = g_comboPopupWidths.find(popup);
-    view->setMaximumWidth(state->appliedViewMaximum);
+    const int appliedViewMaximum = state->appliedViewMaximum;
+    const int appliedViewMinimum = state->appliedViewMinimum;
+    view->setMaximumWidth(appliedViewMaximum);
     if (!view || !lifetime) return;
-    view->setMinimumWidth(state->appliedViewMinimum);
+    view->setMinimumWidth(appliedViewMinimum);
     if (!view || !lifetime) return;
     popup->setMaximumWidth(qMax(nativeMaximum, required));
     if (!lifetime) return;
@@ -1396,9 +1409,10 @@ static void syncComboPopupWidth(QWidget* popup) {
     if (!lifetime) return;
     if (popup->isVisible() && popup->width() < required)
         popup->resize(required, popup->height());
-    if (QLayout* layout = popup->layout()) {
+    if (!lifetime) return;
+    if (QPointer<QLayout> layout = popup->layout()) {
         layout->invalidate();
-        layout->activate();
+        if (layout) layout->activate();
     }
 }
 
@@ -2232,6 +2246,7 @@ public:
         if (!nativeSizeRefresh && (event->type() == QEvent::Show ||
             event->type() == QEvent::Polish || event->type() == QEvent::Resize ||
             event->type() == QEvent::FontChange)) {
+            QPointer<QObject> lifetime(object);
             if (auto* widget = qobject_cast<QWidget*>(object)) {
                 if (isComboPopup(widget)) {
                     if (event->type() == QEvent::Show || event->type() == QEvent::FontChange)
@@ -2239,24 +2254,30 @@ public:
                     else queueComboPopupWidthRefresh(widget);
                 }
             }
+            if (!lifetime) return true;
             if (auto* label = qobject_cast<QLabel*>(object)) syncLabelDisplayWidth(label);
+            if (!lifetime) return true;
             if (auto* button = qobject_cast<QAbstractButton*>(object)) syncButtonDisplayWidth(button);
+            if (!lifetime) return true;
             if (auto* combo = qobject_cast<QComboBox*>(object)) syncComboDisplayWidth(combo);
+            if (!lifetime) return true;
             if (auto* edit = qobject_cast<QLineEdit*>(object)) syncLineEditDisplayWidth(edit);
+            if (!lifetime) return true;
             if (auto* group = qobject_cast<QGroupBox*>(object)) syncGroupBoxDisplayWidth(group);
+            if (!lifetime) return true;
         }
         if (!nativeSizeRefresh && (event->type() == QEvent::Show || event->type() == QEvent::Polish ||
             event->type() == QEvent::ActionAdded || event->type() == QEvent::ActionChanged ||
             event->type() == QEvent::ActionRemoved || event->type() == QEvent::FontChange)) {
             if (auto* menu = qobject_cast<QMenu*>(object)) {
+                QPointer<QMenu> lifetime(menu);
                 if (event->type() == QEvent::Show || event->type() == QEvent::FontChange) {
                     g_pendingMenuWidthRefreshes.remove(menu);
                     syncMenuDisplayWidths(menu);
                 } else {
                     queueMenuWidthRefresh(menu);
                 }
-            } else if (auto* bar = qobject_cast<QMenuBar*>(object)) {
-                syncMenuDisplayWidths(bar);
+                if (!lifetime) return true;
             }
         }
         if (g_enabled && event->type() == QEvent::ToolTip) {
@@ -3202,13 +3223,14 @@ static void refreshLayouts(const WidgetSnapshot& widgets, bool visibleOnly) {
             }
             if (!w) continue;
         }
-        syncMenuDisplayWidths(w.data());
+        if (auto* menu = qobject_cast<QMenu*>(w.data())) syncMenuDisplayWidths(menu);
         syncComboPopupWidth(w.data());
         if (auto* label = qobject_cast<QLabel*>(w.data())) syncLabelDisplayWidth(label);
         if (auto* button = qobject_cast<QAbstractButton*>(w.data())) syncButtonDisplayWidth(button);
         if (auto* combo = qobject_cast<QComboBox*>(w.data())) syncComboDisplayWidth(combo);
         if (auto* edit = qobject_cast<QLineEdit*>(w.data())) syncLineEditDisplayWidth(edit);
         if (auto* group = qobject_cast<QGroupBox*>(w.data())) syncGroupBoxDisplayWidth(group);
+        if (!w) continue;
         if (visibleOnly && !w->isVisible()) continue;
         // Menus have already refreshed their own action geometry above.
         if (qobject_cast<QMenuBar*>(w) || qobject_cast<QMenu*>(w))

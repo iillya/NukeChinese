@@ -112,6 +112,22 @@ private:
     QString action_;
 };
 
+class ClosePanelOnDisplayData final : public QStandardItemModel {
+public:
+    mutable QPointer<QWidget> panel;
+    QVariant data(const QModelIndex& index, int role = Qt::DisplayRole) const override {
+        const QVariant result = QStandardItemModel::data(index, role);
+        // Native FontChange queries finish first. Close during the subsequent
+        // display-width scan, after itemText has obtained its source index.
+        if (role == Qt::DisplayRole && panel && !g_refreshingTextSizeCaches) {
+            QWidget* closing = panel.data();
+            panel.clear();
+            delete closing;
+        }
+        return result;
+    }
+};
+
 class LateHostTranslator final : public QTranslator {
 public:
     bool isEmpty() const override { return false; }
@@ -815,6 +831,32 @@ int main(int argc, char** argv) {
                QStringLiteral("较长的中文标签测试")) &&
            measuredLabel.text() == QStringLiteral("WidthLabel"),
            "label width follows translated glyphs without changing source");
+    for (const bool viaEventFilter : {false, true}) {
+        QWidget parent;
+        parent.resize(320, 100);
+        ClosePanelOnDisplayData model;
+        model.appendRow(new QStandardItem(QStringLiteral("WidthLabel")));
+        QPointer<QComboBox> combo = new QComboBox(&parent);
+        combo->setModel(&model);
+        parent.show();
+        combo->showPopup();
+        QCoreApplication::processEvents();
+        QPointer<QWidget> popup = combo->view()->window();
+        model.panel = combo;
+        // A host model may synchronously close the panel while itemText is
+        // read. The popup scanner already stops; its caller must stop as well.
+        bool consumed = true;
+        if (viaEventFilter) {
+            TranslatorFilter filter;
+            QEvent event(QEvent::Show);
+            consumed = filter.eventFilter(popup.data(), &event);
+        } else {
+            refreshLayouts(WidgetSnapshot{popup.data()}, true);
+        }
+        check(!combo && !popup && consumed, viaEventFilter
+            ? "width lifecycle filter consumes event after receiver deletion"
+            : "visible layout refresh stops after width callback deletes receiver");
+    }
     QLabel repeatedLabel(QStringLiteral("WidthLabel"), &widthParent);
     repeatedLabel.resize(60, 24);
     syncControlDisplayWidth(&repeatedLabel, repeatedLabel.text(), 30);

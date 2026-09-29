@@ -352,7 +352,8 @@ def main() -> None:
             require(file_attributes(launcher.parent) is None,
                     "Uninstaller retained the launcher directory")
 
-    for case in ("absent", "previous", "later_change", "opt_out"):
+    for case in ("absent", "previous", "later_change", "opt_out",
+                 "partial_description", "partial_icon", "custom_command"):
         if case != "absent":
             set_value(EXT, "Existing.NukeProject")
         set_value(EXT, "preserve unrelated value", "FixtureMarker")
@@ -378,6 +379,24 @@ def main() -> None:
             set_value(PROG, "user custom setting", "FixtureMarker")
         if case == "later_change":
             set_value(EXT, "User.Selected.OtherApp")
+        if case in ("partial_description", "partial_icon"):
+            # Reproduce the registry state after registration writes the
+            # description/icon, but before the open-command write succeeds.
+            # RestoreFileAssociation must not depend on that missing command.
+            set_value(EXT, "Existing.NukeProject")
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, command_key, 0,
+                                winreg.KEY_SET_VALUE) as key:
+                winreg.DeleteValue(key, "")
+            winreg.DeleteKey(winreg.HKEY_CURRENT_USER, command_key)
+            winreg.DeleteKey(winreg.HKEY_CURRENT_USER, PROG + r"\shell\open")
+            winreg.DeleteKey(winreg.HKEY_CURRENT_USER, PROG + r"\shell")
+            if case == "partial_description":
+                with winreg.OpenKey(winreg.HKEY_CURRENT_USER, PROG + r"\DefaultIcon", 0,
+                                    winreg.KEY_SET_VALUE) as key:
+                    winreg.DeleteValue(key, "")
+                winreg.DeleteKey(winreg.HKEY_CURRENT_USER, PROG + r"\DefaultIcon")
+        if case == "custom_command":
+            set_value(command_key, '"user-custom-tool.exe" "%1"')
         if case == "opt_out":
             install("")
             require(value(EXT) == "Existing.NukeProject", "Opt-out did not restore association")
@@ -391,7 +410,22 @@ def main() -> None:
         require(value(EXT) == expected, f"Association restoration failed: {case}")
         require(value(EXT, "FixtureMarker") == "preserve unrelated value",
                 f"Unrelated extension value changed: {case}")
-        require(value(command_key) is None, f"Open command survived uninstall: {case}")
+        if case == "custom_command":
+            require(value(command_key) == '"user-custom-tool.exe" "%1"',
+                    "Uninstaller removed the user's replacement command")
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, command_key, 0,
+                                winreg.KEY_SET_VALUE) as key:
+                winreg.DeleteValue(key, "")
+            winreg.DeleteKey(winreg.HKEY_CURRENT_USER, command_key)
+            winreg.DeleteKey(winreg.HKEY_CURRENT_USER, PROG + r"\shell\open")
+            winreg.DeleteKey(winreg.HKEY_CURRENT_USER, PROG + r"\shell")
+            winreg.DeleteKey(winreg.HKEY_CURRENT_USER, PROG)
+        else:
+            require(value(command_key) is None, f"Open command survived uninstall: {case}")
+        require(value(PROG + r"\DefaultIcon") is None,
+                f"Installer-owned icon survived rollback/uninstall: {case}")
+        require(value(PROG) is None,
+                f"Installer-owned description survived rollback/uninstall: {case}")
         if case == "previous":
             require(value(PROG, "FixtureMarker") == "user custom setting",
                     "Uninstaller deleted the user's ProgID value")

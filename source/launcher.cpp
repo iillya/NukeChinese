@@ -232,6 +232,15 @@ std::wstring NukeCommandLine(const std::wstring& executable, const wchar_t* args
     return command;
 }
 
+int WaitForOriginalExit(HANDLE process) {
+    // A render/script invocation is a synchronous command. Preserve its exit
+    // status instead of reporting success as soon as CreateProcess succeeds.
+    DWORD exitCode = 3;
+    if (WaitForSingleObject(process, INFINITE) != WAIT_OBJECT_0 ||
+        !GetExitCodeProcess(process, &exitCode)) return 3;
+    return static_cast<int>(exitCode);
+}
+
 int StartOriginal(const std::wstring& root, const std::wstring& executable,
                   const wchar_t* args,
                   const std::wstring& reason) {
@@ -292,8 +301,9 @@ int APIENTRY wWinMain(HINSTANCE, HINSTANCE, PWSTR cmdLine, int) {
 
     if (terminal) {
         CloseHandle(pi.hThread);
+        const int exitCode = WaitForOriginalExit(pi.hProcess);
         CloseHandle(pi.hProcess);
-        return 0;
+        return exitCode;
     }
 
     // Loading Qt Quick from a remote thread before QApplication is constructed

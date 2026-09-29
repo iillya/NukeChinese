@@ -51,18 +51,20 @@ begin
     RegDeleteKeyIfEmpty(HKCU, Base + AssociationId + '\shell\open\command');
     RegDeleteKeyIfEmpty(HKCU, Base + AssociationId + '\shell\open');
     RegDeleteKeyIfEmpty(HKCU, Base + AssociationId + '\shell');
-    if RegQueryStringValue(HKCU, Base + AssociationId + '\DefaultIcon', '', Icon) and
-       (Icon = AssociationIcon) then begin
-      if not RegDeleteValue(HKCU, Base + AssociationId + '\DefaultIcon', '') then
-        RaiseException('无法清理中文启动器的文件图标。');
-      RegDeleteKeyIfEmpty(HKCU, Base + AssociationId + '\DefaultIcon');
-    end;
-    if RegQueryStringValue(HKCU, Base + AssociationId, '', Current) and
-       (Current = 'Nuke 工程') then
-      if not RegDeleteValue(HKCU, Base + AssociationId, '') then
-        RaiseException('无法清理中文启动器的文件类型名称。');
-    RegDeleteKeyIfEmpty(HKCU, Base + AssociationId);
   end;
+  { These writes precede the open command during installation. A failed later
+    write must still clean each matching value, while preserving user values. }
+  if RegQueryStringValue(HKCU, Base + AssociationId + '\DefaultIcon', '', Icon) and
+     (Icon = AssociationIcon) then begin
+    if not RegDeleteValue(HKCU, Base + AssociationId + '\DefaultIcon', '') then
+      RaiseException('无法清理中文启动器的文件图标。');
+    RegDeleteKeyIfEmpty(HKCU, Base + AssociationId + '\DefaultIcon');
+  end;
+  if RegQueryStringValue(HKCU, Base + AssociationId, '', Current) and
+     (Current = 'Nuke 工程') then
+    if not RegDeleteValue(HKCU, Base + AssociationId, '') then
+      RaiseException('无法清理中文启动器的文件类型名称。');
+  RegDeleteKeyIfEmpty(HKCU, Base + AssociationId);
   DeleteIniSection('FileAssociation', StateFile);
 end;
 
