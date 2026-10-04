@@ -345,6 +345,14 @@ int main(int argc, char** argv) {
     check(translated(QStringLiteral("Undo change C:/renderer_settings")).isEmpty() &&
           translated(QStringLiteral("Undo change Viewer1.<b>renderer_settings</b>")).isEmpty(),
           "undo and redo reject paths and markup");
+    check(translated(QStringLiteral("Undo FieldAttract\tCtrl+Z")) ==
+              QStringLiteral("撤销 FieldAttract\tCtrl+Z") &&
+          translated(QStringLiteral("Redo FieldAttract\tCtrl+Y")) ==
+              QStringLiteral("重做 FieldAttract\tCtrl+Y"),
+          "dynamic undo and redo menu labels preserve operation names and shortcuts");
+    check(translated(QStringLiteral("Undo C:/comp.nk")).isEmpty() &&
+          translated(QStringLiteral("Undo <b>FieldAttract</b>")).isEmpty(),
+          "dynamic undo and redo menu labels reject paths and markup");
     const QString studioSave = QStringLiteral("Save Project (Untitled 1)");
     const QString studioSaveAs = QStringLiteral("Save Project As (Untitled 1)...");
     check(translated(studioSave + QStringLiteral("\tCtrl+S")) ==

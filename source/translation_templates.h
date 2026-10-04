@@ -55,6 +55,10 @@ public:
             target == QStringLiteral("撤销更改 %1")) ||
             (source == QStringLiteral("Redo change %1") &&
              target == QStringLiteral("重做更改 %1"));
+        const bool undoRedoLabel = (source == QStringLiteral("Undo %1") &&
+            target == QStringLiteral("撤销 %1")) ||
+            (source == QStringLiteral("Redo %1") &&
+             target == QStringLiteral("重做 %1"));
         const bool reviewedRich = source == QStringLiteral("<b>The autosave file for %1 is newer.</b><br/><i>Restore autosave file?</i>") &&
             target == QStringLiteral("<b>%1 的自动保存文件较新。</b><br/><i>是否恢复自动保存文件？</i>");
         const bool numericStats = source == QStringLiteral("Memory: %1 GB (%2%) CPU: %3% Disk: %4 MB/s Network: %5 MB/s") &&
@@ -69,12 +73,12 @@ public:
         if (source.size() > 1024 || source.contains(QLatin1Char('\n')) ||
             (!reviewedRich && (source.contains(QLatin1Char('<')) ||
              source.contains(QLatin1Char('>')) ||
-             (!numberedLabel && !numericStats && !knobChangeLabel &&
+             (!numberedLabel && !numericStats && !knobChangeLabel && !undoRedoLabel &&
               !allowed.match(source).hasMatch())))) return;
         auto matches = slot.globalMatch(source);
         if (!matches.hasNext()) return;
         const auto first = matches.peekNext();
-        if (first.capturedStart() < 8) return;
+        if (first.capturedStart() < 8 && !undoRedoLabel) return;
         Entry entry;
         QHash<QString, int> captures;
         QHash<QString, int> sourceCounts;
@@ -96,6 +100,8 @@ public:
                 captures.insert(token, groups);
                 pattern += knobChangeLabel ?
                     QStringLiteral("([A-Za-z_][A-Za-z_0-9]*(?:\\.[A-Za-z_][A-Za-z_0-9]*){1,4})") :
+                    undoRedoLabel ?
+                    QStringLiteral("([A-Za-z_][A-Za-z_0-9]*(?: [A-Za-z_][A-Za-z_0-9]*){0,5})") :
                     numericStats ? QStringLiteral("([0-9]{1,6}(?:\\.[0-9]{1,3})?)") :
                     numberedLabel ? QStringLiteral("([0-9]{1,6})") :
                     QStringLiteral("([^\\r\\n<>]{1,256}?)");
@@ -106,7 +112,8 @@ public:
         }
         const QString tail = source.mid(offset);
         literalCount += tail.size();
-        if (literalCount < 18 && !numberedLabel && !studioProjectLabel && !knobChangeLabel) return;
+        if (literalCount < 18 && !numberedLabel && !studioProjectLabel &&
+            !knobChangeLabel && !undoRedoLabel) return;
         pattern += QRegularExpression::escape(tail) + QStringLiteral("\\z");
         QHash<QString, int> targetCounts;
         offset = 0;
