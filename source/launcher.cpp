@@ -13,6 +13,7 @@
 #include <tlhelp32.h>
 #include <shellapi.h>
 #include <string>
+#include <utility>
 #include <vector>
 
 #include "nuke_host_compatibility.h"
@@ -207,6 +208,54 @@ bool HasInitializedQtWindow(DWORD pid) {
     return state.found;
 }
 
+// A translated Nuke process may keep shutting down after its Qt window has
+// closed. Starting the next GUI project during that interval can make Nuke's
+// short-lived handoff process exit before the hook is loaded.
+bool WaitForExistingNukeTransition(const std::wstring& exePath,
+                                   const std::wstring& dllPath,
+                                   DWORD timeoutMs) {
+    HANDLE snapshot = CreateToolhelp32Snapshot(TH32CS_SNAPPROCESS, 0);
+    if (snapshot == INVALID_HANDLE_VALUE) return true;
+    std::vector<std::pair<DWORD, HANDLE>> pending;
+    const std::wstring imageName = exePath.substr(exePath.find_last_of(L"\\/") + 1);
+    PROCESSENTRY32W entry{};
+    entry.dwSize = sizeof(entry);
+    if (Process32FirstW(snapshot, &entry)) {
+        do {
+            if (entry.th32ProcessID == GetCurrentProcessId() ||
+                _wcsicmp(entry.szExeFile, imageName.c_str()) != 0) continue;
+            HANDLE process = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION | SYNCHRONIZE,
+                                         FALSE, entry.th32ProcessID);
+            if (!process) continue;
+            std::vector<wchar_t> image(32768);
+            DWORD length = static_cast<DWORD>(image.size());
+            const bool sameImage = QueryFullProcessImageNameW(process, 0, image.data(), &length) &&
+                                   _wcsicmp(std::wstring(image.data(), length).c_str(),
+                                            exePath.c_str()) == 0;
+            if (sameImage && WaitForSingleObject(process, 0) == WAIT_TIMEOUT &&
+                HasLoadedModule(entry.th32ProcessID, dllPath) &&
+                !HasInitializedQtWindow(entry.th32ProcessID)) {
+                pending.emplace_back(entry.th32ProcessID, process);
+            } else {
+                CloseHandle(process);
+            }
+        } while (Process32NextW(snapshot, &entry));
+    }
+    CloseHandle(snapshot);
+    const ULONGLONG deadline = GetTickCount64() + timeoutMs;
+    bool ready = true;
+    for (const auto& old : pending) {
+        while (WaitForSingleObject(old.second, 0) == WAIT_TIMEOUT &&
+               !HasInitializedQtWindow(old.first)) {
+            if (GetTickCount64() >= deadline) { ready = false; break; }
+            Sleep(100);
+        }
+        if (!ready) break;
+    }
+    for (const auto& old : pending) CloseHandle(old.second);
+    return ready;
+}
+
 enum class GuiReadiness { Ready, ProcessExited, TimedOut, WaitFailed };
 
 GuiReadiness WaitForQtGui(HANDLE process, DWORD pid, DWORD timeoutMs) {
@@ -287,6 +336,12 @@ int APIENTRY wWinMain(HINSTANCE, HINSTANCE, PWSTR cmdLine, int) {
         NukeQtCompatibility::missingQtImport(dllPath, root, location.host->qtMajor);
     if (!missing.empty()) return StartOriginal(root, exePath, arguments.c_str(), missing);
 
+    if (!terminal && !WaitForExistingNukeTransition(exePath, dllPath, 30000)) {
+        MessageBoxW(nullptr, L"上一个 Nuke 进程仍在关闭。请稍后再打开工程。",
+                    L"Nuke 中文补丁", MB_OK | MB_ICONWARNING);
+        return 3;
+    }
+
     STARTUPINFOW si{}; si.cb = sizeof(si);
     PROCESS_INFORMATION pi{};
     std::wstring cl = NukeCommandLine(exePath, arguments.c_str());
@@ -313,8 +368,13 @@ int APIENTRY wWinMain(HINSTANCE, HINSTANCE, PWSTR cmdLine, int) {
     // The DLL's Qt imports initialize before its worker can wait for QApplication.
     const GuiReadiness readiness = WaitForQtGui(pi.hProcess, pi.dwProcessId, 300000);
     if (readiness == GuiReadiness::ProcessExited) {
+        DWORD exitCode = 3;
+        GetExitCodeProcess(pi.hProcess, &exitCode);
         CloseHandle(pi.hThread); CloseHandle(pi.hProcess);
-        return 0; // The user/host closed the process during startup.
+        if (exitCode == 0) return 0; // The user closed it or Nuke handed off the project.
+        MessageBoxW(nullptr, L"Nuke 在汉化加载前异常退出。请检查原版软件的启动日志。",
+                    L"Nuke 中文补丁", MB_OK | MB_ICONWARNING);
+        return 3;
     }
     if (readiness != GuiReadiness::Ready) {
         CloseHandle(pi.hThread); CloseHandle(pi.hProcess);

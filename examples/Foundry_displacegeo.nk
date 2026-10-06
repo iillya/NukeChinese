@@ -1,9 +1,51 @@
+#! C:/Program Files/Nuke17.1v2/nuke-17.1.2.dll -nx
+version 17.1 v2
+define_window_layout_xml {<?xml version="1.0" encoding="UTF-8"?>
+<layout version="1.0">
+    <window x="0" y="0" w="2559" h="1361" screen="0">
+        <splitter orientation="1">
+            <split size="40"/>
+            <dock id="" hideTitles="1" activePageId="Toolbar.1">
+                <page id="Toolbar.1"/>
+            </dock>
+            <split size="1896" stretch="1"/>
+            <splitter orientation="2">
+                <split size="774"/>
+                <dock id="" activePageId="Viewer.1" focus="true">
+                    <page id="Viewer.1"/>
+                </dock>
+                <split size="544"/>
+                <dock id="" activePageId="DAG.1">
+                    <page id="DAG.1"/>
+                    <page id="Curve Editor.1"/>
+                    <page id="DopeSheet.1"/>
+                </dock>
+            </splitter>
+            <split size="615"/>
+            <dock id="" activePageId="Properties.1">
+                <page id="Properties.1"/>
+                <page id="uk.co.thefoundry.backgroundrenderview.1"/>
+                <page id="Scenegraph.1"/>
+            </dock>
+        </splitter>
+    </window>
+</layout>
+}
 Root {
  inputs 0
+ name C:/Users/win10/Desktop/Chinese/NukeChinese/examples/Foundry_displacegeo.nk
  last_frame 20
  format "2048 1556 0 0 2048 1556 1 2K_Super_35(full-ap)"
  proxy_type scale
  proxy_format "1024 778 0 0 1024 778 1 1K_Super_35(full-ap)"
+ colorManagement Nuke
+ workingSpaceLUT linear
+ monitorLut sRGB
+ monitorOutLUT rec709
+ int8Lut sRGB
+ int16Lut sRGB
+ logLut Cineon
+ floatLut linear
 }
 Camera2 {
  inputs 0
@@ -39,7 +81,7 @@ Shuffle {
  xpos -53
  ypos -59
 }
-set N1705c1c0 [stack 0]
+set N924eef00 [stack 0]
 Dot {
  name Dot2
  xpos -126
@@ -50,7 +92,7 @@ Dot {
  xpos -126
  ypos 16
 }
-push $N1705c1c0
+push $N924eef00
 Card2 {
  display wireframe
  rows 40
@@ -100,7 +142,12 @@ ScanlineRender {
  postage_stamp true
 }
 Viewer {
+ frame 1
+ frame_range 1-20
  input_process false
+ render_settings_schema false
+ monitorOutNDISenderName "Nuke - Foundry_displacegeo - Viewer1"
+ monitorOutOutputTransform rec709
  name Viewer1
  xpos -53
  ypos 194

@@ -7,3 +7,6 @@ __pycache__/
 *.lib
 *.exp
 *.autosave
+
+# Editor backup files
+*~
