@@ -1,6 +1,6 @@
-// Validate Nuke and ensure managed payload is not loaded. Original GUI and
+﻿// Validate Nuke and ensure managed payload is not loaded. Original GUI and
 // frame-server processes do not use ChineseLauncher and need no forced exit.
-// No Qt dependency, process injection, process termination or shell execution.
+// No Qt dependency, injection or shell execution; consent-gated scoped process closure.
 #define WIN32_LEAN_AND_MEAN
 #define NOMINMAX
 #include <windows.h>
@@ -9,6 +9,8 @@
 #include <string>
 #include "../nuke_host_compatibility.h"
 
+
+#include "install_process.h"
 
 namespace {
 constexpr const wchar_t* kLaunchers[] = {
@@ -66,51 +68,21 @@ bool safeTree(const std::filesystem::path& path, unsigned depth, unsigned& count
     return true;
 }
 
+std::vector<std::wstring> installProcessPaths(const std::wstring& root) {
+    std::vector<std::wstring> paths;
+    for (const auto& host : NukeHostCompatibility::kQt5Hosts) paths.push_back(root + L"\\" + host.executable);
+    for (const auto& host : NukeHostCompatibility::kQt6Hosts) paths.push_back(root + L"\\" + host.executable);
+    for (const auto* name : kLaunchers) paths.push_back(root + L"\\ChineseLauncher\\" + name);
+    return paths;
+}
 bool hostStopped(const std::wstring& root) {
-    Handle snapshot(CreateToolhelp32Snapshot(TH32CS_SNAPPROCESS, 0));
-    if (snapshot.value == INVALID_HANDLE_VALUE) return false;
-    PROCESSENTRY32W item{};
-    item.dwSize = sizeof(item);
-    if (!Process32FirstW(snapshot.value, &item)) return false;
-    do {
-        bool isLauncher = false;
-        for (const wchar_t* name : kLaunchers)
-            if (_wcsicmp(item.szExeFile, name) == 0) { isLauncher = true; break; }
-        const auto* host = NukeHostCompatibility::byExecutableName(item.szExeFile);
-        if (!host && !isLauncher) continue;
-        Handle process(OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, FALSE, item.th32ProcessID));
-        if (!process.value) {
-            if (GetLastError() == ERROR_INVALID_PARAMETER) continue; // Exited meanwhile.
-            return false;
-        }
-        wchar_t path[32768]{};
-        DWORD length = 32768;
-        if (!QueryFullProcessImageNameW(process.value, 0, path, &length)) return false;
-        if (isLauncher)
-            for (const wchar_t* name : kLaunchers)
-                if (_wcsicmp(path, (root + L"\\ChineseLauncher\\" + name).c_str()) == 0)
-                    return false;
-        if (!host || _wcsicmp(path, (root + L"\\" + host->executable).c_str()) != 0) continue;
-        Handle modules(CreateToolhelp32Snapshot(TH32CS_SNAPMODULE, item.th32ProcessID));
-        if (modules.value == INVALID_HANDLE_VALUE) return false;
-        MODULEENTRY32W module{};
-        module.dwSize = sizeof(module);
-        if (!Module32FirstW(modules.value, &module)) return false;
-        const std::wstring qt6Hook = root + L"\\ChineseLauncher\\NukeChineseHook.dll";
-        const std::wstring qt5Hook = root + L"\\ChineseLauncher\\qt5\\NukeChineseHook.dll";
-        do {
-            if (_wcsicmp(module.szExePath, qt6Hook.c_str()) == 0 ||
-                _wcsicmp(module.szExePath, qt5Hook.c_str()) == 0) return false;
-        } while (Module32NextW(modules.value, &module));
-        if (GetLastError() != ERROR_NO_MORE_FILES) return false;
-    } while (Process32NextW(snapshot.value, &item));
-    return GetLastError() == ERROR_NO_MORE_FILES;
+    return InstallerProcess::state(installProcessPaths(root)) == 0;
 }
 
 }
 
-extern "C" __declspec(dllexport) BOOL __stdcall CheckTarget(
-    const wchar_t* directory, BOOL checkVersion, wchar_t* message, unsigned capacity) {
+extern "C" __declspec(dllexport) BOOL __stdcall CheckTargetEx(
+    const wchar_t* directory, BOOL checkVersion, BOOL checkRunning, wchar_t* message, unsigned capacity) {
     if (message && capacity) message[0] = L'\0';
     try {
         const std::wstring root(directory ? directory : L"");
@@ -127,9 +99,31 @@ extern "C" __declspec(dllexport) BOOL __stdcall CheckTarget(
                     ? L"目标需要完整、同版的 x64 Qt 5.15.2 组件，请确认软件版本。"
                     : L"目标需要完整、同版的 x64 Qt 6.5.3 组件，请确认软件版本。", message, capacity);
         }
-        if (!hostStopped(root))
+        if (checkRunning && !hostStopped(root))
             return fail(L"此目录的中文补丁正在使用，或无法确认进程状态。请保存工程并正常退出中文版后重试。", message, capacity);
         return TRUE;
     } catch (...) { return fail(L"目录检查出现异常，未执行安装或卸载。", message, capacity); }
 }
 
+
+// Preserve installed uninstaller ABI; setup can validate separately from running state.
+extern "C" __declspec(dllexport) BOOL __stdcall CheckTarget(
+    const wchar_t* directory, BOOL checkVersion, wchar_t* message, unsigned capacity) {
+    return CheckTargetEx(directory, checkVersion, TRUE, message, capacity);
+}
+extern "C" __declspec(dllexport) int __stdcall QueryInstallProcesses(const wchar_t* directory) {
+    try {
+        if (!directory || !safePath(directory)) return -1;
+        return InstallerProcess::state(installProcessPaths(directory));
+    } catch (...) { return -1; }
+}
+extern "C" __declspec(dllexport) BOOL __stdcall StopInstallProcesses(
+    const wchar_t* directory, DWORD* stopped, wchar_t* message, unsigned capacity) {
+    if (stopped) *stopped = 0;
+    if (!CheckTargetEx(directory, TRUE, FALSE, message, capacity)) return FALSE;
+    try {
+        if (!InstallerProcess::stop(installProcessPaths(directory), stopped))
+            return fail(L"无法关闭目标进程、进程重新启动或状态无法确认。尚未替换汉化文件，请重新检测。", message, capacity);
+        return CheckTargetEx(directory, TRUE, TRUE, message, capacity);
+    } catch (...) { return fail(L"关闭目标进程失败，尚未替换汉化文件。", message, capacity); }
+}
