@@ -10,8 +10,10 @@
 #endif
 
 [Setup]
-AppId={#ProductId}
+AppId={code:InstallInstanceId}
+UsePreviousLanguage=no
 AppName={#ProductName}
+UninstallDisplayName={#ProductName}{code:ShortcutSuffix}
 AppVersion={#PackageVersion}
 VersionInfoVersion={#PackageVersion}
 VersionInfoProductVersion={#PackageVersion}
@@ -85,12 +87,12 @@ Source: "{#SupportDll}"; DestDir: "{app}\ChineseLauncher\.inno"; DestName: "supp
 #endif
 
 [Icons]
-Name: "{#DesktopShortcutDir}\{#DesktopShortcutPrefix}Nuke 中文版"; Filename: "{app}\ChineseLauncher\NukeChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: desktopicon; Check: ShortcutSlotAvailable('{#DesktopShortcutDir}\{#DesktopShortcutPrefix}Nuke 中文版.lnk')
-Name: "{#DesktopShortcutDir}\{#DesktopShortcutPrefix}NukeX 中文版"; Filename: "{app}\ChineseLauncher\NukeXChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: desktopicon; Check: ShortcutSlotAvailable('{#DesktopShortcutDir}\{#DesktopShortcutPrefix}NukeX 中文版.lnk')
-Name: "{#DesktopShortcutDir}\{#DesktopShortcutPrefix}Nuke Studio 中文版"; Filename: "{app}\ChineseLauncher\NukeStudioChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: desktopicon; Check: ShortcutSlotAvailable('{#DesktopShortcutDir}\{#DesktopShortcutPrefix}Nuke Studio 中文版.lnk')
-Name: "{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}Nuke 中文版"; Filename: "{app}\ChineseLauncher\NukeChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: startmenuicon; Check: ShortcutSlotAvailable('{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}Nuke 中文版.lnk')
-Name: "{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}NukeX 中文版"; Filename: "{app}\ChineseLauncher\NukeXChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: startmenuicon; Check: ShortcutSlotAvailable('{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}NukeX 中文版.lnk')
-Name: "{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}Nuke Studio 中文版"; Filename: "{app}\ChineseLauncher\NukeStudioChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: startmenuicon; Check: ShortcutSlotAvailable('{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}Nuke Studio 中文版.lnk')
+Name: "{#DesktopShortcutDir}\{#DesktopShortcutPrefix}Nuke 中文版{code:ShortcutSuffix}"; Filename: "{app}\ChineseLauncher\NukeChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: desktopicon; Check: ShortcutSlotAvailable('{#DesktopShortcutDir}\{#DesktopShortcutPrefix}Nuke 中文版{code:ShortcutSuffix}.lnk')
+Name: "{#DesktopShortcutDir}\{#DesktopShortcutPrefix}NukeX 中文版{code:ShortcutSuffix}"; Filename: "{app}\ChineseLauncher\NukeXChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: desktopicon; Check: ShortcutSlotAvailable('{#DesktopShortcutDir}\{#DesktopShortcutPrefix}NukeX 中文版{code:ShortcutSuffix}.lnk')
+Name: "{#DesktopShortcutDir}\{#DesktopShortcutPrefix}Nuke Studio 中文版{code:ShortcutSuffix}"; Filename: "{app}\ChineseLauncher\NukeStudioChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: desktopicon; Check: ShortcutSlotAvailable('{#DesktopShortcutDir}\{#DesktopShortcutPrefix}Nuke Studio 中文版{code:ShortcutSuffix}.lnk')
+Name: "{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}Nuke 中文版{code:ShortcutSuffix}"; Filename: "{app}\ChineseLauncher\NukeChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: startmenuicon; Check: ShortcutSlotAvailable('{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}Nuke 中文版{code:ShortcutSuffix}.lnk')
+Name: "{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}NukeX 中文版{code:ShortcutSuffix}"; Filename: "{app}\ChineseLauncher\NukeXChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: startmenuicon; Check: ShortcutSlotAvailable('{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}NukeX 中文版{code:ShortcutSuffix}.lnk')
+Name: "{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}Nuke Studio 中文版{code:ShortcutSuffix}"; Filename: "{app}\ChineseLauncher\NukeStudioChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\nuke.ico"; IconIndex: 0; Tasks: startmenuicon; Check: ShortcutSlotAvailable('{#StartMenuShortcutDir}\{#StartMenuShortcutPrefix}Nuke Studio 中文版{code:ShortcutSuffix}.lnk')
 
 [Code]
 var
@@ -142,6 +144,9 @@ begin
   else Result := Buffer;
 end;
 
+#include "install_instance.iss"
+#define ManagedPathLibrary "support.dll"
+#include "install_paths.iss"
 #include "install_policy.iss"
 
 function ValidateDirectory(Directory: String): String;
@@ -166,7 +171,7 @@ end;
 
 function PrepareToInstall(var NeedsRestart: Boolean): String;
 var
-  PreviousDir, ExistingOwner: String;
+  ExistingOwner: String;
   RegistryRoot, I: Integer;
 begin
   InstallWarnings := '';
@@ -193,19 +198,9 @@ begin
         Exit;
       end;
   end;
-  RegistryRoot := HKLM64;
-  #ifdef TestMode
-  RegistryRoot := HKCU;
-  #endif
-  if RegQueryStringValue(RegistryRoot,
-    'Software\Microsoft\Windows\CurrentVersion\Uninstall\{#ProductId}_is1',
-    'InstallLocation', PreviousDir) and
-    (CompareText(RemoveBackslashUnlessRoot(PreviousDir), RemoveBackslashUnlessRoot(ExpandConstant('{app}'))) <> 0) then begin
-    Result := '当前安装器一次只管理一个 Nuke 目录。请先卸载旧目录中的中文补丁，再更换安装位置。';
-    Exit;
-  end;
+  SelectInstallInstance;
 
-  Result := EnsureInstallStopped(ExpandConstant('{app}'));
+  Result := EnsureInstallReady(ExpandConstant('{app}'));
 end;
 
 procedure BackupExistingPayload;
@@ -226,6 +221,7 @@ begin
           Backup := Base + '-' + IntToStr(Suffix);
         end;
       end;
+      RequireInstallDirectory(Backup);
       Target := Backup + '\' + PayloadNames[I];
       if not ForceDirectories(ExtractFileDir(Target)) or not CopyFile(Source, Target, True) or
         (GetSHA256OfFile(Source) <> GetSHA256OfFile(Target)) then
@@ -244,8 +240,7 @@ end;
 procedure CurStepChanged(CurStep: TSetupStep);
 begin
   if CurStep = ssInstall then begin
-    if EnsureInstallStopped(ExpandConstant('{app}')) <> '' then
-      RaiseException('尚未安全关闭目标软件，未开始替换汉化文件。');
+    RequireInstallReady(ExpandConstant('{app}'));
     BackupExistingPayload;
   end;
   if CurStep = ssPostInstall then begin
@@ -253,15 +248,18 @@ begin
     if not SetIniString('Install', 'Owner', '{#ProductId}', StateFile) then
       RaiseException('文件已安装，但安装记录无法保存；请保留日志并重新运行安装器。');
     try
-      InstallFileAssociation;
+      if SharedAssociationAvailable then InstallFileAssociation;
     except
       AddInstallWarning(GetExceptionMessage);
     end;
     try
-      CleanupInstallerBackups;
+      if BackupCleanupAllowed(InstallRoot) then CleanupInstallerBackups
+      else AddInstallWarning('旧备份目录结构异常，已保留备份。');
     except
       AddInstallWarning(GetExceptionMessage);
     end;
+    if not SharedAssociationAvailable and WizardIsTaskSelected('fileassoc') then
+      AddInstallWarning('已保留其他安装目录的工程关联，可用此目录的中文快捷方式启动。');
     FinishInstallPolicy;
   end;
 end;
